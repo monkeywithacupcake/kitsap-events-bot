@@ -1,0 +1,70 @@
+name: Daily Kitsap events
+
+on:
+  schedule:
+    # GitHub cron runs in UTC and doesn't know about daylight saving, so we schedule
+    # both 15:00 and 16:00 UTC. The bot only posts on the first run at or after
+    # 7:50 AM Pacific each day (see config.yaml) and skips the other one:
+    #   summer (PDT): 15:00 UTC = 8 AM  -> posts;  16:00 UTC = 9 AM -> skips
+    #   winter (PST): 15:00 UTC = 7 AM  -> skips;  16:00 UTC = 8 AM -> posts
+    - cron: "0 15 * * *"
+    - cron: "0 16 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: show what would be posted without posting"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kitsap-events-bot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run bot
+        env:
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          EVENT_NAME: ${{ github.event_name }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          ARGS=""
+          if [ "$EVENT_NAME" = "schedule" ]; then ARGS="--scheduled"; fi
+          if [ "$DRY_RUN" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          python -m bot.main $ARGS
+
+      # Runs even if the bot failed partway, so posts that did go out are recorded
+      # and never repeated.
+      - name: Commit state
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posted_events.json data/
+          if git diff --cached --quiet; then
+            echo "No state changes."
+            exit 0
+          fi
+          git commit -m "Update event state [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 5
+          done
+          exit 1

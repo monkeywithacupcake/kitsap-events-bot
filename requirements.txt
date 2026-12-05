@@ -1,0 +1,7 @@
+atproto==0.0.75
+beautifulsoup4==4.15.0
+icalendar==6.3.2
+pillow==11.3.0
+PyYAML==6.0.3
+recurring-ical-events==3.8.2
+requests==2.32.5

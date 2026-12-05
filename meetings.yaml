@@ -1,0 +1,193 @@
+# Recurring public meetings: community advisory councils, committees, etc.
+#
+# These have no machine-readable calendar (checked Dec 2026: the county's
+# AgendaSuite portal only covers Board of Commissioners sessions), so the dates
+# are generated from the schedule rules below.
+#
+# How these are posted (different from other events):
+#   - Announced 7 days before each meeting (that post serves as the week-out reminder)
+#   - Quote-posted again on the morning of the meeting
+#   - Every meeting gets its own post, with no "🔁 Also ..." grouping
+#
+# ── Keeping this accurate ──────────────────────────────────────────────────────
+# Real meetings don't always follow the rule. CKCC moved its January meeting to
+# the 2nd Wednesday in both 2025 and 2026, and skipped Feb 2025 entirely. When a
+# council announces a change, add it under `changes:`. Check each council's page
+# every month or two, or ask staff to email you when something changes.
+#
+# ── Field reference ────────────────────────────────────────────────────────────
+#   id            short, unique, never change it once posts have gone out
+#   name          shown as the post title
+#   schedule      "<first|second|third|fourth|last> <weekday>", e.g. "first wednesday",
+#                 or a list for groups that meet more than once a month:
+#                 [first tuesday, third tuesday]
+#   skip_months   month numbers with no meeting, e.g. [7] for July
+#   start / end   24-hour "HH:MM"; end may be left blank if unknown
+#   location      shown in the post
+#   url           link card target (the council's page)
+#   description   link card text: one or two sentences
+#   active        set to false to pause a council without deleting it
+#   changes       one-off exceptions, keyed by the date the rule would produce:
+#                   2027-01-06: 2027-01-13          # moved to another date
+#                   2027-03-03: cancelled           # no meeting
+#                   2027-04-07: {start: "18:00"}    # same day, different time
+#                   2027-05-05: {date: 2027-05-12, location: "Somewhere else"}
+#   extra_dates   special meetings outside the rule, e.g. [2027-02-24]
+#
+# Placeholders in the post text are not supported here. Use `description` instead.
+
+meetings:
+
+  - id: ckcc
+    name: Central Kitsap Community Council
+    schedule: first wednesday
+    skip_months: [7]
+    start: "17:00"
+    end: "18:30"
+    location: CKFR Headquarters / Silverdale Water District, 5300 NW Newberry Hill Rd, Silverdale
+    url: https://www.kitsap.gov/BOC_p/Pages/CKCC.aspx
+    description: >-
+      Monthly community council meeting, open to the public with time for public
+      comment. Comments can also be emailed 24+ hours ahead (see link).
+    active: true
+    changes:
+      # TODO confirm: January has moved to the 2nd Wednesday the last two years.
+      # 2027-01-06: 2027-01-13
+    extra_dates: []
+
+  - id: kcac
+    name: Kingston Community Advisory Council
+    schedule: second wednesday
+    skip_months: [7]
+    start: "18:30"
+    end: "20:00"            
+    location: Village Green Community Center, 26159 Dulay Rd NE, Kingston
+    url: https://www.kitsap.gov/BOC_p/Pages/KCAC.aspx
+    description: >-
+      Monthly community advisory council meeting, open to the public with time
+      for public comment.
+    active: true
+    changes:
+      # The page notes November moves to the 1st Wednesday when the 2nd is
+      # Veterans Day week. TODO: check Nov 2027 (2nd Wed = Nov 10, the day before Veterans Day).
+      # 2027-11-10: 2027-11-03
+    extra_dates: []
+
+  - id: mcac
+    name: Manchester Community Advisory Council
+    schedule: first tuesday
+    skip_months: [7]
+    start: "18:30"
+    end: "20:00"
+    location: Manchester Library, 8067 E Main St, Port Orchard
+    url: https://www.kitsap.gov/BOC_p/Pages/MCAC.aspx
+    description: >-
+      Monthly community advisory council meeting, open to the public with time
+      for public comment.
+    active: false
+    changes: {}
+    extra_dates: []
+
+  - id: scac
+    name: Suquamish Community Advisory Council
+    schedule: first thursday
+    skip_months: [7]
+    start: "18:30"
+    end: "20:00"
+    location: Suquamish United Church of Christ, 18732 Division St NE, Suquamish
+    url: https://www.kitsap.gov/BOC_p/Pages/SCAC.aspx
+    description: >-
+      Monthly community advisory council meeting, open to the public with time
+      for public comment.
+    active: true
+    changes: {}
+    extra_dates: []
+
+  - id: nmcac
+    name: Non-motorized Community Advisory Council
+    schedule: third tuesday
+    skip_months: [6,8]
+    start: "17:30"
+    end: "19:00"
+    location: Kitsap County Public Works Building, 507 Austin Ave., Port Orchard
+    url: https://www.kitsap.gov/pw/Pages/Non-Motorized-Advisory-Committee-.aspx
+    description: >-
+      Monthly community advisory council meeting, open to the public with time
+      for public comment.
+    active: true
+    changes: {}
+    extra_dates: []
+
+  # ── Cities without a feed ────────────────────────────────────────────────────
+  # Bainbridge Island and Port Orchard (CivicClerk) and Bremerton (city calendar
+  # feed) are read automatically. Don't add them here or they'd be posted twice.
+  # Poulsbo publishes agendas but no calendar feed (checked Dec 2026).
+
+  - id: poulsbo_council
+    name: Poulsbo City Council
+    schedule: [first wednesday, second wednesday, third wednesday]
+    skip_months: []
+    start: "17:00"
+    end: "19:00"            # no stated end time, but this is roomy
+    location: Council Chambers, Poulsbo City Hall, 200 NE Moe St
+    url: https://poulsbo.gov/city-council-council-meetings/
+    description: >-
+      Poulsbo City Council meeting, open to the public. The agenda and full
+      meeting packet are posted on the city's website before each meeting.
+    active: true
+    changes: {}        
+    extra_dates: []
+
+  # ── Kitsap Transit ───────────────────────────────────────────────────────────
+  # Source: kitsaptransit.com/agency-resources/public-meetings ("All meeting dates
+  # and times are subject to change"). No feed; the board page links only the
+  # latest agenda packet, usually posted a few days ahead.
+
+  - id: kt_board
+    name: Kitsap Transit Board of Commissioners
+    schedule: [first tuesday, third tuesday]
+    skip_months: []
+    start: "08:30"
+    end: "10:00"           
+    location: "Norm Dicks Government Center, Chambers Room, 345 6th Street, Bremerton"       
+    url: https://www.kitsaptransit.com/agency-information/transit-board
+    description: >-
+      Kitsap Transit's board meeting, open to the public in person or on Zoom.
+      Agenda, Zoom link and public comment instructions are posted on the board page.
+    active: true
+    changes: {2026-12-15: cancelled}
+    extra_dates: []
+
+  - id: kt_cac
+    name: Kitsap Transit Community Advisory Committee
+    schedule: last thursday
+    skip_months: []
+    start: "18:30"
+    end: "20:00"
+    location: "60 Washington Avenue (Second Floor Conference Room), Bremerton"  
+    url: https://www.kitsaptransit.com/agency-information/citizen-advisory-committee
+    description: >-
+      Community members advising the Kitsap Transit Board on plans and programs.
+      Open to the public.
+    active: true
+    changes:
+      # TODO: the "last Thursday" rule lands on two holidays. Confirm what they do:
+      # 2026-12-31: cancelled     # New Year's Eve
+      # 2027-11-25: cancelled     # Thanksgiving
+    extra_dates: []
+
+
+  # ── Template: copy this block for another committee ──────────────────────────
+  # - id: example_committee
+  #   name: Example Committee
+  #   schedule: third monday
+  #   skip_months: []
+  #   start: "18:00"
+  #   end: "19:30"
+  #   location: Street address, City
+  #   url: https://...
+  #   description: >-
+  #     One or two sentences for the link card.
+  #   active: true
+  #   changes: {}
+  #   extra_dates: []

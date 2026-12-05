@@ -1,0 +1,93 @@
+# Kitsap Events Bot configuration.
+# Edit freely: the bot reads this file on every run, so no code changes are needed.
+
+timezone: America/Los_Angeles
+
+# Only announce events that start within this many days.
+announce_horizon_days: 90
+
+# Spam limits, applied to every run.
+max_actions_per_run: 15          # announcements + quote posts combined
+max_announcements_per_run: 10    # new announcements; the rest stay queued for later runs
+post_delay_seconds: 40          # pause between posts
+
+# Muted sources post no NEW announcements, but events they already announced still
+# get their reminders. Remove a name to unmute; its queued events resume posting.
+# Names: kitsap_commissioners, bainbridge, port_orchard, bremerton, meetings,
+#        kitsap_parks, visit_kitsap, kitsap_library
+muted_sources:
+  - visit_kitsap
+
+# Recurring events (the same title on many dates) are announced once, then not
+# again until this many days after the announcement.
+series_cooldown_days: 30
+
+# Scheduled runs (from the cron) are skipped before this local time, and only one
+# scheduled run per day actually posts. See README "Why two cron lines?".
+scheduled_run_earliest_local_time: "07:50"
+
+# Bluesky post language tag.
+post_langs: ["en-US"]
+
+# Event categories. Each source tags its events with one of these:
+#   civic      public meetings from meetings.yaml
+#   library    Kitsap Regional Library
+#   community  everything else (Parks, Visit Kitsap)
+#
+# Settings per category (all optional):
+#   label                 first line of the announcement
+#   extra_line            last line of the announcement
+#   priority              lower goes first when the daily cap is hit
+#   announce_days_before  wait until the event is this close before announcing
+#                         (7 or less means the announcement doubles as the week-out post)
+#   group_recurring       true: same-title events are announced once with "🔁 Also ..."
+#                         false: every occurrence gets its own announcement
+#   phrases               reminder phrases for this category; falls back to the
+#                         default `phrases` below for any list left out
+categories:
+  civic:
+    label: "🏛️ PUBLIC MEETING"
+    extra_line: "🗣️ Open to all · public comment welcome"
+    priority: 0
+    announce_days_before: 7
+    group_recurring: false
+    phrases:
+      one_week:   # only used if announce_days_before is raised above 7
+        - "Your local government meets next week. Here's how to weigh in:"
+        - "Want a say in local decisions? Mark your calendar:"
+      day_of:
+        - "Meeting today. Public comment is open:"
+        - "Civic plans for today:"
+        - "Your community council meets today:"
+        - "Want a say? This meets today at {time}:"
+        - "Show up, speak up. Meeting today:"
+  library:
+    extra_line: "🆓 Free"
+    priority: 1
+  community:
+    priority: 1
+
+# Default quote-post phrases. One is picked at random for each reminder.
+# Optional placeholders: {title} {date} {time} {location}
+phrases:
+  one_week:
+    - "Coming up next week in Kitsap:"
+    - "One week out! Put this on your radar:"
+    - "Happening a week from today:"
+    - "Next week's plans:"
+    - "Mark your calendar, this is one week away:"
+    - "A week from now in Kitsap:"
+    - "Heads up, this is next week:"
+    - "Seven days to go:"
+    - "Need something to do on {date}?"
+  day_of:
+    - "This is today!"
+    - "Happening today in Kitsap:"
+    - "Today's the day! Head on out:"
+    - "What you doin at {time}?"
+    - "On the calendar for today:"
+    - "Today we go to {location}"
+    - "Looking for something to do today?"
+    - "Today in Kitsap:"
+    - "Don't miss it, this is today:"
+    - "Happening today, starting at {time}:"
