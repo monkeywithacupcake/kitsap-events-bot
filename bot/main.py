@@ -23,6 +23,29 @@ ROOT = Path(__file__).resolve().parent.parent
 log = logging.getLogger("bot")
 
 
+def load_dotenv(path: Path) -> None:
+    """Load KEY=value lines from a local .env file into the environment.
+
+    For local runs only: .env is gitignored, and on GitHub Actions the secrets
+    come from repository secrets instead. Variables already set in the shell win.
+    Values are never printed.
+    """
+    if not path.is_file():
+        return
+    for line in path.read_text().splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        key = key.strip()
+        if key.startswith("export "):
+            key = key[len("export "):].strip()
+        value = value.strip()
+        if len(value) >= 2 and value[0] == value[-1] and value[0] in "\"'":
+            value = value[1:-1]
+        os.environ.setdefault(key, value)
+
+
 def gh_annotate(level: str, msg: str) -> None:
     """Surface warnings/errors in the GitHub Actions run summary."""
     if os.environ.get("GITHUB_ACTIONS"):
@@ -62,6 +85,7 @@ def main(argv=None) -> int:
     args = ap.parse_args(argv)
 
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
+    load_dotenv(ROOT / ".env")
     cfg = yaml.safe_load(Path(args.config).read_text())
     tz = ZoneInfo(cfg.get("timezone", "America/Los_Angeles"))
     now = datetime.now(tz)

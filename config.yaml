@@ -7,8 +7,8 @@ timezone: America/Los_Angeles
 announce_horizon_days: 90
 
 # Spam limits, applied to every run.
-max_actions_per_run: 15          # announcements + quote posts combined
-max_announcements_per_run: 10    # new announcements; the rest stay queued for later runs
+max_actions_per_run: 5          # announcements + quote posts combined
+max_announcements_per_run: 4    # new announcements; the rest stay queued for later runs
 post_delay_seconds: 40          # pause between posts
 
 # Muted sources post no NEW announcements, but events they already announced still
