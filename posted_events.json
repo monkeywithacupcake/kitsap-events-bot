@@ -54,6 +54,24 @@
       "time_text": null,
       "title": "Kitsap County Commissioners Regular Business Meeting"
     },
+    "kitsap_library:6a0e1b06caf93436005d2eae": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-06T14:17:14.353630-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-12T11:30:00-08:00",
+      "location": "Bremerton - Sylvan Way Library, 1301 Sylvan Way, Bremerton",
+      "post_cid": "bafyreidqe2mxij7cbvo2weiodgra67q476cgeeqsduvtfunkayxmjznkxq",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3ztz3lo7i2q",
+      "series_key": "sylvan way book group",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6a0e1b06caf93436005d2eae",
+      "start_datetime": "2026-12-12T10:00:00-08:00",
+      "time_text": null,
+      "title": "Sylvan Way Book Group"
+    },
     "kitsap_library:6a726cb174e3b8b75db797a2": {
       "all_day": false,
       "announced": true,
@@ -89,6 +107,24 @@
       "start_datetime": "2026-12-08T14:30:00-08:00",
       "time_text": null,
       "title": "Poulsbo Book Group"
+    },
+    "kitsap_library:6a88c7de4cb69d003e226c1e": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-06T14:17:14.353630-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-12T12:30:00-08:00",
+      "location": "Bremerton - Dr. Martin Luther King Jr. Library, 612 5th Street, Bremerton",
+      "post_cid": "bafyreiaedc5chubnbwpxox3taiznqgj3wrkjlayihhfd5l6mhzispmyzpe",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3zu2bx4qh26",
+      "series_key": "saturday stem build it",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6a88c7de4cb69d003e226c1e",
+      "start_datetime": "2026-12-12T11:00:00-08:00",
+      "time_text": null,
+      "title": "Saturday STEM: Build It!"
     },
     "kitsap_library:6a9a08d229a7dd0d6748f5a2": {
       "all_day": false,
@@ -234,6 +270,24 @@
       "time_text": null,
       "title": "Puget Sound Tech Support Presents: Cybersecurity for Seniors"
     },
+    "kitsap_library:6aea553a9b955d531f7cd860": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-06T14:17:14.353630-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-11T19:00:00-08:00",
+      "location": "Bremerton - Dr. Martin Luther King Jr. Library, 612 5th Street, Bremerton",
+      "post_cid": "bafyreihrnqybcshfdpr3ailx2kc2s65vxofpun6a3hpq7vvo34ecfgqsa4",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3ztwouckj25",
+      "series_key": "winter craft evening for all ages",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6aea553a9b955d531f7cd860",
+      "start_datetime": "2026-12-11T17:30:00-08:00",
+      "time_text": null,
+      "title": "Winter Craft Evening for All Ages"
+    },
     "kitsap_library:6aea6c439d27a000455583b2": {
       "all_day": false,
       "announced": true,
@@ -378,6 +432,24 @@
       "time_text": null,
       "title": "Big Top Gun Show"
     },
+    "kitsap_parks:766cumidga1ssvpcojtepatk5j": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-06T14:17:14.353630-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "community",
+      "end_datetime": "2026-12-12T15:00:00-08:00",
+      "location": "President's Hall, 1250 Fairgrounds Rd NW, Bremerton, WA 98311",
+      "post_cid": "bafyreib2rpu5pgfwwjek5gsepxoqwrdcbv474rhdwnmvg3np2boja7gmby",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3ztxv7d4f2c",
+      "series_key": "toys for tots",
+      "source_url": "https://belfair-wa.toysfortots.org/local-coordinator-sites/lco-sites/default.aspx?nPageID=0&nPreviewInd=0&nRedirectInd=3",
+      "start_datetime": "2026-12-12T08:00:00-08:00",
+      "time_text": null,
+      "title": "Toys For Tots"
+    },
     "meetings:kcac:2026-12-09": {
       "all_day": false,
       "announced": true,
@@ -433,6 +505,7 @@
       "title": "Port Orchard City Council Regular Meeting"
     }
   },
+  "last_scheduled_run_date": "2026-12-06",
   "series": {
     "adult craft mas": {
       "last_announced": "2026-12-05T20:12:35.753356-08:00"
@@ -479,14 +552,26 @@
     "puget sound tech support presents cybersecurity for seniors": {
       "last_announced": "2026-12-05T17:38:32.897726-08:00"
     },
+    "saturday stem build it": {
+      "last_announced": "2026-12-06T14:17:14.353630-08:00"
+    },
     "sound bath healing": {
       "last_announced": "2026-12-05T20:12:35.753356-08:00"
+    },
+    "sylvan way book group": {
+      "last_announced": "2026-12-06T14:17:14.353630-08:00"
     },
     "tiny tunes": {
       "last_announced": "2026-12-05T20:12:35.753356-08:00"
     },
+    "toys for tots": {
+      "last_announced": "2026-12-06T14:17:14.353630-08:00"
+    },
     "washington youth challenge academy commencement": {
       "last_announced": "2026-12-06T08:31:20.112795-08:00"
+    },
+    "winter craft evening for all ages": {
+      "last_announced": "2026-12-06T14:17:14.353630-08:00"
     }
   }
 }
