@@ -12,7 +12,7 @@ from bot.sources.kitsap_commissioners import KitsapCommissionersSource
 from bot.sources.kitsap_library import KitsapLibrarySource
 from bot.sources.kitsap_parks import KitsapParksSource
 from bot.sources.meetings import MeetingsSource
-from bot.sources.visit_kitsap import VisitKitsapSource
+#from bot.sources.visit_kitsap import VisitKitsapSource
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -34,7 +34,7 @@ SOURCES = [
 
     # ── Community events ──
     KitsapParksSource(),
-    VisitKitsapSource(),
+    #VisitKitsapSource(),
     # include_recurring=True would add ~700 weekly storytimes, book groups, etc.
     KitsapLibrarySource(include_recurring=False),
 ]

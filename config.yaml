@@ -4,10 +4,10 @@
 timezone: America/Los_Angeles
 
 # Only announce events that start within this many days.
-announce_horizon_days: 90
+announce_horizon_days: 59
 
 # Spam limits, applied to every run.
-max_actions_per_run: 5          # announcements + quote posts combined
+max_actions_per_run: 7         # announcements + quote posts combined
 max_announcements_per_run: 4    # new announcements; the rest stay queued for later runs
 post_delay_seconds: 40          # pause between posts
 
@@ -16,7 +16,7 @@ post_delay_seconds: 40          # pause between posts
 # Names: kitsap_commissioners, bainbridge, port_orchard, bremerton, meetings,
 #        kitsap_parks, visit_kitsap, kitsap_library
 muted_sources:
-  - visit_kitsap
+  #- visit_kitsap
 
 # Events whose title or description contains any of these are never posted, and
 # reminders stop for ones already posted. Whole words, any capitalization, and a

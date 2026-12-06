@@ -90,6 +90,24 @@
       "time_text": null,
       "title": "Poulsbo Book Group"
     },
+    "kitsap_library:6a9a08d229a7dd0d6748f5a2": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-06T07:08:18.007858-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-09T17:30:00-08:00",
+      "location": "Bainbridge Island Library, 1270 Madison Ave. N., Bainbridge Island",
+      "post_cid": "bafyreibrwrcwebb3fvucjeecxhh2ff4dh47ohzb4gyggdgiwhzoifgoyxi",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3z3xzipkm2r",
+      "series_key": "gingerbread house decorating",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6a9a08d229a7dd0d6748f5a2",
+      "start_datetime": "2026-12-09T16:00:00-08:00",
+      "time_text": null,
+      "title": "Gingerbread House Decorating"
+    },
     "kitsap_library:6aa1c4ab101eb7003f2ecaef": {
       "all_day": false,
       "announced": true,
@@ -198,6 +216,24 @@
       "time_text": null,
       "title": "Puget Sound Tech Support Presents: Cybersecurity for Seniors"
     },
+    "kitsap_library:6aea6c439d27a000455583b2": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-06T07:08:18.007858-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-10T11:00:00-08:00",
+      "location": "Manchester Library, 8067 E. Main Street, Port Orchard",
+      "post_cid": "bafyreifah3jzzhg53c2baeugrbgz743frcpomsrmglwrwo2lcazvhiobue",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3z3z7rfhf2z",
+      "series_key": "holiday preschool storytime",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6aea6c439d27a000455583b2",
+      "start_datetime": "2026-12-10T10:15:00-08:00",
+      "time_text": null,
+      "title": "Holiday Preschool Storytime"
+    },
     "kitsap_library:6aeb92e49dbc2b002c936516": {
       "all_day": false,
       "announced": true,
@@ -215,6 +251,42 @@
       "start_datetime": "2026-12-09T13:00:00-08:00",
       "time_text": null,
       "title": "Adult Craft-mas"
+    },
+    "kitsap_library:6aed29208389bd86bfa4b06a": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-06T07:08:18.007858-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-10T17:00:00-08:00",
+      "location": "Manchester Library, 8067 E. Main Street, Port Orchard",
+      "post_cid": "bafyreiblnz5hiqr5yfzakkwkbxdlhwhjv2c2j2xpknctnb6mju4qvsvxby",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3z42g2q7k2q",
+      "series_key": "letter tile holiday ornaments",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6aed29208389bd86bfa4b06a",
+      "start_datetime": "2026-12-10T16:00:00-08:00",
+      "time_text": null,
+      "title": "Letter Tile Holiday Ornaments"
+    },
+    "kitsap_library:6aee5cda377296003a51a0ed": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-06T07:08:18.007858-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-10T17:30:00-08:00",
+      "location": "Kingston Library, 26159 Dulay Rd. NE, Kingston",
+      "post_cid": "bafyreicvejogh2wofr2pzno3awt7syacqzsar5stqir526ar6l4jzdlnmq",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3z43mdxen25",
+      "series_key": "lego lounge",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6aee5cda377296003a51a0ed",
+      "start_datetime": "2026-12-10T16:15:00-08:00",
+      "time_text": null,
+      "title": "LEGO Lounge"
     },
     "kitsap_parks:586lu7v11g3jg12arul1m9ekka": {
       "all_day": false,
@@ -296,11 +368,23 @@
     "big top gun show": {
       "last_announced": "2026-12-05T16:15:36.611571-08:00"
     },
+    "gingerbread house decorating": {
+      "last_announced": "2026-12-06T07:08:18.007858-08:00"
+    },
     "holiday craft and a movie for adults": {
       "last_announced": "2026-12-05T16:15:36.611571-08:00"
     },
+    "holiday preschool storytime": {
+      "last_announced": "2026-12-06T07:08:18.007858-08:00"
+    },
     "kingston goes to the movies the apartment 1960": {
       "last_announced": "2026-12-05T17:38:32.897726-08:00"
+    },
+    "lego lounge": {
+      "last_announced": "2026-12-06T07:08:18.007858-08:00"
+    },
+    "letter tile holiday ornaments": {
+      "last_announced": "2026-12-06T07:08:18.007858-08:00"
     },
     "little learners bingo": {
       "last_announced": "2026-12-05T17:38:32.897726-08:00"
