@@ -14,8 +14,11 @@ FEED = "https://www.bremertonwa.gov/common/modules/iCalendar/iCalendar.aspx?catI
 # 41 Design Review Board, 30 Parks & Recreation Commission, 51 Complete Streets Committee.
 CATEGORIES = {
     14: "City Council",
-    29: "Planning Commission",
     24: "Council Districts (town halls)",
+    25: "Finance, Investment and Parking Committee",
+    27: "Public Works Committee",
+    29: "Planning Commission",
+    49: "Public Safety and Parks Committee",
     51: "Complete Streets"
 }
 
