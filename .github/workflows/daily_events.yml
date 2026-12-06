@@ -3,12 +3,15 @@ name: Daily Kitsap events
 on:
   schedule:
     # GitHub cron runs in UTC and doesn't know about daylight saving, so we schedule
-    # both 15:00 and 16:00 UTC. The bot only posts on the first run at or after
+    # both 15:23 and 16:23 UTC. The bot only posts on the first run at or after
     # 7:50 AM Pacific each day (see config.yaml) and skips the other one:
-    #   summer (PDT): 15:00 UTC = 8 AM  -> posts;  16:00 UTC = 9 AM -> skips
-    #   winter (PST): 15:00 UTC = 7 AM  -> skips;  16:00 UTC = 8 AM -> posts
-    - cron: "0 15 * * *"
-    - cron: "0 16 * * *"
+    #   summer (PDT): 15:23 UTC = 8:23 AM -> posts;  16:23 UTC = 9:23 AM -> skips
+    #   winter (PST): 15:23 UTC = 7:23 AM -> skips;  16:23 UTC = 8:23 AM -> posts
+    # Minute 23 rather than :00 because GitHub delays scheduled runs most at the top
+    # of the hour, when everyone's crons fire. Runs can still be late; the gate
+    # above makes a late run post once and not twice.
+    - cron: "23 15 * * *"
+    - cron: "23 16 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
