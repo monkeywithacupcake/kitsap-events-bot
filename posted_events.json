@@ -162,6 +162,24 @@
       "time_text": null,
       "title": "Holiday Craft and a Movie for Adults"
     },
+    "kitsap_library:6adbefbaebad220045479665": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-06T08:31:20.112795-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-11T16:00:00-08:00",
+      "location": "Silverdale Library, 3650 NW Anderson Hill Road, Suite 101, Silverdale",
+      "post_cid": "bafyreibkn4fqqvx6atimkkplmwbpkgdxmmlijh642mewgzxb6wzldaiale",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3zapsem3s2r",
+      "series_key": "makerspace lab",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6adbefbaebad220045479665",
+      "start_datetime": "2026-12-11T14:00:00-08:00",
+      "time_text": null,
+      "title": "Makerspace Lab"
+    },
     "kitsap_library:6adce01d7b0eb473bbdb3ac1": {
       "all_day": false,
       "announced": true,
@@ -288,6 +306,60 @@
       "time_text": null,
       "title": "LEGO Lounge"
     },
+    "kitsap_library:6aef9c459d27a0004556658a": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-06T08:31:20.112795-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-10T18:30:00-08:00",
+      "location": "Bremerton - Sylvan Way Library, 1301 Sylvan Way, Bremerton",
+      "post_cid": "bafyreiawiluiccmi24fbvdxsc5ubk72yteayeoyz4hym7g4sxqlfhkwiiy",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3zam77gqp2c",
+      "series_key": "craft night for adults gift wrap party",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6aef9c459d27a0004556658a",
+      "start_datetime": "2026-12-10T17:00:00-08:00",
+      "time_text": null,
+      "title": "Craft Night For Adults: Gift Wrap Party"
+    },
+    "kitsap_library:6afce721d7e98e002c538aac": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-06T08:31:20.112795-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-11T12:00:00-08:00",
+      "location": "Port Orchard Library, 87 Sidney Ave., Port Orchard",
+      "post_cid": "bafyreide3yjnjiyxsubrc47wfcfj76zlfjyivqh3xgdgb5o42w7uw5tsh4",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3zaolz4o52v",
+      "series_key": "mikey the rad scientist presents winter wonderland",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6afce721d7e98e002c538aac",
+      "start_datetime": "2026-12-11T11:15:00-08:00",
+      "time_text": null,
+      "title": "Mikey the Rad Scientist Presents Winter Wonderland"
+    },
+    "kitsap_parks:172l9uu21kaa27csd79pbk06sv": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-06T08:31:20.112795-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "community",
+      "end_datetime": "2026-12-11T13:00:00-08:00",
+      "location": "Kitsap Sun Pavilion, 1200 Fairgrounds Rd NW, Bremerton, WA 98311",
+      "post_cid": "bafyreia6u6espggt65v2dl5bfscjbbu2dnapywzolscxjb7xrhtzatx2fi",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3zanfmorq25",
+      "series_key": "washington youth challenge academy commencement",
+      "source_url": "https://www.kitsap.gov/parks/Pages/EventsCalendar.aspx",
+      "start_datetime": "2026-12-11T07:00:00-08:00",
+      "time_text": null,
+      "title": "Washington Youth Challenge Academy Commencement"
+    },
     "kitsap_parks:586lu7v11g3jg12arul1m9ekka": {
       "all_day": false,
       "announced": true,
@@ -368,6 +440,9 @@
     "big top gun show": {
       "last_announced": "2026-12-05T16:15:36.611571-08:00"
     },
+    "craft night for adults gift wrap party": {
+      "last_announced": "2026-12-06T08:31:20.112795-08:00"
+    },
     "gingerbread house decorating": {
       "last_announced": "2026-12-06T07:08:18.007858-08:00"
     },
@@ -389,6 +464,12 @@
     "little learners bingo": {
       "last_announced": "2026-12-05T17:38:32.897726-08:00"
     },
+    "makerspace lab": {
+      "last_announced": "2026-12-06T08:31:20.112795-08:00"
+    },
+    "mikey the rad scientist presents winter wonderland": {
+      "last_announced": "2026-12-06T08:31:20.112795-08:00"
+    },
     "one on one career appointments": {
       "last_announced": "2026-12-05T20:12:35.753356-08:00"
     },
@@ -403,6 +484,9 @@
     },
     "tiny tunes": {
       "last_announced": "2026-12-05T20:12:35.753356-08:00"
+    },
+    "washington youth challenge academy commencement": {
+      "last_announced": "2026-12-06T08:31:20.112795-08:00"
     }
   }
 }
