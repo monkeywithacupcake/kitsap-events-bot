@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import logging
+import re
 from collections import defaultdict
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta
@@ -34,6 +35,16 @@ class Settings:
     #: Source names that post no new announcements. Their already-announced
     #: events still get reminders, and their queue resumes when unmuted.
     muted_sources: Set[str] = field(default_factory=set)
+    #: Words/phrases that block an event (whole words, any case, plural "s" allowed),
+    #: checked against the title and description.
+    blocked_words: List[str] = field(default_factory=list)
+
+    def blocked_match(self, *texts: str) -> Optional[str]:
+        """Return the first blocked word found in the texts, or None."""
+        for w in self.blocked_words:
+            if w and re.search(r"\b" + re.escape(w.strip()) + r"s?\b", " ".join(t or "" for t in texts), re.I):
+                return w
+        return None
 
     def rule(self, category: Optional[str]) -> CategoryRule:
         return self.categories.get(category or "community", CategoryRule())
@@ -101,6 +112,15 @@ def plan_run(events: List[Event], state: dict, now: datetime, settings: Settings
     # can never hide an unmuted source's listing of the same event.
     events = [e for e in events
               if e.event_id.split(":", 1)[0] not in settings.muted_sources or e.event_id in state["events"]]
+    # Blocked words drop the event entirely, including reminders for ones already posted.
+    kept = []
+    for e in events:
+        word = settings.blocked_match(e.title, e.description)
+        if word:
+            log.info("Blocked (%r): %s [%s]", word, e.title, e.event_id)
+        else:
+            kept.append(e)
+    events = kept
     live = dedupe([e for e in events if e.effective_end > now], state, tz)
     by_id = {e.event_id: e for e in live}
     candidates: List[Action] = []
@@ -112,7 +132,7 @@ def plan_run(events: List[Event], state: dict, now: datetime, settings: Settings
             if eid.split(":", 1)[0] not in failed_sources:
                 continue  # no longer listed (probably cancelled), so don't remind people about it
             ev = record_to_event(eid, rec)
-            if ev.effective_end <= now:
+            if ev.effective_end <= now or settings.blocked_match(ev.title):
                 continue
         d = days_until(ev)
         if not rec.get("bumped_day_of") and d == 0:

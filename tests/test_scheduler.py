@@ -162,3 +162,20 @@ def test_muted_source_keeps_reminders_and_resumes():
 
     plan = plan_run([new], {"events": {}, "series": {}}, START, Settings())
     assert [a.event.event_id for a in plan.actions] == ["vk:2"]  # unmuted: queue resumes
+
+
+def test_blocked_words_drop_events_and_reminders():
+    settings = Settings(blocked_words=["gun", "firearm"])
+    posted = ev("parks:1", "Big Top Gun Show", days=0, hour=12)
+    state = {"events": {"parks:1": new_record(posted, 3, "at://p", "cid", START - timedelta(days=3))},
+             "series": {}}
+    state["events"]["parks:1"]["bumped_day_of"] = False
+    events = [posted,
+              ev("parks:2", "Firearms Safety Expo", days=3),
+              ev("parks:3", "Begun Again: a play", days=3),
+              ev("parks:4", "Craft Fair", days=3)]
+    plan = plan_run(events, state, START, settings)
+    assert [a.event.event_id for a in plan.actions] == ["parks:3", "parks:4"]
+    # Also holds when the source failed and the event comes back from state.
+    plan = plan_run([], state, START, settings, failed_sources={"parks"})
+    assert plan.actions == []

@@ -69,6 +69,20 @@ A muted source posts no **new** announcements, but events it already announced s
 
 Don't remove a source from `SOURCES` just to pause it. The bot would treat its already-announced events as cancelled and skip their reminders.
 
+## Blocking words
+
+To keep certain events off the feed whatever source they come from, list words under `blocked_words` in `config.yaml`:
+
+```yaml
+blocked_words:
+  - block this phrase
+  - monkeyface
+```
+
+An event is dropped when its title or description contains one of these as a whole word, in any capitalization. A plural "s" also counts, so `monkeyface` blocks "MonkeyFace Show" and "monkeyfaces" but not "bugmonkeyface". Phrases like `block this phrase` work too. Unlike muting, blocking also stops reminders for events that were already posted. Each blocked event is logged as `Blocked ('gun'): ...`.
+
+NOTE if identifying a new thing to block after it has posted, you have to manually delete the first post.
+
 ## Spam safeguards to avoid being annoying
 
 Caps and stuff are variables that can be adjusted in the config.yaml, so this is easy to fiddle with. I keep changing them, so if you are looking at kitsap events - the actual settings should be trusted over this README.

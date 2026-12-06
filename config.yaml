@@ -18,6 +18,15 @@ post_delay_seconds: 40          # pause between posts
 muted_sources:
   - visit_kitsap
 
+# Events whose title or description contains any of these are never posted, and
+# reminders stop for ones already posted. Whole words, any capitalization, and a
+# plural "s" also matches ("gun" blocks "Gun Show" and "guns", not "Begun").
+# Phrases work too: "gun show". I know some people will not appreciate this, but
+# this is a way to test blocking words and phrases from posting. 
+blocked_words:
+  - gun show
+  - firearm
+
 # Recurring events (the same title on many dates) are announced once, then not
 # again until this many days after the announcement.
 series_cooldown_days: 30

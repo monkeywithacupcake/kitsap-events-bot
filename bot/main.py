@@ -108,6 +108,7 @@ def main(argv=None) -> int:
             for name, c in categories.items()
         },
         muted_sources=set(cfg.get("muted_sources") or []),
+        blocked_words=[str(w) for w in (cfg.get("blocked_words") or [])],
     )
     unknown = settings.muted_sources - {s.name for s in SOURCES}
     if unknown:
