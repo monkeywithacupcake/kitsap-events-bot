@@ -6,7 +6,7 @@ A Bluesky bot that collects community events from around Kitsap County, WA, and 
 2. **One week out**: a quote post of the announcement with a short reminder ("Coming up next week in Kitsap:").
 3. **Day of**: a quote post that morning ("Happening today in Kitsap:").
 
-It runs once a day on GitHub Actions around 8:30 AM Pacific and stores what it has posted in `posted_events.json`, which it commits back to the repo. (uses 2 cron jobs to handle the daylight time madness, but only posts once)
+It runs once a day on GitHub Actions around 8:30 AM Pacific and stores what it has posted in `posted_events.json`, which it commits back to the repo. (uses 2 cron jobs to handle the daylight time madness plus a midday backup in case GitHub drops a run, but only posts once a day)
 
 This repository is setup with a lot of description and comments, so it should be straightforward for other folks to copy and use for another jurisdiction.  See the info about running locally (below) for the easist ways to test IMO.
 

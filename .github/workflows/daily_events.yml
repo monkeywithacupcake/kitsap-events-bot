@@ -10,8 +10,11 @@ on:
     # Minute 23 rather than :00 because GitHub delays scheduled runs most at the top
     # of the hour, when everyone's crons fire. Runs can still be late; the gate
     # above makes a late run post once and not twice.
+    # 20:23 UTC (12:23 PM PST / 1:23 PM PDT) is a backup: GitHub sometimes drops
+    # scheduled runs entirely, and this one only posts if the morning runs didn't.
     - cron: "23 15 * * *"
     - cron: "23 16 * * *"
+    - cron: "23 20 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
