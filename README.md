@@ -29,7 +29,7 @@ Your bot will use something different.
 Public meetings are the main point of this bot. They're posted differently from other events:
 
 - **Labeled:** every announcement starts with `🏛️ PUBLIC MEETING` and ends with `🗣️ Open to all · public comment welcome`.
-- **Announced 7 days before** each meeting, with a quote post on the day. They aren't announced months ahead.
+- **Announced 6 days before** each meeting, with a quote post on the day. They aren't announced months ahead. Not 7, because a weekly meeting would then get next week's announcement in the same batch as today's reminder.
 - **Every meeting gets its own post.** A twice-monthly board meeting is never grouped or held back by the recurring-event cooldown.
 - **Meetings go first** when the daily cap is hit.
 

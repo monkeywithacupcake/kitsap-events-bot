@@ -58,7 +58,7 @@ categories:
     label: "🏛️ PUBLIC MEETING"
     extra_line: "🗣️ Open to all · public comment welcome"
     priority: 0
-    announce_days_before: 7
+    announce_days_before: 6   # not 7: weekly meetings would get next week's announcement in the same batch as today's reminder
     group_recurring: false
     phrases:
       one_week:   # only used if announce_days_before is raised above 7
