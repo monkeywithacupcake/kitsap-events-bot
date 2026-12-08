@@ -1,5 +1,23 @@
 {
   "events": {
+    "bainbridge:4172": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-07T16:29:04.942767-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "civic",
+      "end_datetime": "2026-12-14T18:00:00-08:00",
+      "location": "280 Madison Ave N, Bainbridge Island",
+      "post_cid": "bafyreifymh5bwdmhalcrifwctmmi7ldvokcrjog7ccutfob3ew253y5dvi",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n44ltsnun627",
+      "series_key": "bainbridge island race equity advisory committee meeting",
+      "source_url": "https://bainbridgeislandwa.portal.civicclerk.com/event/4172",
+      "start_datetime": "2026-12-14T15:00:00-08:00",
+      "time_text": null,
+      "title": "Bainbridge Island Race Equity Advisory Committee Meeting"
+    },
     "bainbridge:7937": {
       "all_day": false,
       "announced": true,
@@ -36,13 +54,50 @@
       "time_text": null,
       "title": "Bremerton City Council Study Session"
     },
+    "bremerton:4012": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-07T16:29:04.942767-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "civic",
+      "end_datetime": "2026-12-14T18:30:00-08:00",
+      "location": "Subway Community Room - 3850 Kitsap Way Bremerton WA 98312",
+      "post_cid": "bafyreiftyawoi7mebrh7crpjhaex6xeco5ctncmdkloenrjk7ki6ujyj4y",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n44luyzzed23",
+      "series_key": "bremerton district 6 town hall meeting",
+      "source_url": "https://www.bremertonwa.gov/Calendar.aspx?EID=4012",
+      "start_datetime": "2026-12-14T17:00:00-08:00",
+      "time_text": null,
+      "title": "Bremerton District 6 Town Hall Meeting"
+    },
+    "kitsap_commissioners:43": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-07T16:29:04.942767-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "civic",
+      "end_datetime": "2026-12-14T13:00:00-08:00",
+      "location": "Commissioners Chambers, Port Orchard (or on Zoom)",
+      "post_cid": "bafyreihpztb2iha3qlg22fcglkjyibnllm5xjjhgklqgpmq4frq6jddpma",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n44lsmae4o26",
+      "series_key": "kitsap county commissioners regular business meeting",
+      "source_url": "https://agendasuite.org/iip/kitsap/meeting/details/43",
+      "start_datetime": "2026-12-14T10:00:00-08:00",
+      "time_text": null,
+      "title": "Kitsap County Commissioners Regular Business Meeting"
+    },
     "kitsap_commissioners:44": {
       "all_day": false,
       "announced": true,
       "announced_at": "2026-12-05T13:43:45.870065-08:00",
       "bumped_1w": true,
       "bumped_1w_skipped": true,
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n44lrfsw2l23",
       "category": "civic",
       "end_datetime": "2026-12-07T20:30:00-08:00",
       "location": "Commissioners Chambers, Port Orchard (or on Zoom)",
@@ -186,7 +241,8 @@
       "announced_at": "2026-12-05T16:15:36.611571-08:00",
       "bumped_1w": true,
       "bumped_1w_skipped": true,
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n44lw7gct72f",
       "category": "library",
       "end_datetime": "2026-12-07T17:30:00-08:00",
       "location": "Port Orchard Library, 87 Sidney Ave., Port Orchard",
@@ -251,6 +307,24 @@
       "start_datetime": "2026-12-09T10:30:00-08:00",
       "time_text": null,
       "title": "Tiny Tunes"
+    },
+    "kitsap_library:6add2f93de685359098b5c21": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-07T16:29:04.942767-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-12T16:00:00-08:00",
+      "location": "Poulsbo Library, 700 NE Lincoln Road, Poulsbo",
+      "post_cid": "bafyreiboucgxhcu3dowaeftu27w6mom4ysl2pdsu6z6ysovg4e6izywsny",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n44lxfru6r25",
+      "series_key": "tween hangout cozy crafts and games",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6add2f93de685359098b5c21",
+      "start_datetime": "2026-12-12T14:00:00-08:00",
+      "time_text": null,
+      "title": "Tween Hangout: Cozy Crafts and Games"
     },
     "kitsap_library:6ae10154e06996003a865008": {
       "all_day": false,
@@ -414,24 +488,6 @@
       "time_text": null,
       "title": "Washington Youth Challenge Academy Commencement"
     },
-    "kitsap_parks:586lu7v11g3jg12arul1m9ekka": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-05T16:15:36.611571-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": false,
-      "category": "community",
-      "end_datetime": "2026-12-06T16:00:00-08:00",
-      "location": "Van Zee, 1274 Fairgrounds Rd NW, Bremerton, WA 98311",
-      "post_cid": "bafyreiextz6wlmu2rqon3fbtfntqqmnpc2auggtatch4oylv3dctzqr57a",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3xk65j53s2t",
-      "series_key": "big top gun show",
-      "source_url": "https://bigtoppromos.com/",
-      "start_datetime": "2026-12-06T08:00:00-08:00",
-      "time_text": null,
-      "title": "Big Top Gun Show"
-    },
     "kitsap_parks:766cumidga1ssvpcojtepatk5j": {
       "all_day": false,
       "announced": true,
@@ -566,6 +622,9 @@
     },
     "toys for tots": {
       "last_announced": "2026-12-06T14:17:14.353630-08:00"
+    },
+    "tween hangout cozy crafts and games": {
+      "last_announced": "2026-12-07T16:29:04.942767-08:00"
     },
     "washington youth challenge academy commencement": {
       "last_announced": "2026-12-06T08:31:20.112795-08:00"
