@@ -14,6 +14,11 @@ log = logging.getLogger(__name__)
 
 ANNOUNCE, BUMP_1W, BUMP_DAY_OF = "announce", "bump_1w", "bump_day_of"
 
+#: A day-of reminder for a timed event that has already started is only sent if at
+#: least this much of it is left (e.g. a festival running until evening). All-day
+#: events always get theirs.
+DAY_OF_MIN_REMAINING = timedelta(hours=2)
+
 
 @dataclass
 class CategoryRule:
@@ -98,6 +103,16 @@ def dedupe(events: Iterable[Event], state: dict, tz) -> List[Event]:
     return out
 
 
+def worth_day_of_reminder(ev: Event, now: datetime) -> bool:
+    """Skip "this is today!" once a timed event is under way with little time left.
+
+    Events with no listed end time are skipped once they start, since their end is a guess.
+    """
+    if ev.all_day or now < ev.start_datetime:
+        return True
+    return ev.end_datetime is not None and ev.end_datetime - now >= DAY_OF_MIN_REMAINING
+
+
 def plan_run(events: List[Event], state: dict, now: datetime, settings: Settings,
              failed_sources: Optional[Set[str]] = None) -> Plan:
     failed_sources = failed_sources or set()
@@ -136,7 +151,8 @@ def plan_run(events: List[Event], state: dict, now: datetime, settings: Settings
                 continue
         d = days_until(ev)
         if not rec.get("bumped_day_of") and d == 0:
-            candidates.append(Action(BUMP_DAY_OF, ev, d))
+            if worth_day_of_reminder(ev, now):
+                candidates.append(Action(BUMP_DAY_OF, ev, d))
         elif not rec.get("bumped_1w") and 6 <= d <= 7:
             candidates.append(Action(BUMP_1W, ev, d))
 

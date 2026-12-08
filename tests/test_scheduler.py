@@ -179,3 +179,19 @@ def test_blocked_words_drop_events_and_reminders():
     # Also holds when the source failed and the event comes back from state.
     plan = plan_run([], state, START, settings, failed_sources={"parks"})
     assert plan.actions == []
+
+
+def test_day_of_reminder_skipped_once_event_is_mostly_over():
+    from bot.scheduler import worth_day_of_reminder
+    now = START.replace(hour=14)
+    def timed(h_start, h_end):
+        return Event(event_id="x:1", title="T", start_datetime=now.replace(hour=h_start),
+                     end_datetime=now.replace(hour=h_end) if h_end else None, location="", description="",
+                     source_url="")
+    assert worth_day_of_reminder(timed(16, 17), now)          # hasn't started
+    assert not worth_day_of_reminder(timed(13, 15), now)      # 90-min class, 1h left
+    assert worth_day_of_reminder(timed(10, 18), now)          # festival, 4h left
+    assert not worth_day_of_reminder(timed(13, None), now)    # started, end unknown
+    all_day = Event(event_id="x:2", title="T", start_datetime=now.replace(hour=0), end_datetime=None,
+                    location="", description="", source_url="", all_day=True)
+    assert worth_day_of_reminder(all_day, now)
