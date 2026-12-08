@@ -90,25 +90,6 @@
       "time_text": null,
       "title": "Kitsap County Commissioners Regular Business Meeting"
     },
-    "kitsap_commissioners:44": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-05T13:43:45.870065-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n44lrfsw2l23",
-      "category": "civic",
-      "end_datetime": "2026-12-07T20:30:00-08:00",
-      "location": "Commissioners Chambers, Port Orchard (or on Zoom)",
-      "post_cid": "bafyreigtd4izk7v3z3rbawpszlu6akbgnq24x7hagddgsvaxkbeemtb5iu",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3xbm5h7vq2b",
-      "series_key": "kitsap county commissioners regular business meeting",
-      "source_url": "https://agendasuite.org/iip/kitsap/meeting/details/44",
-      "start_datetime": "2026-12-07T17:30:00-08:00",
-      "time_text": null,
-      "title": "Kitsap County Commissioners Regular Business Meeting"
-    },
     "kitsap_library:6a0e1b06caf93436005d2eae": {
       "all_day": false,
       "announced": true,
@@ -235,24 +216,22 @@
       "time_text": null,
       "title": "Kingston Goes To The Movies: The Apartment (1960)"
     },
-    "kitsap_library:6ab2bb8a607483003828c4f8": {
+    "kitsap_library:6ac92fb4e8cf1c005cb0fc4c": {
       "all_day": false,
       "announced": true,
-      "announced_at": "2026-12-05T16:15:36.611571-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n44lw7gct72f",
+      "announced_at": "2026-12-07T20:30:13.569619-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
       "category": "library",
-      "end_datetime": "2026-12-07T17:30:00-08:00",
-      "location": "Port Orchard Library, 87 Sidney Ave., Port Orchard",
-      "post_cid": "bafyreichwqvnd47s2jnlq655ylkzrwwxzg4bfc3pmfbaqvo5id4ue7zkam",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3xk7dsjzq2b",
-      "series_key": "holiday craft and a movie for adults",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6ab2bb8a607483003828c4f8",
-      "start_datetime": "2026-12-07T16:00:00-08:00",
+      "end_datetime": "2026-12-15T11:30:00-08:00",
+      "location": "Bremerton - Sylvan Way Library, 1301 Sylvan Way, Bremerton",
+      "post_cid": "bafyreihxnkgczonkslafe6kqangi7lxg62k4ignwyujxfylvisam43rq2a",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n44zd4akqf2z",
+      "series_key": "tuesday non fiction book group",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6ac92fb4e8cf1c005cb0fc4c",
+      "start_datetime": "2026-12-15T10:00:00-08:00",
       "time_text": null,
-      "title": "Holiday Craft and a Movie for Adults"
+      "title": "Tuesday Non Fiction Book Group"
     },
     "kitsap_library:6adbefbaebad220045479665": {
       "all_day": false,
@@ -325,6 +304,23 @@
       "start_datetime": "2026-12-12T14:00:00-08:00",
       "time_text": null,
       "title": "Tween Hangout: Cozy Crafts and Games"
+    },
+    "kitsap_library:6ae0ff8c29c3d6003332cde4": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-07T20:30:13.569619-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-15T16:00:00-08:00",
+      "location": "Bainbridge Island Library, 1270 Madison Ave. N., Bainbridge Island",
+      "post_cid": "bafyreiblpomfdlznxk7owsbfzvydodmqzn2olfw4iwz2rj5cehih53jh7a",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n44zecn33s2x",
+      "series_key": "kitsap peninsula mycological society the mushrooms of kitsap",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6ae0ff8c29c3d6003332cde4",
+      "start_datetime": "2026-12-15T15:00:00-08:00",
+      "time_text": null,
+      "title": "Kitsap Peninsula Mycological Society: The Mushrooms of Kitsap"
     },
     "kitsap_library:6ae10154e06996003a865008": {
       "all_day": false,
@@ -470,6 +466,42 @@
       "time_text": null,
       "title": "Mikey the Rad Scientist Presents Winter Wonderland"
     },
+    "kitsap_library:6b10ac3ca2cc91003a51e512": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-07T20:30:13.569619-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-13T16:00:00-08:00",
+      "location": "Bainbridge Island Library, 1270 Madison Ave. N., Bainbridge Island",
+      "post_cid": "bafyreiedychysyrcbye5zurdq7yivoylta2p3ox5hgbzl2c7534tovnlou",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n44zanmvhb2v",
+      "series_key": "friends of the bainbridge library book sale",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b10ac3ca2cc91003a51e512",
+      "start_datetime": "2026-12-13T12:00:00-08:00",
+      "time_text": null,
+      "title": "Friends of the Bainbridge Library Book Sale"
+    },
+    "kitsap_library:6b1752f3d1d542002ccc3839": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-07T20:30:13.569619-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-16T00:00:00-08:00",
+      "location": "Kingston Library, 26159 Dulay Rd. NE, Kingston",
+      "post_cid": "bafyreigflfn66imulvglue753extblpipcv6abfulzlc2qxmrgw7jr3i4u",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n44zbvtona25",
+      "series_key": "take and make jingle bell bracelets",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b1752f3d1d542002ccc3839",
+      "start_datetime": "2026-12-14T00:00:00-08:00",
+      "time_text": null,
+      "title": "Take & Make: Jingle Bell Bracelets"
+    },
     "kitsap_parks:172l9uu21kaa27csd79pbk06sv": {
       "all_day": false,
       "announced": true,
@@ -561,7 +593,7 @@
       "title": "Port Orchard City Council Regular Meeting"
     }
   },
-  "last_scheduled_run_date": "2026-12-06",
+  "last_scheduled_run_date": "2026-12-07",
   "series": {
     "adult craft mas": {
       "last_announced": "2026-12-05T20:12:35.753356-08:00"
@@ -571,6 +603,9 @@
     },
     "craft night for adults gift wrap party": {
       "last_announced": "2026-12-06T08:31:20.112795-08:00"
+    },
+    "friends of the bainbridge library book sale": {
+      "last_announced": "2026-12-07T20:30:13.569619-08:00"
     },
     "gingerbread house decorating": {
       "last_announced": "2026-12-06T07:08:18.007858-08:00"
@@ -583,6 +618,9 @@
     },
     "kingston goes to the movies the apartment 1960": {
       "last_announced": "2026-12-05T17:38:32.897726-08:00"
+    },
+    "kitsap peninsula mycological society the mushrooms of kitsap": {
+      "last_announced": "2026-12-07T20:30:13.569619-08:00"
     },
     "lego lounge": {
       "last_announced": "2026-12-06T07:08:18.007858-08:00"
@@ -617,11 +655,17 @@
     "sylvan way book group": {
       "last_announced": "2026-12-06T14:17:14.353630-08:00"
     },
+    "take and make jingle bell bracelets": {
+      "last_announced": "2026-12-07T20:30:13.569619-08:00"
+    },
     "tiny tunes": {
       "last_announced": "2026-12-05T20:12:35.753356-08:00"
     },
     "toys for tots": {
       "last_announced": "2026-12-06T14:17:14.353630-08:00"
+    },
+    "tuesday non fiction book group": {
+      "last_announced": "2026-12-07T20:30:13.569619-08:00"
     },
     "tween hangout cozy crafts and games": {
       "last_announced": "2026-12-07T16:29:04.942767-08:00"
