@@ -24,7 +24,8 @@
       "announced_at": "2026-12-05T13:43:45.870065-08:00",
       "bumped_1w": true,
       "bumped_1w_skipped": true,
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n472riwh7l23",
       "category": "civic",
       "end_datetime": "2026-12-08T21:00:00-08:00",
       "location": "Council Chambers, Bainbridge Island City Hall, 280 Madison Ave N",
@@ -90,6 +91,24 @@
       "time_text": null,
       "title": "Kitsap County Commissioners Regular Business Meeting"
     },
+    "kitsap_library:693775fa8b29ea2800c34a47": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-08T16:02:51.990828-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-15T19:00:00-08:00",
+      "location": "Port Orchard Library, 87 Sidney Ave., Port Orchard",
+      "post_cid": "bafyreicj6kfjsjtnh5eucxfy76565ffurcps5hp7xybemzi4odwu2o5o3a",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n472v3sigx2t",
+      "series_key": "port orchard book group",
+      "source_url": "https://krl.bibliocommons.com/v2/events/693775fa8b29ea2800c34a47",
+      "start_datetime": "2026-12-15T18:00:00-08:00",
+      "time_text": null,
+      "title": "Port Orchard Book Group"
+    },
     "kitsap_library:6a0e1b06caf93436005d2eae": {
       "all_day": false,
       "announced": true,
@@ -114,7 +133,8 @@
       "announced_at": "2026-12-05T20:12:35.753356-08:00",
       "bumped_1w": true,
       "bumped_1w_skipped": true,
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n472tvjaj62x",
       "category": "library",
       "end_datetime": "2026-12-08T18:30:00-08:00",
       "location": "Poulsbo Library, 700 NE Lincoln Road, Poulsbo",
@@ -126,23 +146,22 @@
       "time_text": null,
       "title": "Sound Bath Healing"
     },
-    "kitsap_library:6a727bf9cca66c2f00a841cd": {
+    "kitsap_library:6a88c60a4cb69d003e226b99": {
       "all_day": false,
       "announced": true,
-      "announced_at": "2026-12-05T17:38:32.897726-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
+      "announced_at": "2026-12-08T16:02:51.990828-08:00",
+      "bumped_1w": false,
       "bumped_day_of": false,
       "category": "library",
-      "end_datetime": "2026-12-08T16:00:00-08:00",
-      "location": "Poulsbo Library, 700 NE Lincoln Road, Poulsbo",
-      "post_cid": "bafyreighyhritbvilbkqi4qtlxxsfrulhsgrzsbt5bvi4clcihwth2xwkm",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3xose5aoj2f",
-      "series_key": "poulsbo book group",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6a727bf9cca66c2f00a841cd",
-      "start_datetime": "2026-12-08T14:30:00-08:00",
+      "end_datetime": "2026-12-16T16:30:00-08:00",
+      "location": "Bremerton - Dr. Martin Luther King Jr. Library, 612 5th Street, Bremerton",
+      "post_cid": "bafyreidkuf5shsdq34ukksziuiaym7t5dfharidhwowhdksfx5nhifz2ny",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n472yorzy225",
+      "series_key": "arts and crafts make your own wrapping paper",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6a88c60a4cb69d003e226b99",
+      "start_datetime": "2026-12-16T15:00:00-08:00",
       "time_text": null,
-      "title": "Poulsbo Book Group"
+      "title": "Arts & Crafts: Make Your Own Wrapping Paper"
     },
     "kitsap_library:6a88c7de4cb69d003e226c1e": {
       "all_day": false,
@@ -198,29 +217,12 @@
       "time_text": null,
       "title": "One-On-One Career Appointments"
     },
-    "kitsap_library:6aa9cbc560748300382730e6": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-05T17:38:32.897726-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": false,
-      "category": "library",
-      "end_datetime": "2026-12-08T15:00:00-08:00",
-      "location": "Firehouse Theater, 11171 Northeast State Highway 104, Kingston",
-      "post_cid": "bafyreie3wznrhtxro4zjpggcrk7r6zwnrmee6uq6ag2ssrhncn4oaopbl4",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3xor5tyhc2z",
-      "series_key": "kingston goes to the movies the apartment 1960",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6aa9cbc560748300382730e6",
-      "start_datetime": "2026-12-08T12:00:00-08:00",
-      "time_text": null,
-      "title": "Kingston Goes To The Movies: The Apartment (1960)"
-    },
     "kitsap_library:6ac92fb4e8cf1c005cb0fc4c": {
       "all_day": false,
       "announced": true,
       "announced_at": "2026-12-07T20:30:13.569619-08:00",
-      "bumped_1w": false,
+      "bumped_1w": true,
+      "bumped_1w_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n472wc7bd323",
       "bumped_day_of": false,
       "category": "library",
       "end_datetime": "2026-12-15T11:30:00-08:00",
@@ -250,24 +252,6 @@
       "start_datetime": "2026-12-11T14:00:00-08:00",
       "time_text": null,
       "title": "Makerspace Lab"
-    },
-    "kitsap_library:6adce01d7b0eb473bbdb3ac1": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-05T17:38:32.897726-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": false,
-      "category": "library",
-      "end_datetime": "2026-12-08T11:00:00-08:00",
-      "location": "Kingston Library, 26159 Dulay Rd. NE, Kingston",
-      "post_cid": "bafyreia5dxc35sjgwefdfjjlb6vhstwkbshzvsr3ytw2dib7nprlrxos4i",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3xopxl3wz2x",
-      "series_key": "little learners bingo",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6adce01d7b0eb473bbdb3ac1",
-      "start_datetime": "2026-12-08T10:30:00-08:00",
-      "time_text": null,
-      "title": "Little Learners Bingo"
     },
     "kitsap_library:6adcf6faad4027659154e35a": {
       "all_day": false,
@@ -309,7 +293,8 @@
       "all_day": false,
       "announced": true,
       "announced_at": "2026-12-07T20:30:13.569619-08:00",
-      "bumped_1w": false,
+      "bumped_1w": true,
+      "bumped_1w_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n472xii6tg2c",
       "bumped_day_of": false,
       "category": "library",
       "end_datetime": "2026-12-15T16:00:00-08:00",
@@ -321,24 +306,6 @@
       "start_datetime": "2026-12-15T15:00:00-08:00",
       "time_text": null,
       "title": "Kitsap Peninsula Mycological Society: The Mushrooms of Kitsap"
-    },
-    "kitsap_library:6ae10154e06996003a865008": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-05T17:38:32.897726-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": false,
-      "category": "library",
-      "end_datetime": "2026-12-08T16:00:00-08:00",
-      "location": "Bainbridge Island Library, 1270 Madison Ave. N., Bainbridge Island",
-      "post_cid": "bafyreibnolfr7vy5mmzesiaf2lvfdn76s5mzuiimr2eduf6i6qvwkepi6e",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3xotkgq2y2q",
-      "series_key": "puget sound tech support presents cybersecurity for seniors",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6ae10154e06996003a865008",
-      "start_datetime": "2026-12-08T15:00:00-08:00",
-      "time_text": null,
-      "title": "Puget Sound Tech Support Presents: Cybersecurity for Seniors"
     },
     "kitsap_library:6aea553a9b955d531f7cd860": {
       "all_day": false,
@@ -580,7 +547,8 @@
       "announced_at": "2026-12-05T13:43:45.870065-08:00",
       "bumped_1w": true,
       "bumped_1w_skipped": true,
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n472sp7ish2t",
       "category": "civic",
       "end_datetime": "2026-12-08T21:30:00-08:00",
       "location": "Council Chambers, Port Orchard City Hall, 216 Prospect St",
@@ -597,6 +565,9 @@
   "series": {
     "adult craft mas": {
       "last_announced": "2026-12-05T20:12:35.753356-08:00"
+    },
+    "arts and crafts make your own wrapping paper": {
+      "last_announced": "2026-12-08T16:02:51.990828-08:00"
     },
     "big top gun show": {
       "last_announced": "2026-12-05T16:15:36.611571-08:00"
@@ -639,6 +610,9 @@
     },
     "one on one career appointments": {
       "last_announced": "2026-12-05T20:12:35.753356-08:00"
+    },
+    "port orchard book group": {
+      "last_announced": "2026-12-08T16:02:51.990828-08:00"
     },
     "poulsbo book group": {
       "last_announced": "2026-12-05T17:38:32.897726-08:00"
