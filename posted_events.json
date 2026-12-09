@@ -289,6 +289,23 @@
       "time_text": null,
       "title": "Tween Hangout: Cozy Crafts and Games"
     },
+    "kitsap_library:6adfbcddebad220045481f09": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-08T17:21:05.098647-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-18T15:00:00-08:00",
+      "location": "Little Boston Library, 31980 Little Boston Road NE, Kingston",
+      "post_cid": "bafyreifq77rgmdxvfdcqsuauwmme5ktodb3h5s7h3auuwna7r25tciuaka",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n477ax2wwm25",
+      "series_key": "crafting in a winter wonderland",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6adfbcddebad220045481f09",
+      "start_datetime": "2026-12-18T12:00:00-08:00",
+      "time_text": null,
+      "title": "Crafting In A Winter Wonderland"
+    },
     "kitsap_library:6ae0ff8c29c3d6003332cde4": {
       "all_day": false,
       "announced": true,
@@ -415,6 +432,23 @@
       "time_text": null,
       "title": "Craft Night For Adults: Gift Wrap Party"
     },
+    "kitsap_library:6af7abc8d7e98e002c52b47a": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-08T17:21:05.098647-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-18T12:00:00-08:00",
+      "location": "Port Orchard Library, 87 Sidney Ave., Port Orchard",
+      "post_cid": "bafyreiacmuewcrhtxupj2nrs7mxrszl5whav3gra6j32qcll3ghvatkrzy",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4777qt2s32f",
+      "series_key": "play cafe gingerbread village",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6af7abc8d7e98e002c52b47a",
+      "start_datetime": "2026-12-18T10:15:00-08:00",
+      "time_text": null,
+      "title": "Play Cafe: Gingerbread Village!"
+    },
     "kitsap_library:6afce721d7e98e002c538aac": {
       "all_day": false,
       "announced": true,
@@ -432,6 +466,23 @@
       "start_datetime": "2026-12-11T11:15:00-08:00",
       "time_text": null,
       "title": "Mikey the Rad Scientist Presents Winter Wonderland"
+    },
+    "kitsap_library:6b01fa8d04009d00338a3208": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-08T17:21:05.098647-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-17T17:45:00-08:00",
+      "location": "Bremerton - Sylvan Way Library, 1301 Sylvan Way, Bremerton",
+      "post_cid": "bafyreiaqhuyilloqqikoyxl5u7decm4pjljbaq4bnfipgzq72bzdkcukjq",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4775edkug2c",
+      "series_key": "tween dungeons and dragons",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b01fa8d04009d00338a3208",
+      "start_datetime": "2026-12-17T16:00:00-08:00",
+      "time_text": null,
+      "title": "Tween Dungeons and Dragons"
     },
     "kitsap_library:6b10ac3ca2cc91003a51e512": {
       "all_day": false,
@@ -468,6 +519,23 @@
       "start_datetime": "2026-12-14T00:00:00-08:00",
       "time_text": null,
       "title": "Take & Make: Jingle Bell Bracelets"
+    },
+    "kitsap_parks:0tqecsgbnlsin2aaglco5i2ttd": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-08T17:21:05.098647-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "community",
+      "end_datetime": "2026-12-18T21:00:00-08:00",
+      "location": "Kitsap Sun Pavilion, 1200 Fairgrounds Rd NW, Bremerton, WA 98311",
+      "post_cid": "bafyreibikpxfv6kmnaobxikr6b563yy63niugvbg4pures4hegvwritykq",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4776kllkj23",
+      "series_key": "hammerhead wrestling tournament",
+      "source_url": "https://www.gutcheckwrestling.com/tournaments",
+      "start_datetime": "2026-12-18T07:00:00-08:00",
+      "time_text": null,
+      "title": "Hammerhead Wrestling Tournament"
     },
     "kitsap_parks:172l9uu21kaa27csd79pbk06sv": {
       "all_day": false,
@@ -561,7 +629,7 @@
       "title": "Port Orchard City Council Regular Meeting"
     }
   },
-  "last_scheduled_run_date": "2026-12-07",
+  "last_scheduled_run_date": "2026-12-08",
   "series": {
     "adult craft mas": {
       "last_announced": "2026-12-05T20:12:35.753356-08:00"
@@ -575,11 +643,17 @@
     "craft night for adults gift wrap party": {
       "last_announced": "2026-12-06T08:31:20.112795-08:00"
     },
+    "crafting in a winter wonderland": {
+      "last_announced": "2026-12-08T17:21:05.098647-08:00"
+    },
     "friends of the bainbridge library book sale": {
       "last_announced": "2026-12-07T20:30:13.569619-08:00"
     },
     "gingerbread house decorating": {
       "last_announced": "2026-12-06T07:08:18.007858-08:00"
+    },
+    "hammerhead wrestling tournament": {
+      "last_announced": "2026-12-08T17:21:05.098647-08:00"
     },
     "holiday craft and a movie for adults": {
       "last_announced": "2026-12-05T16:15:36.611571-08:00"
@@ -611,6 +685,9 @@
     "one on one career appointments": {
       "last_announced": "2026-12-05T20:12:35.753356-08:00"
     },
+    "play cafe gingerbread village": {
+      "last_announced": "2026-12-08T17:21:05.098647-08:00"
+    },
     "port orchard book group": {
       "last_announced": "2026-12-08T16:02:51.990828-08:00"
     },
@@ -640,6 +717,9 @@
     },
     "tuesday non fiction book group": {
       "last_announced": "2026-12-07T20:30:13.569619-08:00"
+    },
+    "tween dungeons and dragons": {
+      "last_announced": "2026-12-08T17:21:05.098647-08:00"
     },
     "tween hangout cozy crafts and games": {
       "last_announced": "2026-12-07T16:29:04.942767-08:00"
