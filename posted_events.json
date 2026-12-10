@@ -36,25 +36,6 @@
       "time_text": null,
       "title": "Bainbridge Island City Council Study Session"
     },
-    "bremerton:3730": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-05T13:43:45.870065-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4b2t4qk4c2r",
-      "category": "civic",
-      "end_datetime": "2026-12-09T20:00:00-08:00",
-      "location": "Norm Dicks Government Center - Council Conference Room 345 6th Street, 6th Floor Bremerton WA 98337",
-      "post_cid": "bafyreiahnurg34ah2iijfqpohny622lvi3obbjkcxkqzeo2bgdriqzrtu4",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3xbpqcxmn2x",
-      "series_key": "bremerton city council study session",
-      "source_url": "https://www.bremertonwa.gov/Calendar.aspx?EID=3730",
-      "start_datetime": "2026-12-09T17:00:00-08:00",
-      "time_text": null,
-      "title": "Bremerton City Council Study Session"
-    },
     "bremerton:4012": {
       "all_day": false,
       "announced": true,
@@ -131,7 +112,8 @@
       "all_day": false,
       "announced": true,
       "announced_at": "2026-12-08T16:02:51.990828-08:00",
-      "bumped_1w": false,
+      "bumped_1w": true,
+      "bumped_1w_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4c6p4jwpj2r",
       "bumped_day_of": false,
       "category": "library",
       "end_datetime": "2026-12-16T16:30:00-08:00",
@@ -161,42 +143,6 @@
       "start_datetime": "2026-12-12T11:00:00-08:00",
       "time_text": null,
       "title": "Saturday STEM: Build It!"
-    },
-    "kitsap_library:6a9a08d229a7dd0d6748f5a2": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-06T07:08:18.007858-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": false,
-      "category": "library",
-      "end_datetime": "2026-12-09T17:30:00-08:00",
-      "location": "Bainbridge Island Library, 1270 Madison Ave. N., Bainbridge Island",
-      "post_cid": "bafyreibrwrcwebb3fvucjeecxhh2ff4dh47ohzb4gyggdgiwhzoifgoyxi",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3z3xzipkm2r",
-      "series_key": "gingerbread house decorating",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6a9a08d229a7dd0d6748f5a2",
-      "start_datetime": "2026-12-09T16:00:00-08:00",
-      "time_text": null,
-      "title": "Gingerbread House Decorating"
-    },
-    "kitsap_library:6aa1c4ab101eb7003f2ecaef": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-05T20:12:35.753356-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": false,
-      "category": "library",
-      "end_datetime": "2026-12-09T18:15:00-08:00",
-      "location": "Poulsbo Library, 700 NE Lincoln Road, Poulsbo",
-      "post_cid": "bafyreif7isxd3u5jcmbwf373pr5gfwjhhhk5ttknz5dvldrszzk6qysikq",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3xxgzu4jr2t",
-      "series_key": "one on one career appointments",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6aa1c4ab101eb7003f2ecaef",
-      "start_datetime": "2026-12-09T13:30:00-08:00",
-      "time_text": null,
-      "title": "One-On-One Career Appointments"
     },
     "kitsap_library:6ac92fb4e8cf1c005cb0fc4c": {
       "all_day": false,
@@ -269,6 +215,23 @@
       "time_text": null,
       "title": "Crafting In A Winter Wonderland"
     },
+    "kitsap_library:6ae0e65ffee2d21deb261590": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-09T21:50:09.355004-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-18T20:30:00-08:00",
+      "location": "Port Orchard Library, 87 Sidney Ave., Port Orchard",
+      "post_cid": "bafyreid2kkky7cirflsnrmkv2osmeiwojafm6cpcvojgrvxdxxqk7gkabi",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4c6spoyfa2t",
+      "series_key": "cozy crafts and hot chocolate bar",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6ae0e65ffee2d21deb261590",
+      "start_datetime": "2026-12-18T17:30:00-08:00",
+      "time_text": null,
+      "title": "Cozy Crafts & Hot Chocolate Bar"
+    },
     "kitsap_library:6ae0ff8c29c3d6003332cde4": {
       "all_day": false,
       "announced": true,
@@ -323,24 +286,39 @@
       "time_text": null,
       "title": "Holiday Preschool Storytime"
     },
-    "kitsap_library:6aeb92e49dbc2b002c936516": {
+    "kitsap_library:6aea6e64035faf0033e137c1": {
       "all_day": false,
       "announced": true,
-      "announced_at": "2026-12-05T20:12:35.753356-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4b57tqrlx23",
+      "announced_at": "2026-12-09T21:50:09.355004-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
       "category": "library",
-      "end_datetime": "2026-12-09T15:00:00-08:00",
-      "location": "Silverdale Library, 3650 NW Anderson Hill Road, Suite 101, Silverdale",
-      "post_cid": "bafyreigghfu3djuubavt7e2g6ewru7rkrtqd2zqn7jw34k56cbez5qlwcq",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3xxftkrqp26",
-      "series_key": "adult craft mas",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6aeb92e49dbc2b002c936516",
-      "start_datetime": "2026-12-09T13:00:00-08:00",
+      "end_datetime": "2026-12-18T15:00:00-08:00",
+      "location": "Manchester Library, 8067 E. Main Street, Port Orchard",
+      "post_cid": "bafyreibt7ezkyb4if7tzfjkg7kjienpc43khv346cwxbdojly7z4op7biu",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4c6qcwbdz2r",
+      "series_key": "holiday stem challenges",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6aea6e64035faf0033e137c1",
+      "start_datetime": "2026-12-18T14:00:00-08:00",
       "time_text": null,
-      "title": "Adult Craft-mas"
+      "title": "Holiday STEM Challenges"
+    },
+    "kitsap_library:6aeb92a19dbc2b002c93650d": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-09T21:50:09.355004-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-18T15:00:00-08:00",
+      "location": "Silverdale Library, 3650 NW Anderson Hill Road, Suite 101, Silverdale",
+      "post_cid": "bafyreiba3wzybx3yy3hhldufosshlnw6h62zqlqqbpjsmywcaczg4kbmle",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4c6rjclz52x",
+      "series_key": "gardeners tea party make a decorative garden stake",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6aeb92a19dbc2b002c93650d",
+      "start_datetime": "2026-12-18T14:00:00-08:00",
+      "time_text": null,
+      "title": "Gardeners' Tea Party: Make a Decorative Garden Stake"
     },
     "kitsap_library:6aed29208389bd86bfa4b06a": {
       "all_day": false,
@@ -448,6 +426,23 @@
       "time_text": null,
       "title": "Tween Dungeons and Dragons"
     },
+    "kitsap_library:6b0230a78b254c003adb10cb": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-09T21:50:09.355004-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-19T16:00:00-08:00",
+      "location": "Bremerton - Sylvan Way Library, 1301 Sylvan Way, Bremerton",
+      "post_cid": "bafyreiaci7bksvvzljk4hbtbdt2bkx2dytgyvwgjr4n42a6syav7pxbjwy",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4c6tw3oby25",
+      "series_key": "tweens play magic the gathering",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b0230a78b254c003adb10cb",
+      "start_datetime": "2026-12-19T14:00:00-08:00",
+      "time_text": null,
+      "title": "Tweens Play Magic: The Gathering"
+    },
     "kitsap_library:6b10ac3ca2cc91003a51e512": {
       "all_day": false,
       "announced": true,
@@ -537,25 +532,6 @@
       "time_text": null,
       "title": "Toys For Tots"
     },
-    "meetings:kcac:2026-12-09": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-05T16:15:36.611571-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4b4nnmi3i2q",
-      "category": "civic",
-      "end_datetime": "2026-12-09T20:00:00-08:00",
-      "location": "Village Green Community Center, 26159 Dulay Rd NE, Kingston",
-      "post_cid": "bafyreiec4ayedsjp33qnbs3ssso3aorpuks6yfk27krnouz3lp6bi6xgka",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3xk4x6ahy2z",
-      "series_key": "kingston community advisory council",
-      "source_url": "https://www.kitsap.gov/BOC_p/Pages/KCAC.aspx",
-      "start_datetime": "2026-12-09T18:30:00-08:00",
-      "time_text": null,
-      "title": "Kingston Community Advisory Council"
-    },
     "meetings:nmcac:2026-12-15": {
       "all_day": false,
       "announced": true,
@@ -573,25 +549,6 @@
       "start_datetime": "2026-12-15T17:30:00-08:00",
       "time_text": null,
       "title": "Non-motorized Community Advisory Council"
-    },
-    "meetings:poulsbo_council:2026-12-09": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-05T16:15:36.611571-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4b2ud25p32z",
-      "category": "civic",
-      "end_datetime": "2026-12-09T19:00:00-08:00",
-      "location": "Council Chambers, Poulsbo City Hall, 200 NE Moe St",
-      "post_cid": "bafyreihfaxwz2rc3yrx4ao3eguqwtqs6rm3nemeqrl66ljltm4e32zlvkm",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3xk3quavc2v",
-      "series_key": "poulsbo city council",
-      "source_url": "https://poulsbo.gov/city-council-council-meetings/",
-      "start_datetime": "2026-12-09T17:00:00-08:00",
-      "time_text": null,
-      "title": "Poulsbo City Council"
     },
     "port_orchard:2535": {
       "all_day": false,
@@ -612,7 +569,7 @@
       "title": "Port Orchard City Council Regular Meeting"
     }
   },
-  "last_scheduled_run_date": "2026-12-08",
+  "last_scheduled_run_date": "2026-12-09",
   "series": {
     "adult craft mas": {
       "last_announced": "2026-12-05T20:12:35.753356-08:00"
@@ -623,6 +580,9 @@
     "big top gun show": {
       "last_announced": "2026-12-05T16:15:36.611571-08:00"
     },
+    "cozy crafts and hot chocolate bar": {
+      "last_announced": "2026-12-09T21:50:09.355004-08:00"
+    },
     "craft night for adults gift wrap party": {
       "last_announced": "2026-12-06T08:31:20.112795-08:00"
     },
@@ -631,6 +591,9 @@
     },
     "friends of the bainbridge library book sale": {
       "last_announced": "2026-12-07T20:30:13.569619-08:00"
+    },
+    "gardeners tea party make a decorative garden stake": {
+      "last_announced": "2026-12-09T21:50:09.355004-08:00"
     },
     "gingerbread house decorating": {
       "last_announced": "2026-12-06T07:08:18.007858-08:00"
@@ -643,6 +606,9 @@
     },
     "holiday preschool storytime": {
       "last_announced": "2026-12-06T07:08:18.007858-08:00"
+    },
+    "holiday stem challenges": {
+      "last_announced": "2026-12-09T21:50:09.355004-08:00"
     },
     "kingston goes to the movies the apartment 1960": {
       "last_announced": "2026-12-05T17:38:32.897726-08:00"
@@ -706,6 +672,9 @@
     },
     "tween hangout cozy crafts and games": {
       "last_announced": "2026-12-07T16:29:04.942767-08:00"
+    },
+    "tweens play magic the gathering": {
+      "last_announced": "2026-12-09T21:50:09.355004-08:00"
     },
     "washington youth challenge academy commencement": {
       "last_announced": "2026-12-06T08:31:20.112795-08:00"
