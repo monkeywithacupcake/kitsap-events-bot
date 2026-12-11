@@ -36,6 +36,42 @@
       "time_text": null,
       "title": "Bainbridge Island City Council Study Session"
     },
+    "bremerton:3718": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-10T23:41:51.297353-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "civic",
+      "end_datetime": "2026-12-16T20:30:00-08:00",
+      "location": "Norm Dicks Government Center - Meeting Chambers 345 6th Street, 1st Floor Bremerton WA 98337",
+      "post_cid": "bafyreihf5q42jsump5bh4hdjhtr5ieatjfyv2ynue5jcbp7ctr43xhechu",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4evgewrrr2b",
+      "series_key": "bremerton city council meeting",
+      "source_url": "https://www.bremertonwa.gov/Calendar.aspx?EID=3718",
+      "start_datetime": "2026-12-16T17:30:00-08:00",
+      "time_text": null,
+      "title": "Bremerton City Council Meeting"
+    },
+    "bremerton:3867": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-10T23:41:51.297353-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "civic",
+      "end_datetime": "2026-12-15T17:00:00-08:00",
+      "location": "-",
+      "post_cid": "bafyreieaxmtho2w3i35l35wqr5f3plkg3wlziycgda4wzdkmol3njlr65m",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4evdy3xqu25",
+      "series_key": "bremerton public works committee meeting",
+      "source_url": "https://www.bremertonwa.gov/Calendar.aspx?EID=3867",
+      "start_datetime": "2026-12-15T14:00:00-08:00",
+      "time_text": null,
+      "title": "Bremerton Public Works Committee Meeting"
+    },
     "bremerton:4012": {
       "all_day": false,
       "announced": true,
@@ -268,24 +304,6 @@
       "time_text": null,
       "title": "Winter Craft Evening for All Ages"
     },
-    "kitsap_library:6aea6c439d27a000455583b2": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-06T07:08:18.007858-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": false,
-      "category": "library",
-      "end_datetime": "2026-12-10T11:00:00-08:00",
-      "location": "Manchester Library, 8067 E. Main Street, Port Orchard",
-      "post_cid": "bafyreifah3jzzhg53c2baeugrbgz743frcpomsrmglwrwo2lcazvhiobue",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3z3z7rfhf2z",
-      "series_key": "holiday preschool storytime",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6aea6c439d27a000455583b2",
-      "start_datetime": "2026-12-10T10:15:00-08:00",
-      "time_text": null,
-      "title": "Holiday Preschool Storytime"
-    },
     "kitsap_library:6aea6e64035faf0033e137c1": {
       "all_day": false,
       "announced": true,
@@ -319,60 +337,6 @@
       "start_datetime": "2026-12-18T14:00:00-08:00",
       "time_text": null,
       "title": "Gardeners' Tea Party: Make a Decorative Garden Stake"
-    },
-    "kitsap_library:6aed29208389bd86bfa4b06a": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-06T07:08:18.007858-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": false,
-      "category": "library",
-      "end_datetime": "2026-12-10T17:00:00-08:00",
-      "location": "Manchester Library, 8067 E. Main Street, Port Orchard",
-      "post_cid": "bafyreiblnz5hiqr5yfzakkwkbxdlhwhjv2c2j2xpknctnb6mju4qvsvxby",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3z42g2q7k2q",
-      "series_key": "letter tile holiday ornaments",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6aed29208389bd86bfa4b06a",
-      "start_datetime": "2026-12-10T16:00:00-08:00",
-      "time_text": null,
-      "title": "Letter Tile Holiday Ornaments"
-    },
-    "kitsap_library:6aee5cda377296003a51a0ed": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-06T07:08:18.007858-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": false,
-      "category": "library",
-      "end_datetime": "2026-12-10T17:30:00-08:00",
-      "location": "Kingston Library, 26159 Dulay Rd. NE, Kingston",
-      "post_cid": "bafyreicvejogh2wofr2pzno3awt7syacqzsar5stqir526ar6l4jzdlnmq",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3z43mdxen25",
-      "series_key": "lego lounge",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6aee5cda377296003a51a0ed",
-      "start_datetime": "2026-12-10T16:15:00-08:00",
-      "time_text": null,
-      "title": "LEGO Lounge"
-    },
-    "kitsap_library:6aef9c459d27a0004556658a": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-06T08:31:20.112795-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": false,
-      "category": "library",
-      "end_datetime": "2026-12-10T18:30:00-08:00",
-      "location": "Bremerton - Sylvan Way Library, 1301 Sylvan Way, Bremerton",
-      "post_cid": "bafyreiawiluiccmi24fbvdxsc5ubk72yteayeoyz4hym7g4sxqlfhkwiiy",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3zam77gqp2c",
-      "series_key": "craft night for adults gift wrap party",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6aef9c459d27a0004556658a",
-      "start_datetime": "2026-12-10T17:00:00-08:00",
-      "time_text": null,
-      "title": "Craft Night For Adults: Gift Wrap Party"
     },
     "kitsap_library:6af7abc8d7e98e002c52b47a": {
       "all_day": false,
@@ -413,7 +377,8 @@
       "all_day": false,
       "announced": true,
       "announced_at": "2026-12-08T17:21:05.098647-08:00",
-      "bumped_1w": false,
+      "bumped_1w": true,
+      "bumped_1w_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4evhlcnf425",
       "bumped_day_of": false,
       "category": "library",
       "end_datetime": "2026-12-17T17:45:00-08:00",
@@ -442,6 +407,23 @@
       "start_datetime": "2026-12-19T14:00:00-08:00",
       "time_text": null,
       "title": "Tweens Play Magic: The Gathering"
+    },
+    "kitsap_library:6b0497de8b254c003adb6f9b": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-10T23:41:51.297353-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-21T12:00:00-08:00",
+      "location": "Silverdale Library, 3650 NW Anderson Hill Road, Suite 101, Silverdale",
+      "post_cid": "bafyreie2xmaef5y4v7y5fbr3mjnddsdzdbvo6ncws5jaf6ozryfhg45jyq",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4evirqbmc25",
+      "series_key": "tween art beaded books",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b0497de8b254c003adb6f9b",
+      "start_datetime": "2026-12-21T11:00:00-08:00",
+      "time_text": null,
+      "title": "Tween Art: Beaded Books"
     },
     "kitsap_library:6b10ac3ca2cc91003a51e512": {
       "all_day": false,
@@ -550,6 +532,24 @@
       "time_text": null,
       "title": "Non-motorized Community Advisory Council"
     },
+    "meetings:poulsbo_council:2026-12-16": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-10T23:41:51.297353-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "civic",
+      "end_datetime": "2026-12-16T19:00:00-08:00",
+      "location": "Council Chambers, Poulsbo City Hall, 200 NE Moe St",
+      "post_cid": "bafyreifatm7tzedyhzi6pr3jhwcks6q7t5upmizoxygqtsdxgnur7kh4na",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4evf6jcyz2b",
+      "series_key": "poulsbo city council",
+      "source_url": "https://poulsbo.gov/city-council-council-meetings/",
+      "start_datetime": "2026-12-16T17:00:00-08:00",
+      "time_text": null,
+      "title": "Poulsbo City Council"
+    },
     "port_orchard:2535": {
       "all_day": false,
       "announced": true,
@@ -569,7 +569,7 @@
       "title": "Port Orchard City Council Regular Meeting"
     }
   },
-  "last_scheduled_run_date": "2026-12-09",
+  "last_scheduled_run_date": "2026-12-10",
   "series": {
     "adult craft mas": {
       "last_announced": "2026-12-05T20:12:35.753356-08:00"
@@ -666,6 +666,9 @@
     },
     "tuesday non fiction book group": {
       "last_announced": "2026-12-07T20:30:13.569619-08:00"
+    },
+    "tween art beaded books": {
+      "last_announced": "2026-12-10T23:41:51.297353-08:00"
     },
     "tween dungeons and dragons": {
       "last_announced": "2026-12-08T17:21:05.098647-08:00"
