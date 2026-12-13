@@ -144,23 +144,39 @@
       "time_text": null,
       "title": "Port Orchard Book Group"
     },
-    "kitsap_library:6a0e1b06caf93436005d2eae": {
+    "kitsap_library:6972bcf7cbf6405d3564fa3d": {
       "all_day": false,
       "announced": true,
-      "announced_at": "2026-12-06T14:17:14.353630-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
+      "announced_at": "2026-12-12T16:36:12.700100-08:00",
+      "bumped_1w": false,
       "bumped_day_of": false,
       "category": "library",
-      "end_datetime": "2026-12-12T11:30:00-08:00",
-      "location": "Bremerton - Sylvan Way Library, 1301 Sylvan Way, Bremerton",
-      "post_cid": "bafyreidqe2mxij7cbvo2weiodgra67q476cgeeqsduvtfunkayxmjznkxq",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3ztz3lo7i2q",
-      "series_key": "sylvan way book group",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6a0e1b06caf93436005d2eae",
-      "start_datetime": "2026-12-12T10:00:00-08:00",
+      "end_datetime": "2026-12-21T19:00:00-08:00",
+      "location": "Manchester Library, 8067 E. Main Street, Port Orchard",
+      "post_cid": "bafyreiamuhzosjhurfyg57cstfn3oydce3uiykws6kwzzji6ua7jemtwha",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4j6mfkiqs26",
+      "series_key": "manchester book group",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6972bcf7cbf6405d3564fa3d",
+      "start_datetime": "2026-12-21T18:00:00-08:00",
       "time_text": null,
-      "title": "Sylvan Way Book Group"
+      "title": "Manchester Book Group"
+    },
+    "kitsap_library:6a5674cf64ed854800a56826": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-12T16:36:12.700100-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-21T17:00:00-08:00",
+      "location": "Little Boston Library, 31980 Little Boston Road NE, Kingston",
+      "post_cid": "bafyreibepmdzhmda3hpnuqwofshxxp4jbs2bpvgxnaqohxn7ymln6gniza",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4j6l7d2i42f",
+      "series_key": "maker monday holiday gift workshop",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6a5674cf64ed854800a56826",
+      "start_datetime": "2026-12-21T15:00:00-08:00",
+      "time_text": null,
+      "title": "Maker Monday: Holiday Gift Workshop"
     },
     "kitsap_library:6a88c60a4cb69d003e226b99": {
       "all_day": false,
@@ -180,24 +196,6 @@
       "time_text": null,
       "title": "Arts & Crafts: Make Your Own Wrapping Paper"
     },
-    "kitsap_library:6a88c7de4cb69d003e226c1e": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-06T14:17:14.353630-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": false,
-      "category": "library",
-      "end_datetime": "2026-12-12T12:30:00-08:00",
-      "location": "Bremerton - Dr. Martin Luther King Jr. Library, 612 5th Street, Bremerton",
-      "post_cid": "bafyreiaedc5chubnbwpxox3taiznqgj3wrkjlayihhfd5l6mhzispmyzpe",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3zu2bx4qh26",
-      "series_key": "saturday stem build it",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6a88c7de4cb69d003e226c1e",
-      "start_datetime": "2026-12-12T11:00:00-08:00",
-      "time_text": null,
-      "title": "Saturday STEM: Build It!"
-    },
     "kitsap_library:6ac92fb4e8cf1c005cb0fc4c": {
       "all_day": false,
       "announced": true,
@@ -215,24 +213,6 @@
       "start_datetime": "2026-12-15T10:00:00-08:00",
       "time_text": null,
       "title": "Tuesday Non Fiction Book Group"
-    },
-    "kitsap_library:6add2f93de685359098b5c21": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-07T16:29:04.942767-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": false,
-      "category": "library",
-      "end_datetime": "2026-12-12T16:00:00-08:00",
-      "location": "Poulsbo Library, 700 NE Lincoln Road, Poulsbo",
-      "post_cid": "bafyreiboucgxhcu3dowaeftu27w6mom4ysl2pdsu6z6ysovg4e6izywsny",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n44lxfru6r25",
-      "series_key": "tween hangout cozy crafts and games",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6add2f93de685359098b5c21",
-      "start_datetime": "2026-12-12T14:00:00-08:00",
-      "time_text": null,
-      "title": "Tween Hangout: Cozy Crafts and Games"
     },
     "kitsap_library:6adfbcddebad220045481f09": {
       "all_day": false,
@@ -364,7 +344,8 @@
       "all_day": false,
       "announced": true,
       "announced_at": "2026-12-09T21:50:09.355004-08:00",
-      "bumped_1w": false,
+      "bumped_1w": true,
+      "bumped_1w_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4j6isu7tb23",
       "bumped_day_of": false,
       "category": "library",
       "end_datetime": "2026-12-19T16:00:00-08:00",
@@ -393,6 +374,40 @@
       "start_datetime": "2026-12-21T11:00:00-08:00",
       "time_text": null,
       "title": "Tween Art: Beaded Books"
+    },
+    "kitsap_library:6b0498c222b92c0041abebdc": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-12T16:36:12.700100-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-22T11:00:00-08:00",
+      "location": "Silverdale Library, 3650 NW Anderson Hill Road, Suite 101, Silverdale",
+      "post_cid": "bafyreifwsjus2zq46jhdssftwrxtigtutsvh7qkzfxnrmot24btntuh5du",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4j6nlrnbq2r",
+      "series_key": "holly jolly playdate",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b0498c222b92c0041abebdc",
+      "start_datetime": "2026-12-22T10:00:00-08:00",
+      "time_text": null,
+      "title": "Holly Jolly Playdate"
+    },
+    "kitsap_library:6b05fd973cb5e2009c1c6ecf": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-12T16:36:12.700100-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-21T14:00:00-08:00",
+      "location": "Silverdale Library, 3650 NW Anderson Hill Road, Suite 101, Silverdale",
+      "post_cid": "bafyreig4ylitgychnvefsssjyljrutffnmehiv3tgkcgbkk7rlootmeoxa",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4j6jz3iwq27",
+      "series_key": "craft m s",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b05fd973cb5e2009c1c6ecf",
+      "start_datetime": "2026-12-21T12:00:00-08:00",
+      "time_text": null,
+      "title": "Craft-m\u00e1s"
     },
     "kitsap_library:6b10ac3ca2cc91003a51e512": {
       "all_day": false,
@@ -447,24 +462,6 @@
       "start_datetime": "2026-12-18T07:00:00-08:00",
       "time_text": null,
       "title": "Hammerhead Wrestling Tournament"
-    },
-    "kitsap_parks:766cumidga1ssvpcojtepatk5j": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-06T14:17:14.353630-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": false,
-      "category": "community",
-      "end_datetime": "2026-12-12T15:00:00-08:00",
-      "location": "President's Hall, 1250 Fairgrounds Rd NW, Bremerton, WA 98311",
-      "post_cid": "bafyreib2rpu5pgfwwjek5gsepxoqwrdcbv474rhdwnmvg3np2boja7gmby",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n3ztxv7d4f2c",
-      "series_key": "toys for tots",
-      "source_url": "https://belfair-wa.toysfortots.org/local-coordinator-sites/lco-sites/default.aspx?nPageID=0&nPreviewInd=0&nRedirectInd=3",
-      "start_datetime": "2026-12-12T08:00:00-08:00",
-      "time_text": null,
-      "title": "Toys For Tots"
     },
     "meetings:nmcac:2026-12-15": {
       "all_day": false,
@@ -535,6 +532,9 @@
     "cozy crafts and hot chocolate bar": {
       "last_announced": "2026-12-09T21:50:09.355004-08:00"
     },
+    "craft m s": {
+      "last_announced": "2026-12-12T16:36:12.700100-08:00"
+    },
     "craft night for adults gift wrap party": {
       "last_announced": "2026-12-06T08:31:20.112795-08:00"
     },
@@ -562,6 +562,9 @@
     "holiday stem challenges": {
       "last_announced": "2026-12-09T21:50:09.355004-08:00"
     },
+    "holly jolly playdate": {
+      "last_announced": "2026-12-12T16:36:12.700100-08:00"
+    },
     "kingston goes to the movies the apartment 1960": {
       "last_announced": "2026-12-05T17:38:32.897726-08:00"
     },
@@ -577,8 +580,14 @@
     "little learners bingo": {
       "last_announced": "2026-12-05T17:38:32.897726-08:00"
     },
+    "maker monday holiday gift workshop": {
+      "last_announced": "2026-12-12T16:36:12.700100-08:00"
+    },
     "makerspace lab": {
       "last_announced": "2026-12-06T08:31:20.112795-08:00"
+    },
+    "manchester book group": {
+      "last_announced": "2026-12-12T16:36:12.700100-08:00"
     },
     "mikey the rad scientist presents winter wonderland": {
       "last_announced": "2026-12-06T08:31:20.112795-08:00"
