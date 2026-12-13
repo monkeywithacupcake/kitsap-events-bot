@@ -214,6 +214,23 @@
       "time_text": null,
       "title": "Tuesday Non Fiction Book Group"
     },
+    "kitsap_library:6adcf78d0b801373af90ebb2": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-12T22:00:28.468124-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-31T12:30:00-08:00",
+      "location": "Kingston Library, 26159 Dulay Rd. NE, Kingston",
+      "post_cid": "bafyreig6n7n3vmiz546t6f7vubgqqnvfb7esmybdn5ywbmpizesr6z5664",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4jqqbhk2v2v",
+      "series_key": "noon year s eve",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6adcf78d0b801373af90ebb2",
+      "start_datetime": "2026-12-31T11:45:00-08:00",
+      "time_text": null,
+      "title": "Noon Year's Eve"
+    },
     "kitsap_library:6adfbcddebad220045481f09": {
       "all_day": false,
       "announced": true,
@@ -285,6 +302,23 @@
       "start_datetime": "2026-12-18T14:00:00-08:00",
       "time_text": null,
       "title": "Holiday STEM Challenges"
+    },
+    "kitsap_library:6aeb8fbe9b955d531f7d180c": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-12T22:00:28.468124-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-22T17:00:00-08:00",
+      "location": "Little Boston Library, 31980 Little Boston Road NE, Kingston",
+      "post_cid": "bafyreigq3ece7z6o4yk3zhmrgcvpyvxvp3diufnq2nxlvacrynyv4y3yv4",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4jqnv3o5i2t",
+      "series_key": "death conversations",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6aeb8fbe9b955d531f7d180c",
+      "start_datetime": "2026-12-22T15:00:00-08:00",
+      "time_text": null,
+      "title": "Death Conversations"
     },
     "kitsap_library:6aeb92a19dbc2b002c93650d": {
       "all_day": false,
@@ -427,6 +461,23 @@
       "time_text": null,
       "title": "Friends of the Bainbridge Library Book Sale"
     },
+    "kitsap_library:6b1315ea2c76170041d11a50": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-12T22:00:28.468124-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-31T12:15:00-08:00",
+      "location": "Port Orchard Library, 87 Sidney Ave., Port Orchard",
+      "post_cid": "bafyreietiprv7fs5quve456mwfh3gsyuqe2ci2qjhkalatnaqxvuoehvxu",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4jqp3bjtd2q",
+      "series_key": "noon year s eve party",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b1315ea2c76170041d11a50",
+      "start_datetime": "2026-12-31T11:30:00-08:00",
+      "time_text": null,
+      "title": "NOON Year's Eve Party"
+    },
     "kitsap_library:6b1752f3d1d542002ccc3839": {
       "all_day": false,
       "announced": true,
@@ -444,6 +495,23 @@
       "start_datetime": "2026-12-14T00:00:00-08:00",
       "time_text": null,
       "title": "Take & Make: Jingle Bell Bracelets"
+    },
+    "kitsap_library:6b1b258d16790829eb8b6929": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-12T22:00:28.468124-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2026-12-22T11:30:00-08:00",
+      "location": "Little Boston Library, 31980 Little Boston Road NE, Kingston",
+      "post_cid": "bafyreihby7igms4nmor3jmiy4762crvcmmehaffgiuqpkqbk3l2mwqsg74",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4jqmovrib2c",
+      "series_key": "winter family storytime",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b1b258d16790829eb8b6929",
+      "start_datetime": "2026-12-22T10:30:00-08:00",
+      "time_text": null,
+      "title": "Winter Family Storytime"
     },
     "kitsap_parks:0tqecsgbnlsin2aaglco5i2ttd": {
       "all_day": false,
@@ -518,7 +586,7 @@
       "title": "Port Orchard City Council Regular Meeting"
     }
   },
-  "last_scheduled_run_date": "2026-12-11",
+  "last_scheduled_run_date": "2026-12-12",
   "series": {
     "adult craft mas": {
       "last_announced": "2026-12-05T20:12:35.753356-08:00"
@@ -540,6 +608,9 @@
     },
     "crafting in a winter wonderland": {
       "last_announced": "2026-12-08T17:21:05.098647-08:00"
+    },
+    "death conversations": {
+      "last_announced": "2026-12-12T22:00:28.468124-08:00"
     },
     "friends of the bainbridge library book sale": {
       "last_announced": "2026-12-07T20:30:13.569619-08:00"
@@ -591,6 +662,12 @@
     },
     "mikey the rad scientist presents winter wonderland": {
       "last_announced": "2026-12-06T08:31:20.112795-08:00"
+    },
+    "noon year s eve": {
+      "last_announced": "2026-12-12T22:00:28.468124-08:00"
+    },
+    "noon year s eve party": {
+      "last_announced": "2026-12-12T22:00:28.468124-08:00"
     },
     "one on one career appointments": {
       "last_announced": "2026-12-05T20:12:35.753356-08:00"
@@ -645,6 +722,9 @@
     },
     "winter craft evening for all ages": {
       "last_announced": "2026-12-06T14:17:14.353630-08:00"
+    },
+    "winter family storytime": {
+      "last_announced": "2026-12-12T22:00:28.468124-08:00"
     }
   }
 }
