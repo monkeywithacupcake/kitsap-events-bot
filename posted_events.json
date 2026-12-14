@@ -231,6 +231,23 @@
       "time_text": null,
       "title": "Noon Year's Eve"
     },
+    "kitsap_library:6add10aede685359098b535e": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-13T21:45:32.276951-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-01-11T17:00:00-08:00",
+      "location": "Little Boston Library, 31980 Little Boston Road NE, Kingston",
+      "post_cid": "bafyreifj76t243q4xxlgw333dhupnbgjxvh5tlutkybwwxjtbcaqooi2si",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4maby6nux2x",
+      "series_key": "maker monday",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6add10aede685359098b535e",
+      "start_datetime": "2027-01-11T15:00:00-08:00",
+      "time_text": null,
+      "title": "Maker Monday"
+    },
     "kitsap_library:6adfbcddebad220045481f09": {
       "all_day": false,
       "announced": true,
@@ -460,6 +477,40 @@
       "time_text": null,
       "title": "Mini-Fig Sled STEM"
     },
+    "kitsap_library:6b0f72587716d90049f191e6": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-13T21:45:32.276951-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-01-11T17:30:00-08:00",
+      "location": "Port Orchard Library, 87 Sidney Ave., Port Orchard",
+      "post_cid": "bafyreififcgfuixok4dtwkdit6euzbxv47utnpxonblsvhlnxt4kxvqinq",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4mad6eqd72x",
+      "series_key": "painting roulette",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b0f72587716d90049f191e6",
+      "start_datetime": "2027-01-11T16:00:00-08:00",
+      "time_text": null,
+      "title": "Painting Roulette"
+    },
+    "kitsap_library:6b121d2c6c2ff6003a12824f": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-13T21:45:32.276951-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-01-12T11:00:00-08:00",
+      "location": "Kingston Library, 26159 Dulay Rd. NE, Kingston",
+      "post_cid": "bafyreib6fn3zpahl4ghbsyod7ybwcavdequvq2itln3xpcbnwplshs2ttq",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4maeeknzt2q",
+      "series_key": "toddler techno storytime",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b121d2c6c2ff6003a12824f",
+      "start_datetime": "2027-01-12T10:30:00-08:00",
+      "time_text": null,
+      "title": "Toddler Techno Storytime"
+    },
     "kitsap_library:6b1315ea2c76170041d11a50": {
       "all_day": false,
       "announced": true,
@@ -581,6 +632,23 @@
       "time_text": null,
       "title": "Hammerhead Wrestling Tournament"
     },
+    "kitsap_parks:5l1g6jsiutdqqracodj627nvrl": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-13T21:45:32.276951-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "community",
+      "end_datetime": "2027-01-09T11:00:00-08:00",
+      "location": "Salsbury Point County Park, Whitford Rd, Poulsbo, WA 98370",
+      "post_cid": "bafyreifdbdp72zvcwtwprv7hv4hqvskqv2ogwnaculjcuqriwrlsve4die",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4maaryoua2r",
+      "series_key": "polar bear plunge presented by magnolia forest preschool",
+      "source_url": "https://givebutter.com/polarbearplunge2027",
+      "start_datetime": "2027-01-09T10:00:00-08:00",
+      "time_text": null,
+      "title": "Polar Bear Plunge- Presented by Magnolia Forest Preschool"
+    },
     "meetings:nmcac:2026-12-15": {
       "all_day": false,
       "announced": true,
@@ -636,7 +704,7 @@
       "title": "Port Orchard City Council Regular Meeting"
     }
   },
-  "last_scheduled_run_date": "2026-12-12",
+  "last_scheduled_run_date": "2026-12-13",
   "series": {
     "adult craft mas": {
       "last_announced": "2026-12-05T20:12:35.753356-08:00"
@@ -704,6 +772,9 @@
     "little learners bingo": {
       "last_announced": "2026-12-05T17:38:32.897726-08:00"
     },
+    "maker monday": {
+      "last_announced": "2026-12-13T21:45:32.276951-08:00"
+    },
     "maker monday holiday gift workshop": {
       "last_announced": "2026-12-12T16:36:12.700100-08:00"
     },
@@ -728,8 +799,14 @@
     "one on one career appointments": {
       "last_announced": "2026-12-05T20:12:35.753356-08:00"
     },
+    "painting roulette": {
+      "last_announced": "2026-12-13T21:45:32.276951-08:00"
+    },
     "play cafe gingerbread village": {
       "last_announced": "2026-12-08T17:21:05.098647-08:00"
+    },
+    "polar bear plunge presented by magnolia forest preschool": {
+      "last_announced": "2026-12-13T21:45:32.276951-08:00"
     },
     "port orchard book group": {
       "last_announced": "2026-12-08T16:02:51.990828-08:00"
@@ -760,6 +837,9 @@
     },
     "tiny tunes": {
       "last_announced": "2026-12-05T20:12:35.753356-08:00"
+    },
+    "toddler techno storytime": {
+      "last_announced": "2026-12-13T21:45:32.276951-08:00"
     },
     "toys for tots": {
       "last_announced": "2026-12-06T14:17:14.353630-08:00"
