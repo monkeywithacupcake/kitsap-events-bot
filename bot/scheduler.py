@@ -28,6 +28,8 @@ class CategoryRule:
     announce_days_before: Optional[int] = None
     #: Group same-title events into one announcement with "Also ..." and a cooldown.
     group_recurring: bool = True
+    #: Quote-post a reminder one week before (False = announcement + day-of only).
+    week_out_reminder: bool = True
 
 
 @dataclass
@@ -153,7 +155,7 @@ def plan_run(events: List[Event], state: dict, now: datetime, settings: Settings
         if not rec.get("bumped_day_of") and d == 0:
             if worth_day_of_reminder(ev, now):
                 candidates.append(Action(BUMP_DAY_OF, ev, d))
-        elif not rec.get("bumped_1w") and 6 <= d <= 7:
+        elif not rec.get("bumped_1w") and 6 <= d <= 7 and settings.rule(ev.category).week_out_reminder:
             candidates.append(Action(BUMP_1W, ev, d))
 
     # New announcements. Grouped categories: one per series (same title), skipping

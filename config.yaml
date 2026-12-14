@@ -51,6 +51,7 @@ post_langs: ["en-US"]
 #                         (7 or less means the announcement doubles as the week-out post)
 #   group_recurring       true: same-title events are announced once with "🔁 Also ..."
 #                         false: every occurrence gets its own announcement
+#   week_out_reminder     false: skip the one-week-out quote post (announcement + day-of only)
 #   phrases               reminder phrases for this category; falls back to the
 #                         default `phrases` below for any list left out
 categories:
@@ -72,6 +73,7 @@ categories:
         - "Show up, speak up. Meeting today:"
   library:
     extra_line: "🆓 Free"
+    week_out_reminder: false   # announcement + day-of only; libraries post a lot
     priority: 1
   community:
     priority: 1

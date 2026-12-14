@@ -195,3 +195,9 @@ def test_day_of_reminder_skipped_once_event_is_mostly_over():
     all_day = Event(event_id="x:2", title="T", start_datetime=now.replace(hour=0), end_datetime=None,
                     location="", description="", source_url="", all_day=True)
     assert worth_day_of_reminder(all_day, now)
+
+
+def test_category_can_skip_week_out_reminder():
+    settings = Settings(categories={"library": CategoryRule(week_out_reminder=False)})
+    log, _ = simulate([ev("krl:1", "Story Time", days=20, category="library")], 25, settings)
+    assert log == [(0, ANNOUNCE, "krl:1"), (20, BUMP_DAY_OF, "krl:1")]

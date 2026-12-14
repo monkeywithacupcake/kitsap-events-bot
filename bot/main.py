@@ -104,6 +104,7 @@ def main(argv=None) -> int:
                 priority=c.get("priority", 1),
                 announce_days_before=c.get("announce_days_before"),
                 group_recurring=c.get("group_recurring", True),
+                week_out_reminder=c.get("week_out_reminder", True),
             )
             for name, c in categories.items()
         },
