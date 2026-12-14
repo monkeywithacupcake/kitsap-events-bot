@@ -24,7 +24,8 @@
       "announced_at": "2026-12-07T16:29:04.942767-08:00",
       "bumped_1w": true,
       "bumped_1w_skipped": true,
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4nmpn6g3e2n",
       "category": "civic",
       "end_datetime": "2026-12-14T18:00:00-08:00",
       "location": "280 Madison Ave N, Bainbridge Island",
@@ -96,7 +97,8 @@
       "announced_at": "2026-12-07T16:29:04.942767-08:00",
       "bumped_1w": true,
       "bumped_1w_skipped": true,
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4nmqtfrk42n",
       "category": "civic",
       "end_datetime": "2026-12-14T18:30:00-08:00",
       "location": "Subway Community Room - 3850 Kitsap Way Bremerton WA 98312",
@@ -373,6 +375,23 @@
       "time_text": null,
       "title": "Play Cafe: Gingerbread Village!"
     },
+    "kitsap_library:6b00e559c58b38184c084770": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-14T11:01:13.310850-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-01-12T17:30:00-08:00",
+      "location": "Bremerton - Sylvan Way Library, 1301 Sylvan Way, Bremerton",
+      "post_cid": "bafyreigv2qrpwkyrbyrvd2zijna4yzzbwbbhuk76u7v5fxqddkomuv4dxi",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4nmug3ytu2q",
+      "series_key": "teens create my shoes my story",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b00e559c58b38184c084770",
+      "start_datetime": "2027-01-12T16:00:00-08:00",
+      "time_text": null,
+      "title": "Teens Create: My Shoes, My Story"
+    },
     "kitsap_library:6b01fa8d04009d00338a3208": {
       "all_day": false,
       "announced": true,
@@ -460,6 +479,40 @@
       "time_text": null,
       "title": "Craft-m\u00e1s"
     },
+    "kitsap_library:6b0dc2e5821b6e002c0d3ba9": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-14T11:01:13.310850-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-01-12T18:00:00-08:00",
+      "location": "Olympic College- College Instruction Center (Building 7), 1600 Chester Avenue, Bremerton",
+      "post_cid": "bafyreiaiyztipaen4bzyqzigld6czoes33fl3vqglhu2thwlxkzouaurky",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4nmvmdhqt23",
+      "series_key": "adult battle of the books kick off party",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b0dc2e5821b6e002c0d3ba9",
+      "start_datetime": "2027-01-12T16:00:00-08:00",
+      "time_text": null,
+      "title": "Adult Battle of the Books: Kick-off Party"
+    },
+    "kitsap_library:6b0dfed86c2ff6003a11b066": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-14T11:01:13.310850-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-01-12T20:00:00-08:00",
+      "location": "Online",
+      "post_cid": "bafyreieiupuvfu5ungqkaqgxxgqe45ajbwr5kswtcz4bqxdy7njd2shhqe",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4nmwskoqq22",
+      "series_key": "thriller book group",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b0dfed86c2ff6003a11b066",
+      "start_datetime": "2027-01-12T19:00:00-08:00",
+      "time_text": null,
+      "title": "Thriller Book Group"
+    },
     "kitsap_library:6b0f50d3d1d542002ccaa05e": {
       "all_day": false,
       "announced": true,
@@ -528,6 +581,23 @@
       "time_text": null,
       "title": "NOON Year's Eve Party"
     },
+    "kitsap_library:6b135ee0a2cc91003a54241b": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-14T11:01:13.310850-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-01-12T14:30:00-08:00",
+      "location": "Firehouse Theater, 11171 Northeast State Highway 104, Kingston",
+      "post_cid": "bafyreiargp4psa73yxmeplb3u5c67oi3rrr3kcwsd3cvurwgd2b364mfzi",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4nmt7ugit2i",
+      "series_key": "kingston goes to the movies moonstruck 1987",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b135ee0a2cc91003a54241b",
+      "start_datetime": "2027-01-12T12:00:00-08:00",
+      "time_text": null,
+      "title": "Kingston Goes To The Movies: Moonstruck (1987)"
+    },
     "kitsap_library:6b171addc3c08a00336a5097": {
       "all_day": false,
       "announced": true,
@@ -551,7 +621,8 @@
       "announced_at": "2026-12-07T20:30:13.569619-08:00",
       "bumped_1w": true,
       "bumped_1w_skipped": true,
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4nmrzn63v27",
       "category": "library",
       "end_datetime": "2026-12-16T00:00:00-08:00",
       "location": "Kingston Library, 26159 Dulay Rd. NE, Kingston",
@@ -706,6 +777,9 @@
   },
   "last_scheduled_run_date": "2026-12-13",
   "series": {
+    "adult battle of the books kick off party": {
+      "last_announced": "2026-12-14T11:01:13.310850-08:00"
+    },
     "adult craft mas": {
       "last_announced": "2026-12-05T20:12:35.753356-08:00"
     },
@@ -756,6 +830,9 @@
     },
     "junk journal meet up": {
       "last_announced": "2026-12-13T16:48:59.466390-08:00"
+    },
+    "kingston goes to the movies moonstruck 1987": {
+      "last_announced": "2026-12-14T11:01:13.310850-08:00"
     },
     "kingston goes to the movies the apartment 1960": {
       "last_announced": "2026-12-05T17:38:32.897726-08:00"
@@ -834,6 +911,12 @@
     },
     "take and make jingle bell bracelets": {
       "last_announced": "2026-12-07T20:30:13.569619-08:00"
+    },
+    "teens create my shoes my story": {
+      "last_announced": "2026-12-14T11:01:13.310850-08:00"
+    },
+    "thriller book group": {
+      "last_announced": "2026-12-14T11:01:13.310850-08:00"
     },
     "tiny tunes": {
       "last_announced": "2026-12-05T20:12:35.753356-08:00"
