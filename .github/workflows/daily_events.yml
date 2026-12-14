@@ -12,6 +12,10 @@ on:
     # above makes a late run post once and not twice.
     # 20:23 UTC (12:23 PM PST / 1:23 PM PDT) is a backup: GitHub sometimes drops
     # scheduled runs entirely, and this one only posts if the morning runs didn't.
+    # In practice GitHub's scheduler has been hours late or silent for this repo, so
+    # the main trigger is now a Cloudflare Worker (cloudflare/) that dispatches this
+    # workflow with scheduled=true at 8:00 AM Pacific. These crons stay as a backup;
+    # the once-per-day gate makes them skip when the Worker's run already posted.
     - cron: "23 15 * * *"
     - cron: "23 16 * * *"
     - cron: "23 20 * * *"
@@ -21,6 +25,10 @@ on:
         description: "Dry run: show what would be posted without posting"
         type: boolean
         default: true
+      scheduled:
+        description: "Daily mode: post at most once per day, after the earliest time in config.yaml (the Cloudflare Worker sets this)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -50,9 +58,10 @@ jobs:
           BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
           EVENT_NAME: ${{ github.event_name }}
           DRY_RUN: ${{ inputs.dry_run }}
+          SCHEDULED: ${{ inputs.scheduled }}
         run: |
           ARGS=""
-          if [ "$EVENT_NAME" = "schedule" ]; then ARGS="--scheduled"; fi
+          if [ "$EVENT_NAME" = "schedule" ] || [ "$SCHEDULED" = "true" ]; then ARGS="--scheduled"; fi
           if [ "$DRY_RUN" = "true" ]; then ARGS="$ARGS --dry-run"; fi
           python -m bot.main $ARGS
 

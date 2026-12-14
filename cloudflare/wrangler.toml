@@ -1,0 +1,22 @@
+name = "kitsap-events-dispatcher"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+# Cron only: no public URL.
+workers_dev = false
+preview_urls = false
+
+# Cloudflare cron is UTC with no daylight saving, like GitHub's. Two triggers;
+# the bot's gate (07:50 earliest, once per day) posts on exactly one of them:
+#   winter (PST): 15:00 UTC = 7:00 AM -> skips;  16:00 UTC = 8:00 AM -> posts
+#   summer (PDT): 15:00 UTC = 8:00 AM -> posts;  16:00 UTC = 9:00 AM -> skips
+[triggers]
+crons = ["0 15 * * *", "0 16 * * *"]
+
+[vars]
+GITHUB_REPO = "monkeywithacupcake/kitsap-events-bot"
+WORKFLOW_FILE = "daily_events.yml"
+# DRY_RUN = "true"   # uncomment (and redeploy) to make dispatched runs dry runs
+
+# Secret, not stored here:  npx wrangler secret put GITHUB_TOKEN
+[observability]
+enabled = true

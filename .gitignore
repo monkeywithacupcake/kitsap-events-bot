@@ -3,3 +3,8 @@ __pycache__/
 .pytest_cache/
 *.pyc
 .env
+
+# Cloudflare Worker
+cloudflare/.dev.vars
+cloudflare/.wrangler/
+cloudflare/node_modules/
