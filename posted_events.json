@@ -18,32 +18,14 @@
       "time_text": null,
       "title": "Bainbridge Island Utility Advisory Committee"
     },
-    "bainbridge:7924": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-09T11:08:06.785560-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4pt6qrwdt2n",
-      "category": "civic",
-      "end_datetime": "2026-12-15T21:00:00-08:00",
-      "location": "Council Chambers, Bainbridge Island City Hall, 280 Madison Ave N",
-      "post_cid": "bafyreidtn45cagasxhbmwkkpmnifovxv4ueco7fvlpyvuvxxabfc3r6r5e",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4b55h5rrb2f",
-      "series_key": "bainbridge island city council study session",
-      "source_url": "https://bainbridgeislandwa.portal.civicclerk.com/event/7924",
-      "start_datetime": "2026-12-15T18:00:00-08:00",
-      "time_text": null,
-      "title": "Bainbridge Island City Council Study Session"
-    },
     "bremerton:3718": {
       "all_day": false,
       "announced": true,
       "announced_at": "2026-12-10T23:41:51.297353-08:00",
       "bumped_1w": true,
       "bumped_1w_skipped": true,
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4sdoastnq2e",
       "category": "civic",
       "end_datetime": "2026-12-16T20:30:00-08:00",
       "location": "Norm Dicks Government Center - Meeting Chambers 345 6th Street, 1st Floor Bremerton WA 98337",
@@ -54,44 +36,6 @@
       "start_datetime": "2026-12-16T17:30:00-08:00",
       "time_text": null,
       "title": "Bremerton City Council Meeting"
-    },
-    "bremerton:3867": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-10T23:41:51.297353-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4pt4efxxq2i",
-      "category": "civic",
-      "end_datetime": "2026-12-15T17:00:00-08:00",
-      "location": "-",
-      "post_cid": "bafyreieaxmtho2w3i35l35wqr5f3plkg3wlziycgda4wzdkmol3njlr65m",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4evdy3xqu25",
-      "series_key": "bremerton public works committee meeting",
-      "source_url": "https://www.bremertonwa.gov/Calendar.aspx?EID=3867",
-      "start_datetime": "2026-12-15T14:00:00-08:00",
-      "time_text": null,
-      "title": "Bremerton Public Works Committee Meeting"
-    },
-    "kitsap_library:693775fa8b29ea2800c34a47": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-08T16:02:51.990828-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4ptdjjuby22",
-      "category": "library",
-      "end_datetime": "2026-12-15T19:00:00-08:00",
-      "location": "Port Orchard Library, 87 Sidney Ave., Port Orchard",
-      "post_cid": "bafyreicj6kfjsjtnh5eucxfy76565ffurcps5hp7xybemzi4odwu2o5o3a",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n472v3sigx2t",
-      "series_key": "port orchard book group",
-      "source_url": "https://krl.bibliocommons.com/v2/events/693775fa8b29ea2800c34a47",
-      "start_datetime": "2026-12-15T18:00:00-08:00",
-      "time_text": null,
-      "title": "Port Orchard Book Group"
     },
     "kitsap_library:6972bcf7cbf6405d3564fa3d": {
       "all_day": false,
@@ -133,7 +77,8 @@
       "announced_at": "2026-12-08T16:02:51.990828-08:00",
       "bumped_1w": true,
       "bumped_1w_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4c6p4jwpj2r",
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4sdqn73hf2i",
       "category": "library",
       "end_datetime": "2026-12-16T16:30:00-08:00",
       "location": "Bremerton - Dr. Martin Luther King Jr. Library, 612 5th Street, Bremerton",
@@ -144,25 +89,6 @@
       "start_datetime": "2026-12-16T15:00:00-08:00",
       "time_text": null,
       "title": "Arts & Crafts: Make Your Own Wrapping Paper"
-    },
-    "kitsap_library:6ac92fb4e8cf1c005cb0fc4c": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-07T20:30:13.569619-08:00",
-      "bumped_1w": true,
-      "bumped_1w_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n472wc7bd323",
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4ptb55sxo2b",
-      "category": "library",
-      "end_datetime": "2026-12-15T11:30:00-08:00",
-      "location": "Bremerton - Sylvan Way Library, 1301 Sylvan Way, Bremerton",
-      "post_cid": "bafyreihxnkgczonkslafe6kqangi7lxg62k4ignwyujxfylvisam43rq2a",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n44zd4akqf2z",
-      "series_key": "tuesday non fiction book group",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6ac92fb4e8cf1c005cb0fc4c",
-      "start_datetime": "2026-12-15T10:00:00-08:00",
-      "time_text": null,
-      "title": "Tuesday Non Fiction Book Group"
     },
     "kitsap_library:6adcf78d0b801373af90ebb2": {
       "all_day": false,
@@ -234,24 +160,22 @@
       "time_text": null,
       "title": "Cozy Craft Night"
     },
-    "kitsap_library:6ae0ff8c29c3d6003332cde4": {
+    "kitsap_library:6ae3b2b2de300e00451dd77c": {
       "all_day": false,
       "announced": true,
-      "announced_at": "2026-12-07T20:30:13.569619-08:00",
-      "bumped_1w": true,
-      "bumped_1w_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n472xii6tg2c",
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4ptcddrp32u",
+      "announced_at": "2026-12-16T08:01:02.688664-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
       "category": "library",
-      "end_datetime": "2026-12-15T16:00:00-08:00",
-      "location": "Bainbridge Island Library, 1270 Madison Ave. N., Bainbridge Island",
-      "post_cid": "bafyreiblpomfdlznxk7owsbfzvydodmqzn2olfw4iwz2rj5cehih53jh7a",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n44zecn33s2x",
-      "series_key": "kitsap peninsula mycological society the mushrooms of kitsap",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6ae0ff8c29c3d6003332cde4",
-      "start_datetime": "2026-12-15T15:00:00-08:00",
+      "end_datetime": "2026-12-31T12:30:00-08:00",
+      "location": "Bremerton - Sylvan Way Library, 1301 Sylvan Way, Bremerton",
+      "post_cid": "bafyreihefi5fnqegjsolsk7mxgkqk5ttye22vyvqccwdtsjexsi5jucuem",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4sdrtf4kp2d",
+      "series_key": "noon year s eve at sheridan park community center",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6ae3b2b2de300e00451dd77c",
+      "start_datetime": "2026-12-31T11:15:00-08:00",
       "time_text": null,
-      "title": "Kitsap Peninsula Mycological Society: The Mushrooms of Kitsap"
+      "title": "Noon Year's Eve at Sheridan Park Community Center"
     },
     "kitsap_library:6aea6e64035faf0033e137c1": {
       "all_day": false,
@@ -323,6 +247,23 @@
       "start_datetime": "2026-12-18T10:15:00-08:00",
       "time_text": null,
       "title": "Play Cafe: Gingerbread Village!"
+    },
+    "kitsap_library:6aff79f1e4f7a1002c091c93": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-16T08:01:02.688664-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-01-13T16:00:00-08:00",
+      "location": "Kingston Library, 26159 Dulay Rd. NE, Kingston",
+      "post_cid": "bafyreibtpzapfywfm22hrn6syehfd4oowtqahoioxee4fswkwprlsj6a4u",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4sdu7r7db23",
+      "series_key": "one hour crafts fabric wall pocket",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6aff79f1e4f7a1002c091c93",
+      "start_datetime": "2027-01-13T15:00:00-08:00",
+      "time_text": null,
+      "title": "One Hour Crafts: Fabric Wall Pocket"
     },
     "kitsap_library:6b00e559c58b38184c084770": {
       "all_day": false,
@@ -496,6 +437,23 @@
       "time_text": null,
       "title": "Round-Robin Painting"
     },
+    "kitsap_library:6b0f72897716d90049f191ec": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-16T08:01:02.688664-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-01-13T12:30:00-08:00",
+      "location": "Manchester Library, 8067 E. Main Street, Port Orchard",
+      "post_cid": "bafyreifzxkc6sddg5dyqxjxfopchrhaqynw32ug5idytemw7djxcv3fq4i",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4sdszl4gl2y",
+      "series_key": "round robin painting",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b0f72897716d90049f191ec",
+      "start_datetime": "2027-01-13T11:00:00-08:00",
+      "time_text": null,
+      "title": "Round-Robin Painting"
+    },
     "kitsap_library:6b121d2c6c2ff6003a12824f": {
       "all_day": false,
       "announced": true,
@@ -563,25 +521,6 @@
       "start_datetime": "2027-01-02T14:00:00-08:00",
       "time_text": null,
       "title": "Junk Journal Meet Up"
-    },
-    "kitsap_library:6b1752f3d1d542002ccc3839": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-07T20:30:13.569619-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4nmrzn63v27",
-      "category": "library",
-      "end_datetime": "2026-12-16T00:00:00-08:00",
-      "location": "Kingston Library, 26159 Dulay Rd. NE, Kingston",
-      "post_cid": "bafyreigflfn66imulvglue753extblpipcv6abfulzlc2qxmrgw7jr3i4u",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n44zbvtona25",
-      "series_key": "take and make jingle bell bracelets",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6b1752f3d1d542002ccc3839",
-      "start_datetime": "2026-12-14T00:00:00-08:00",
-      "time_text": null,
-      "title": "Take & Make: Jingle Bell Bracelets"
     },
     "kitsap_library:6b198c7412cb5700450d6d6c": {
       "all_day": false,
@@ -669,32 +608,14 @@
       "time_text": null,
       "title": "Polar Bear Plunge- Presented by Magnolia Forest Preschool"
     },
-    "meetings:nmcac:2026-12-15": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-09T11:08:06.785560-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4pt5km2hy2q",
-      "category": "civic",
-      "end_datetime": "2026-12-15T19:00:00-08:00",
-      "location": "Kitsap County Public Works Building, 507 Austin Ave., Port Orchard",
-      "post_cid": "bafyreigdqexd6xv7yvxdwct4r5bjj3rs3xwljlxql26smnnz6pjoavgthe",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4b54aulzc27",
-      "series_key": "non motorized community advisory council",
-      "source_url": "https://www.kitsap.gov/pw/Pages/Non-Motorized-Advisory-Committee-.aspx",
-      "start_datetime": "2026-12-15T17:30:00-08:00",
-      "time_text": null,
-      "title": "Non-motorized Community Advisory Council"
-    },
     "meetings:poulsbo_council:2026-12-16": {
       "all_day": false,
       "announced": true,
       "announced_at": "2026-12-10T23:41:51.297353-08:00",
       "bumped_1w": true,
       "bumped_1w_skipped": true,
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4sdn2mr5g27",
       "category": "civic",
       "end_datetime": "2026-12-16T19:00:00-08:00",
       "location": "Council Chambers, Poulsbo City Hall, 200 NE Moe St",
@@ -706,27 +627,26 @@
       "time_text": null,
       "title": "Poulsbo City Council"
     },
-    "port_orchard:2535": {
+    "port_orchard:2586": {
       "all_day": false,
       "announced": true,
-      "announced_at": "2026-12-09T11:08:06.785560-08:00",
+      "announced_at": "2026-12-16T08:01:02.688664-08:00",
       "bumped_1w": true,
       "bumped_1w_skipped": true,
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4pt7wxtnj2q",
+      "bumped_day_of": false,
       "category": "civic",
-      "end_datetime": "2026-12-15T21:30:00-08:00",
-      "location": "Council Chambers, Port Orchard City Hall, 216 Prospect St",
-      "post_cid": "bafyreihooy32bwi5k7uvytmdqaspfqkqin6ft44oihbhev6cgynxwsdiha",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4b56nhygg2t",
-      "series_key": "port orchard city council regular meeting",
-      "source_url": "https://portorchardwa.portal.civicclerk.com/event/2535",
-      "start_datetime": "2026-12-15T18:30:00-08:00",
+      "end_datetime": "2026-12-22T19:30:00-08:00",
+      "location": "Online (Zoom link on the agenda)",
+      "post_cid": "bafyreie7vspyrn2vhnhtadjdvn3rvfzf4x6brkm5a2hykmiaerynw2aote",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4sdpgz3ip2q",
+      "series_key": "port orchard transportation committee meeting",
+      "source_url": "https://portorchardwa.portal.civicclerk.com/event/2586",
+      "start_datetime": "2026-12-22T16:30:00-08:00",
       "time_text": null,
-      "title": "Port Orchard City Council Regular Meeting"
+      "title": "Port Orchard Transportation Committee Meeting"
     }
   },
-  "last_scheduled_run_date": "2026-12-15",
+  "last_scheduled_run_date": "2026-12-16",
   "series": {
     "adult battle of the books kick off party": {
       "last_announced": "2026-12-14T11:01:13.310850-08:00"
@@ -821,8 +741,14 @@
     "noon year s eve": {
       "last_announced": "2026-12-12T22:00:28.468124-08:00"
     },
+    "noon year s eve at sheridan park community center": {
+      "last_announced": "2026-12-16T08:01:02.688664-08:00"
+    },
     "noon year s eve party": {
       "last_announced": "2026-12-12T22:00:28.468124-08:00"
+    },
+    "one hour crafts fabric wall pocket": {
+      "last_announced": "2026-12-16T08:01:02.688664-08:00"
     },
     "one on one career appointments": {
       "last_announced": "2026-12-05T20:12:35.753356-08:00"
@@ -850,6 +776,9 @@
     },
     "puget sound tech support presents cybersecurity for seniors": {
       "last_announced": "2026-12-05T17:38:32.897726-08:00"
+    },
+    "round robin painting": {
+      "last_announced": "2026-12-16T08:01:02.688664-08:00"
     },
     "saturday stem build it": {
       "last_announced": "2026-12-06T14:17:14.353630-08:00"
