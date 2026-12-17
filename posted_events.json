@@ -6,7 +6,8 @@
       "announced_at": "2026-12-11T23:45:25.427348-08:00",
       "bumped_1w": true,
       "bumped_1w_skipped": true,
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4utztj4f222",
       "category": "civic",
       "end_datetime": "2026-12-17T20:30:00-08:00",
       "location": "280 Madison Avenue N, Bainbridge Island",
@@ -17,25 +18,6 @@
       "start_datetime": "2026-12-17T17:30:00-08:00",
       "time_text": null,
       "title": "Bainbridge Island Utility Advisory Committee"
-    },
-    "bremerton:3718": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-10T23:41:51.297353-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4sdoastnq2e",
-      "category": "civic",
-      "end_datetime": "2026-12-16T20:30:00-08:00",
-      "location": "Norm Dicks Government Center - Meeting Chambers 345 6th Street, 1st Floor Bremerton WA 98337",
-      "post_cid": "bafyreihf5q42jsump5bh4hdjhtr5ieatjfyv2ynue5jcbp7ctr43xhechu",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4evgewrrr2b",
-      "series_key": "bremerton city council meeting",
-      "source_url": "https://www.bremertonwa.gov/Calendar.aspx?EID=3718",
-      "start_datetime": "2026-12-16T17:30:00-08:00",
-      "time_text": null,
-      "title": "Bremerton City Council Meeting"
     },
     "kitsap_library:6972bcf7cbf6405d3564fa3d": {
       "all_day": false,
@@ -70,25 +52,6 @@
       "start_datetime": "2026-12-21T15:00:00-08:00",
       "time_text": null,
       "title": "Maker Monday: Holiday Gift Workshop"
-    },
-    "kitsap_library:6a88c60a4cb69d003e226b99": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-08T16:02:51.990828-08:00",
-      "bumped_1w": true,
-      "bumped_1w_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4c6p4jwpj2r",
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4sdqn73hf2i",
-      "category": "library",
-      "end_datetime": "2026-12-16T16:30:00-08:00",
-      "location": "Bremerton - Dr. Martin Luther King Jr. Library, 612 5th Street, Bremerton",
-      "post_cid": "bafyreidkuf5shsdq34ukksziuiaym7t5dfharidhwowhdksfx5nhifz2ny",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n472yorzy225",
-      "series_key": "arts and crafts make your own wrapping paper",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6a88c60a4cb69d003e226b99",
-      "start_datetime": "2026-12-16T15:00:00-08:00",
-      "time_text": null,
-      "title": "Arts & Crafts: Make Your Own Wrapping Paper"
     },
     "kitsap_library:6adcf78d0b801373af90ebb2": {
       "all_day": false,
@@ -248,6 +211,40 @@
       "time_text": null,
       "title": "Play Cafe: Gingerbread Village!"
     },
+    "kitsap_library:6afcc56fbe8bbf00683bd1d2": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-17T08:00:50.664968-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-01-20T20:00:00-08:00",
+      "location": "Online",
+      "post_cid": "bafyreielkzyudq7dfisfgp46pnhiblz32jqo3obqlg6mip5uahdd4trpvu",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4uu6n2rgc2d",
+      "series_key": "dark vibes weird winter",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6afcc56fbe8bbf00683bd1d2",
+      "start_datetime": "2027-01-20T19:00:00-08:00",
+      "time_text": null,
+      "title": "Dark Vibes: Weird Winter"
+    },
+    "kitsap_library:6aff752522b92c0041ab1187": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-17T08:00:50.664968-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-01-16T14:00:00-08:00",
+      "location": "Kingston Library, 26159 Dulay Rd. NE, Kingston",
+      "post_cid": "bafyreicbxspm3rzyb33jqvj4wmxiwwulpgffyh5q4hihbtq2xsyifmvhfe",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4uu4ab3t222",
+      "series_key": "craft supply swap",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6aff752522b92c0041ab1187",
+      "start_datetime": "2027-01-16T10:00:00-08:00",
+      "time_text": null,
+      "title": "Craft Supply Swap"
+    },
     "kitsap_library:6aff79f1e4f7a1002c091c93": {
       "all_day": false,
       "announced": true,
@@ -288,7 +285,8 @@
       "announced_at": "2026-12-08T17:21:05.098647-08:00",
       "bumped_1w": true,
       "bumped_1w_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4evhlcnf425",
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4uu2zv5us22",
       "category": "library",
       "end_datetime": "2026-12-17T17:45:00-08:00",
       "location": "Bremerton - Sylvan Way Library, 1301 Sylvan Way, Bremerton",
@@ -402,6 +400,23 @@
       "start_datetime": "2027-01-12T19:00:00-08:00",
       "time_text": null,
       "title": "Thriller Book Group"
+    },
+    "kitsap_library:6b0f4ec67716d90049f186d7": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-17T08:00:50.664968-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-01-21T17:00:00-08:00",
+      "location": "Manchester Library, 8067 E. Main Street, Port Orchard",
+      "post_cid": "bafyreidnjsvhv6zdkaqaxctm743a3jqro46gjd5vbsrajb3si5yme47m7y",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4uu7th67t2y",
+      "series_key": "winter watercolor art",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b0f4ec67716d90049f186d7",
+      "start_datetime": "2027-01-21T16:00:00-08:00",
+      "time_text": null,
+      "title": "Winter Watercolor Art"
     },
     "kitsap_library:6b0f50d3d1d542002ccaa05e": {
       "all_day": false,
@@ -608,24 +623,22 @@
       "time_text": null,
       "title": "Polar Bear Plunge- Presented by Magnolia Forest Preschool"
     },
-    "meetings:poulsbo_council:2026-12-16": {
+    "kitsap_parks:717h3m8k8nd98ifn0c1sp2fldk": {
       "all_day": false,
       "announced": true,
-      "announced_at": "2026-12-10T23:41:51.297353-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4sdn2mr5g27",
-      "category": "civic",
-      "end_datetime": "2026-12-16T19:00:00-08:00",
-      "location": "Council Chambers, Poulsbo City Hall, 200 NE Moe St",
-      "post_cid": "bafyreifatm7tzedyhzi6pr3jhwcks6q7t5upmizoxygqtsdxgnur7kh4na",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4evf6jcyz2b",
-      "series_key": "poulsbo city council",
-      "source_url": "https://poulsbo.gov/city-council-council-meetings/",
-      "start_datetime": "2026-12-16T17:00:00-08:00",
+      "announced_at": "2026-12-17T08:00:50.664968-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "community",
+      "end_datetime": "2027-01-18T12:00:00-08:00",
+      "location": "Kitsap Sun Pavilion @ Kitsap County Fairgrounds, 1200 Fairgrounds Rd NW, Bremerton, WA 98311",
+      "post_cid": "bafyreidrz4ttd7u3fnhzkjuh43bmyvqmwks35sdapvy7dsy4qcr53mkotq",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4uu5gmwtn23",
+      "series_key": "martin luther king jr day celebration",
+      "source_url": "https://www.kitsap.gov/parks/Pages/EventsCalendar.aspx",
+      "start_datetime": "2027-01-18T08:00:00-08:00",
       "time_text": null,
-      "title": "Poulsbo City Council"
+      "title": "Martin Luther King Jr. Day Celebration"
     },
     "port_orchard:2586": {
       "all_day": false,
@@ -646,7 +659,7 @@
       "title": "Port Orchard Transportation Committee Meeting"
     }
   },
-  "last_scheduled_run_date": "2026-12-16",
+  "last_scheduled_run_date": "2026-12-17",
   "series": {
     "adult battle of the books kick off party": {
       "last_announced": "2026-12-14T11:01:13.310850-08:00"
@@ -669,8 +682,14 @@
     "craft night for adults gift wrap party": {
       "last_announced": "2026-12-06T08:31:20.112795-08:00"
     },
+    "craft supply swap": {
+      "last_announced": "2026-12-17T08:00:50.664968-08:00"
+    },
     "crafting in a winter wonderland": {
       "last_announced": "2026-12-08T17:21:05.098647-08:00"
+    },
+    "dark vibes weird winter": {
+      "last_announced": "2026-12-17T08:00:50.664968-08:00"
     },
     "death conversations": {
       "last_announced": "2026-12-12T22:00:28.468124-08:00"
@@ -731,6 +750,9 @@
     },
     "manchester book group": {
       "last_announced": "2026-12-12T16:36:12.700100-08:00"
+    },
+    "martin luther king jr day celebration": {
+      "last_announced": "2026-12-17T08:00:50.664968-08:00"
     },
     "mikey the rad scientist presents winter wonderland": {
       "last_announced": "2026-12-06T08:31:20.112795-08:00"
@@ -830,6 +852,9 @@
     },
     "winter family storytime": {
       "last_announced": "2026-12-12T22:00:28.468124-08:00"
+    },
+    "winter watercolor art": {
+      "last_announced": "2026-12-17T08:00:50.664968-08:00"
     }
   }
 }
