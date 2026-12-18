@@ -1,24 +1,5 @@
 {
   "events": {
-    "bainbridge:4119": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-11T23:45:25.427348-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4utztj4f222",
-      "category": "civic",
-      "end_datetime": "2026-12-17T20:30:00-08:00",
-      "location": "280 Madison Avenue N, Bainbridge Island",
-      "post_cid": "bafyreihgqeovj3g4jgjzmc4j7m6nbyo7zcetofnlopt3unctrncsla4dui",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4hfze5ou22c",
-      "series_key": "bainbridge island utility advisory committee",
-      "source_url": "https://bainbridgeislandwa.portal.civicclerk.com/event/4119",
-      "start_datetime": "2026-12-17T17:30:00-08:00",
-      "time_text": null,
-      "title": "Bainbridge Island Utility Advisory Committee"
-    },
     "kitsap_library:6972bcf7cbf6405d3564fa3d": {
       "all_day": false,
       "announced": true,
@@ -111,7 +92,8 @@
       "announced_at": "2026-12-09T21:50:09.355004-08:00",
       "bumped_1w": true,
       "bumped_1w_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4hgakj2qa2v",
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4xenqzb3k2y",
       "category": "library",
       "end_datetime": "2026-12-18T20:30:00-08:00",
       "location": "Port Orchard Library, 87 Sidney Ave., Port Orchard",
@@ -146,7 +128,8 @@
       "announced_at": "2026-12-09T21:50:09.355004-08:00",
       "bumped_1w": true,
       "bumped_1w_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4hg65qpuj23",
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4xele3oum26",
       "category": "library",
       "end_datetime": "2026-12-18T15:00:00-08:00",
       "location": "Manchester Library, 8067 E. Main Street, Port Orchard",
@@ -181,7 +164,8 @@
       "announced_at": "2026-12-09T21:50:09.355004-08:00",
       "bumped_1w": true,
       "bumped_1w_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4hg7e4pgs2x",
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4xemkgs4g22",
       "category": "library",
       "end_datetime": "2026-12-18T15:00:00-08:00",
       "location": "Silverdale Library, 3650 NW Anderson Hill Road, Suite 101, Silverdale",
@@ -199,7 +183,8 @@
       "announced_at": "2026-12-08T17:21:05.098647-08:00",
       "bumped_1w": true,
       "bumped_1w_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4hg3qvuoy2q",
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4xek5pt4c2b",
       "category": "library",
       "end_datetime": "2026-12-18T12:00:00-08:00",
       "location": "Port Orchard Library, 87 Sidney Ave., Port Orchard",
@@ -227,6 +212,23 @@
       "start_datetime": "2027-01-20T19:00:00-08:00",
       "time_text": null,
       "title": "Dark Vibes: Weird Winter"
+    },
+    "kitsap_library:6aff70e822b92c0041ab0f9a": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-18T08:00:55.645849-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-01-22T15:00:00-08:00",
+      "location": "Kingston Library, 26159 Dulay Rd. NE, Kingston",
+      "post_cid": "bafyreib43cbtqcasm7aj735zc56kb2jl6ccdussg35p6hzu2krzvjlfary",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4xeoxex7s2y",
+      "series_key": "for the garden seed library 101",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6aff70e822b92c0041ab0f9a",
+      "start_datetime": "2027-01-22T14:00:00-08:00",
+      "time_text": null,
+      "title": "For the Garden: Seed Library 101"
     },
     "kitsap_library:6aff752522b92c0041ab1187": {
       "all_day": false,
@@ -278,25 +280,6 @@
       "start_datetime": "2027-01-12T16:00:00-08:00",
       "time_text": null,
       "title": "Teens Create: My Shoes, My Story"
-    },
-    "kitsap_library:6b01fa8d04009d00338a3208": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-08T17:21:05.098647-08:00",
-      "bumped_1w": true,
-      "bumped_1w_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4evhlcnf425",
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4uu2zv5us22",
-      "category": "library",
-      "end_datetime": "2026-12-17T17:45:00-08:00",
-      "location": "Bremerton - Sylvan Way Library, 1301 Sylvan Way, Bremerton",
-      "post_cid": "bafyreiaqhuyilloqqikoyxl5u7decm4pjljbaq4bnfipgzq72bzdkcukjq",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4775edkug2c",
-      "series_key": "tween dungeons and dragons",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6b01fa8d04009d00338a3208",
-      "start_datetime": "2026-12-17T16:00:00-08:00",
-      "time_text": null,
-      "title": "Tween Dungeons and Dragons"
     },
     "kitsap_library:6b0230a78b254c003adb10cb": {
       "all_day": false,
@@ -594,7 +577,8 @@
       "announced_at": "2026-12-08T17:21:05.098647-08:00",
       "bumped_1w": true,
       "bumped_1w_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4hg2kjsy22z",
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4xeixdxl22y",
       "category": "community",
       "end_datetime": "2026-12-18T21:00:00-08:00",
       "location": "Kitsap Sun Pavilion, 1200 Fairgrounds Rd NW, Bremerton, WA 98311",
@@ -622,6 +606,23 @@
       "start_datetime": "2027-01-09T10:00:00-08:00",
       "time_text": null,
       "title": "Polar Bear Plunge- Presented by Magnolia Forest Preschool"
+    },
+    "kitsap_parks:6789q35b56nq4afjcbntcdg9jp": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-18T08:00:55.645849-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "community",
+      "end_datetime": "2027-01-23T20:00:00-08:00",
+      "location": "Kitsap Sun Pavilion @ Kitsap County Fairgrounds, 1200 Fairgrounds Rd NW, Bremerton, WA 98311",
+      "post_cid": "bafyreiap6od4mjzo2rff2wbtgsno2mdo4pcrs3owgzzrxhmis6judpuofm",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4xeq5q7ib2e",
+      "series_key": "freedom invitational gymnastics meet",
+      "source_url": "https://cascadeelitewest.com/freedominvitational",
+      "start_datetime": "2027-01-23T07:00:00-08:00",
+      "time_text": null,
+      "title": "Freedom Invitational Gymnastics Meet"
     },
     "kitsap_parks:717h3m8k8nd98ifn0c1sp2fldk": {
       "all_day": false,
@@ -659,7 +660,7 @@
       "title": "Port Orchard Transportation Committee Meeting"
     }
   },
-  "last_scheduled_run_date": "2026-12-17",
+  "last_scheduled_run_date": "2026-12-18",
   "series": {
     "adult battle of the books kick off party": {
       "last_announced": "2026-12-14T11:01:13.310850-08:00"
@@ -693,6 +694,12 @@
     },
     "death conversations": {
       "last_announced": "2026-12-12T22:00:28.468124-08:00"
+    },
+    "for the garden seed library 101": {
+      "last_announced": "2026-12-18T08:00:55.645849-08:00"
+    },
+    "freedom invitational gymnastics meet": {
+      "last_announced": "2026-12-18T08:00:55.645849-08:00"
     },
     "friends of the bainbridge library book sale": {
       "last_announced": "2026-12-07T20:30:13.569619-08:00"
