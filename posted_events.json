@@ -68,6 +68,23 @@
       "time_text": null,
       "title": "Maker Monday"
     },
+    "kitsap_library:6ae255cbebad22004548acf7": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-20T08:00:55.647832-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-01-27T14:30:00-08:00",
+      "location": "Bremerton - Sylvan Way Library, 1301 Sylvan Way, Bremerton",
+      "post_cid": "bafyreigiwkh3oajt54x4k23ii5x2fyabhglvxmg6odowndvanfotlwroau",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n54fj5hnry23",
+      "series_key": "puget sound genealogical society meeting with program",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6ae255cbebad22004548acf7",
+      "start_datetime": "2027-01-27T13:00:00-08:00",
+      "time_text": null,
+      "title": "Puget Sound Genealogical Society Meeting with Program"
+    },
     "kitsap_library:6ae27f28fee2d21deb26848e": {
       "all_day": false,
       "announced": true,
@@ -203,25 +220,6 @@
       "start_datetime": "2027-01-12T16:00:00-08:00",
       "time_text": null,
       "title": "Teens Create: My Shoes, My Story"
-    },
-    "kitsap_library:6b0230a78b254c003adb10cb": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-09T21:50:09.355004-08:00",
-      "bumped_1w": true,
-      "bumped_1w_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4j6isu7tb23",
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4zuxyzzby2y",
-      "category": "library",
-      "end_datetime": "2026-12-19T16:00:00-08:00",
-      "location": "Bremerton - Sylvan Way Library, 1301 Sylvan Way, Bremerton",
-      "post_cid": "bafyreiaci7bksvvzljk4hbtbdt2bkx2dytgyvwgjr4n42a6syav7pxbjwy",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4c6tw3oby25",
-      "series_key": "tweens play magic the gathering",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6b0230a78b254c003adb10cb",
-      "start_datetime": "2026-12-19T14:00:00-08:00",
-      "time_text": null,
-      "title": "Tweens Play Magic: The Gathering"
     },
     "kitsap_library:6b0497de8b254c003adb6f9b": {
       "all_day": false,
@@ -495,6 +493,40 @@
       "time_text": null,
       "title": "Puget Sound Genealogical Society Class"
     },
+    "kitsap_library:6b19c6114be07a31e16edfec": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-20T08:00:55.647832-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-01-26T11:30:00-08:00",
+      "location": "Poulsbo Library, 700 NE Lincoln Road, Poulsbo",
+      "post_cid": "bafyreibd4m5dslfycqmolobddk2wt3n23mjywbzkcdnpsukst22vnwwywe",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n54fgqqxnz2u",
+      "series_key": "crafts for littles build a snowman",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b19c6114be07a31e16edfec",
+      "start_datetime": "2027-01-26T10:30:00-08:00",
+      "time_text": null,
+      "title": "Crafts for Littles: Build a Snowman"
+    },
+    "kitsap_library:6b19c67116790829eb8b4bb0": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-20T08:00:55.647832-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-01-27T11:15:00-08:00",
+      "location": "Poulsbo Library, 700 NE Lincoln Road, Poulsbo",
+      "post_cid": "bafyreigofrzllqmogfh7dtevyvplkfsdbn4y54qrcgrlnpfx4idynjcgwa",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n54fhx3lfd2q",
+      "series_key": "crafts for littles make a penguin",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b19c67116790829eb8b4bb0",
+      "start_datetime": "2027-01-27T10:15:00-08:00",
+      "time_text": null,
+      "title": "Crafts for Littles: Make a Penguin"
+    },
     "kitsap_library:6b1b258d16790829eb8b6929": {
       "all_day": false,
       "announced": true,
@@ -528,6 +560,23 @@
       "start_datetime": "2027-01-23T12:00:00-08:00",
       "time_text": null,
       "title": "Kitsap Audubon Presents: Common Birds of Washington"
+    },
+    "kitsap_library:6b208df7d1d542002ccde25e": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-20T08:00:55.647832-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-01-28T13:45:00-08:00",
+      "location": "Kingston Library, 26159 Dulay Rd. NE, Kingston",
+      "post_cid": "bafyreibapspxdghrb5simyoiwec3wqixppgeb223vyrld36ciny3ds52sa",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n54fkdslbe2l",
+      "series_key": "baby play and exploration",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b208df7d1d542002ccde25e",
+      "start_datetime": "2027-01-28T13:00:00-08:00",
+      "time_text": null,
+      "title": "Baby Play & Exploration"
     },
     "kitsap_parks:0afuge7ujo4i5gt54e79p3db9n": {
       "all_day": false,
@@ -616,7 +665,7 @@
       "title": "Port Orchard Transportation Committee Meeting"
     }
   },
-  "last_scheduled_run_date": "2026-12-19",
+  "last_scheduled_run_date": "2026-12-20",
   "series": {
     "adult battle of the books kick off party": {
       "last_announced": "2026-12-14T11:01:13.310850-08:00"
@@ -626,6 +675,9 @@
     },
     "arts and crafts make your own wrapping paper": {
       "last_announced": "2026-12-08T16:02:51.990828-08:00"
+    },
+    "baby play and exploration": {
+      "last_announced": "2026-12-20T08:00:55.647832-08:00"
     },
     "big top gun show": {
       "last_announced": "2026-12-05T16:15:36.611571-08:00"
@@ -644,6 +696,12 @@
     },
     "crafting in a winter wonderland": {
       "last_announced": "2026-12-08T17:21:05.098647-08:00"
+    },
+    "crafts for littles build a snowman": {
+      "last_announced": "2026-12-20T08:00:55.647832-08:00"
+    },
+    "crafts for littles make a penguin": {
+      "last_announced": "2026-12-20T08:00:55.647832-08:00"
     },
     "dark vibes weird winter": {
       "last_announced": "2026-12-17T08:00:50.664968-08:00"
@@ -761,6 +819,9 @@
     },
     "puget sound genealogical society class": {
       "last_announced": "2026-12-13T16:48:59.466390-08:00"
+    },
+    "puget sound genealogical society meeting with program": {
+      "last_announced": "2026-12-20T08:00:55.647832-08:00"
     },
     "puget sound tech support presents cybersecurity for seniors": {
       "last_announced": "2026-12-05T17:38:32.897726-08:00"
