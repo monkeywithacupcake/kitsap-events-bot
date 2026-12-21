@@ -5,7 +5,8 @@
       "announced": true,
       "announced_at": "2026-12-12T16:36:12.700100-08:00",
       "bumped_1w": false,
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n56vwtrwx522",
       "category": "library",
       "end_datetime": "2026-12-21T19:00:00-08:00",
       "location": "Manchester Library, 8067 E. Main Street, Port Orchard",
@@ -22,7 +23,8 @@
       "announced": true,
       "announced_at": "2026-12-12T16:36:12.700100-08:00",
       "bumped_1w": false,
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n56vvnf7mf22",
       "category": "library",
       "end_datetime": "2026-12-21T17:00:00-08:00",
       "location": "Little Boston Library, 31980 Little Boston Road NE, Kingston",
@@ -101,6 +103,40 @@
       "start_datetime": "2027-01-24T17:00:00-08:00",
       "time_text": null,
       "title": "South Kitsap Sixth Grade Festival"
+    },
+    "kitsap_library:6ae3ae12de300e00451dd59a": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-21T08:00:56.443698-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-02-06T12:00:00-08:00",
+      "location": "Poulsbo Library, 700 NE Lincoln Road, Poulsbo",
+      "post_cid": "bafyreievmwzsoseqf7fetw4p2ub6stxhtb4mrek4rgjqv6grst535qtnwa",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n56vzamhra2n",
+      "series_key": "speed friending 55",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6ae3ae12de300e00451dd59a",
+      "start_datetime": "2027-02-06T11:00:00-08:00",
+      "time_text": null,
+      "title": "Speed Friending: 55+"
+    },
+    "kitsap_library:6ae3ae91de300e00451dd59f": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-21T08:00:56.443698-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-02-06T14:00:00-08:00",
+      "location": "Poulsbo Library, 700 NE Lincoln Road, Poulsbo",
+      "post_cid": "bafyreigaes5g6gefihve5z6homoju3p32h4lazvou4p4hnvv7psom476o4",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n56w2h2zfe2d",
+      "series_key": "speed friending ages 35 55",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6ae3ae91de300e00451dd59f",
+      "start_datetime": "2027-02-06T13:00:00-08:00",
+      "time_text": null,
+      "title": "Speed Friending: Ages 35-55"
     },
     "kitsap_library:6ae3b2b2de300e00451dd77c": {
       "all_day": false,
@@ -203,6 +239,23 @@
       "start_datetime": "2027-01-13T15:00:00-08:00",
       "time_text": null,
       "title": "One Hour Crafts: Fabric Wall Pocket"
+    },
+    "kitsap_library:6affa10822b92c0041ab1c2c": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-21T08:00:56.443698-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-02-06T15:00:00-08:00",
+      "location": "Kingston Library, 26159 Dulay Rd. NE, Kingston",
+      "post_cid": "bafyreicennytwta34ofpg2plxbj6jvr64qz27smegnc7jfytbg7xnlk52e",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n56w3nheiw2e",
+      "series_key": "steamboatin",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6affa10822b92c0041ab1c2c",
+      "start_datetime": "2027-02-06T13:00:00-08:00",
+      "time_text": null,
+      "title": "Steamboatin'"
     },
     "kitsap_library:6b00e559c58b38184c084770": {
       "all_day": false,
@@ -527,6 +580,23 @@
       "time_text": null,
       "title": "Crafts for Littles: Make a Penguin"
     },
+    "kitsap_library:6b1b1dbd7e8dd0230b8ec9af": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-21T08:00:56.443698-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-02-04T18:30:00-08:00",
+      "location": "Bremerton - Sylvan Way Library, 1301 Sylvan Way, Bremerton",
+      "post_cid": "bafyreic5n452hqm4zgnmlhkxm4bdgddeoaa4mzonkdknq7tgfrtyqcn7jq",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n56vy27xwu2d",
+      "series_key": "victorian puzzle purse",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b1b1dbd7e8dd0230b8ec9af",
+      "start_datetime": "2027-02-04T17:30:00-08:00",
+      "time_text": null,
+      "title": "Victorian Puzzle Purse"
+    },
     "kitsap_library:6b1b258d16790829eb8b6929": {
       "all_day": false,
       "announced": true,
@@ -665,7 +735,7 @@
       "title": "Port Orchard Transportation Committee Meeting"
     }
   },
-  "last_scheduled_run_date": "2026-12-20",
+  "last_scheduled_run_date": "2026-12-21",
   "series": {
     "adult battle of the books kick off party": {
       "last_announced": "2026-12-14T11:01:13.310850-08:00"
@@ -838,6 +908,15 @@
     "south kitsap sixth grade festival": {
       "last_announced": "2026-12-19T08:00:59.586413-08:00"
     },
+    "speed friending 55": {
+      "last_announced": "2026-12-21T08:00:56.443698-08:00"
+    },
+    "speed friending ages 35 55": {
+      "last_announced": "2026-12-21T08:00:56.443698-08:00"
+    },
+    "steamboatin": {
+      "last_announced": "2026-12-21T08:00:56.443698-08:00"
+    },
     "sylvan way book group": {
       "last_announced": "2026-12-06T14:17:14.353630-08:00"
     },
@@ -879,6 +958,9 @@
     },
     "tweens play magic the gathering": {
       "last_announced": "2026-12-09T21:50:09.355004-08:00"
+    },
+    "victorian puzzle purse": {
+      "last_announced": "2026-12-21T08:00:56.443698-08:00"
     },
     "washington youth challenge academy commencement": {
       "last_announced": "2026-12-06T08:31:20.112795-08:00"
