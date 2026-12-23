@@ -18,6 +18,23 @@
       "time_text": null,
       "title": "Bainbridge Island Climate Change Advisory Committee Meeting"
     },
+    "kitsap_library:6ad941e7e06996003a851ba6": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-23T08:00:55.884486-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-02-08T12:30:00-08:00",
+      "location": "Poulsbo Library, 700 NE Lincoln Road, Poulsbo",
+      "post_cid": "bafyreie6zhsvdjowg72k6wvsmokkf35xr2bnq6kweu6qrusyrzbzvkerpy",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5dwvum7qm2i",
+      "series_key": "a little book a lot of love",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6ad941e7e06996003a851ba6",
+      "start_datetime": "2027-02-08T11:00:00-08:00",
+      "time_text": null,
+      "title": "A Little Book, A Lot of Love"
+    },
     "kitsap_library:6adcf78d0b801373af90ebb2": {
       "all_day": false,
       "announced": true,
@@ -120,6 +137,23 @@
       "time_text": null,
       "title": "Speed Friending: Ages 35-55"
     },
+    "kitsap_library:6ae3aef3de300e00451dd5b3": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-23T08:00:55.884486-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-02-06T16:00:00-08:00",
+      "location": "Poulsbo Library, 700 NE Lincoln Road, Poulsbo",
+      "post_cid": "bafyreidbdhuxaro4lq77hbzm4577nsczslg4kevtatqsvvbnxyscngk6na",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5dwthu7x523",
+      "series_key": "speed friending ages 18 35",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6ae3aef3de300e00451dd5b3",
+      "start_datetime": "2027-02-06T15:00:00-08:00",
+      "time_text": null,
+      "title": "Speed Friending: Ages 18-35"
+    },
     "kitsap_library:6ae3b2b2de300e00451dd77c": {
       "all_day": false,
       "announced": true,
@@ -136,23 +170,6 @@
       "start_datetime": "2026-12-31T11:15:00-08:00",
       "time_text": null,
       "title": "Noon Year's Eve at Sheridan Park Community Center"
-    },
-    "kitsap_library:6aeb8fbe9b955d531f7d180c": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-12T22:00:28.468124-08:00",
-      "bumped_1w": false,
-      "bumped_day_of": false,
-      "category": "library",
-      "end_datetime": "2026-12-22T17:00:00-08:00",
-      "location": "Little Boston Library, 31980 Little Boston Road NE, Kingston",
-      "post_cid": "bafyreigq3ece7z6o4yk3zhmrgcvpyvxvp3diufnq2nxlvacrynyv4y3yv4",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4jqnv3o5i2t",
-      "series_key": "death conversations",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6aeb8fbe9b955d531f7d180c",
-      "start_datetime": "2026-12-22T15:00:00-08:00",
-      "time_text": null,
-      "title": "Death Conversations"
     },
     "kitsap_library:6afcc56fbe8bbf00683bd1d2": {
       "all_day": false,
@@ -255,24 +272,6 @@
       "start_datetime": "2027-01-12T16:00:00-08:00",
       "time_text": null,
       "title": "Teens Create: My Shoes, My Story"
-    },
-    "kitsap_library:6b0498c222b92c0041abebdc": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-12T16:36:12.700100-08:00",
-      "bumped_1w": false,
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5bggmabv42b",
-      "category": "library",
-      "end_datetime": "2026-12-22T11:00:00-08:00",
-      "location": "Silverdale Library, 3650 NW Anderson Hill Road, Suite 101, Silverdale",
-      "post_cid": "bafyreifwsjus2zq46jhdssftwrxtigtutsvh7qkzfxnrmot24btntuh5du",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4j6nlrnbq2r",
-      "series_key": "holly jolly playdate",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6b0498c222b92c0041abebdc",
-      "start_datetime": "2026-12-22T10:00:00-08:00",
-      "time_text": null,
-      "title": "Holly Jolly Playdate"
     },
     "kitsap_library:6b0dc2e5821b6e002c0d3ba9": {
       "all_day": false,
@@ -444,6 +443,23 @@
       "time_text": null,
       "title": "Kingston Goes To The Movies: Moonstruck (1987)"
     },
+    "kitsap_library:6b136058821b6e002c101064": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-23T08:00:55.884486-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-02-09T14:30:00-08:00",
+      "location": "Firehouse Theater, 11171 Northeast State Highway 104, Kingston",
+      "post_cid": "bafyreiemj4h6ujl2jag3detotqvncygc4bny5cqjw7gtifccp2ojpdi6fe",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5dwx34jdm2i",
+      "series_key": "kingston goes to the movies moonlight 2016",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b136058821b6e002c101064",
+      "start_datetime": "2027-02-09T12:00:00-08:00",
+      "time_text": null,
+      "title": "Kingston Goes To The Movies: Moonlight (2016)"
+    },
     "kitsap_library:6b171addc3c08a00336a5097": {
       "all_day": false,
       "announced": true,
@@ -546,23 +562,6 @@
       "time_text": null,
       "title": "Victorian Puzzle Purse"
     },
-    "kitsap_library:6b1b258d16790829eb8b6929": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-12T22:00:28.468124-08:00",
-      "bumped_1w": false,
-      "bumped_day_of": false,
-      "category": "library",
-      "end_datetime": "2026-12-22T11:30:00-08:00",
-      "location": "Little Boston Library, 31980 Little Boston Road NE, Kingston",
-      "post_cid": "bafyreihby7igms4nmor3jmiy4762crvcmmehaffgiuqpkqbk3l2mwqsg74",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4jqmovrib2c",
-      "series_key": "winter family storytime",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6b1b258d16790829eb8b6929",
-      "start_datetime": "2026-12-22T10:30:00-08:00",
-      "time_text": null,
-      "title": "Winter Family Storytime"
-    },
     "kitsap_library:6b2047b8357d162f6abbad3d": {
       "all_day": false,
       "announced": true,
@@ -579,6 +578,23 @@
       "start_datetime": "2027-02-06T13:00:00-08:00",
       "time_text": null,
       "title": "Friendship Crafts: Bracelets"
+    },
+    "kitsap_library:6b2048284f94b82ff051eab1": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-23T08:00:55.884486-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-02-06T16:00:00-08:00",
+      "location": "Poulsbo Library, 700 NE Lincoln Road, Poulsbo",
+      "post_cid": "bafyreidvbuauqqdp7omuyhehupxecdniej5wtheedtwshjvjseyszimuom",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5dwuo7tfy2l",
+      "series_key": "friendship crafts painted rocks",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b2048284f94b82ff051eab1",
+      "start_datetime": "2027-02-06T15:00:00-08:00",
+      "time_text": null,
+      "title": "Friendship Crafts: Painted Rocks"
     },
     "kitsap_library:6b205892821b6e002c127407": {
       "all_day": false,
@@ -715,28 +731,13 @@
       "start_datetime": "2027-01-18T08:00:00-08:00",
       "time_text": null,
       "title": "Martin Luther King Jr. Day Celebration"
-    },
-    "port_orchard:2586": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-16T08:01:02.688664-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": false,
-      "category": "civic",
-      "end_datetime": "2026-12-22T19:30:00-08:00",
-      "location": "Online (Zoom link on the agenda)",
-      "post_cid": "bafyreie7vspyrn2vhnhtadjdvn3rvfzf4x6brkm5a2hykmiaerynw2aote",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4sdpgz3ip2q",
-      "series_key": "port orchard transportation committee meeting",
-      "source_url": "https://portorchardwa.portal.civicclerk.com/event/2586",
-      "start_datetime": "2026-12-22T16:30:00-08:00",
-      "time_text": null,
-      "title": "Port Orchard Transportation Committee Meeting"
     }
   },
-  "last_scheduled_run_date": "2026-12-22",
+  "last_scheduled_run_date": "2026-12-23",
   "series": {
+    "a little book a lot of love": {
+      "last_announced": "2026-12-23T08:00:55.884486-08:00"
+    },
     "adult battle of the books kick off party": {
       "last_announced": "2026-12-14T11:01:13.310850-08:00"
     },
@@ -791,6 +792,9 @@
     "friendship crafts bracelets": {
       "last_announced": "2026-12-22T08:01:21.630796-08:00"
     },
+    "friendship crafts painted rocks": {
+      "last_announced": "2026-12-23T08:00:55.884486-08:00"
+    },
     "gardeners tea party make a decorative garden stake": {
       "last_announced": "2026-12-09T21:50:09.355004-08:00"
     },
@@ -814,6 +818,9 @@
     },
     "junk journal meet up": {
       "last_announced": "2026-12-13T16:48:59.466390-08:00"
+    },
+    "kingston goes to the movies moonlight 2016": {
+      "last_announced": "2026-12-23T08:00:55.884486-08:00"
     },
     "kingston goes to the movies moonstruck 1987": {
       "last_announced": "2026-12-14T11:01:13.310850-08:00"
@@ -916,6 +923,9 @@
     },
     "speed friending 55": {
       "last_announced": "2026-12-21T08:00:56.443698-08:00"
+    },
+    "speed friending ages 18 35": {
+      "last_announced": "2026-12-23T08:00:55.884486-08:00"
     },
     "speed friending ages 35 55": {
       "last_announced": "2026-12-21T08:00:56.443698-08:00"
