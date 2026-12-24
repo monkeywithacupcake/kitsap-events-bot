@@ -2,8 +2,8 @@
 :root {
   color-scheme: light;
   --ink: #1d232b; --muted: #5f6873; --line: #e3e0da;
-  --paper: #fbfaf7; --panel: #ffffff; --accent: #0b5d6b; --on-accent: #ffffff;
-  --today: #e4f0f1; --warn: #fdf1dc; --warn-line: #e2b866;
+  --paper: #fbfaf7; --panel: #ffffff; --accent: #3d7a2f; --on-accent: #ffffff;
+  --today: #e9f2e5; --warn: #fdf1dc; --warn-line: #e2b866;
   /* one per group, in the order of `groups` in meetings.json */
   --g0: #0b5d6b; --g1: #257de0; --g2: #c4501b; --g3: #7a4bb0; --g4: #3d7a2f; --g5: #b0851a; --g6: #b83a6b; --g7: #6b7280;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -13,8 +13,8 @@
   :root {
     color-scheme: dark;
     --ink: #eceae6; --muted: #a2a8af; --line: #33363a;
-    --paper: #0f1113; --panel: #191919; --accent: #6cc3d2; --on-accent: #0f1113;
-    --today: #17323a; --warn: #33291a; --warn-line: #7d6433;
+    --paper: #0f1113; --panel: #191919; --accent: #a3d977; --on-accent: #0f1113;
+    --today: #20301a; --warn: #33291a; --warn-line: #7d6433;
     --g0: #4fb3c4; --g1: #6aa9f0; --g2: #f08a5b; --g3: #b48be0; --g4: #8cc97a; --g5: #dcb44c; --g6: #ea7fa8; --g7: #9ca3af;
   }
 }
