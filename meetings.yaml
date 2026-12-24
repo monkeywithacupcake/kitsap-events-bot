@@ -18,6 +18,7 @@
 # ── Field reference ────────────────────────────────────────────────────────────
 #   id            short, unique, never change it once posts have gone out
 #   name          shown as the post title
+#   group         filter this appears under on meetings.openkitsap.org
 #   schedule      "<first|second|third|fourth|last> <weekday>", e.g. "first wednesday",
 #                 or a list for groups that meet more than once a month:
 #                 [first tuesday, third tuesday]
@@ -40,6 +41,7 @@ meetings:
 
   - id: ckcc
     name: Central Kitsap Community Council
+    group: Community councils
     schedule: first wednesday
     skip_months: [7]
     start: "17:00"
@@ -57,6 +59,7 @@ meetings:
 
   - id: kcac
     name: Kingston Community Advisory Council
+    group: Community councils
     schedule: second wednesday
     skip_months: [7]
     start: "18:30"
@@ -75,6 +78,7 @@ meetings:
 
   - id: mcac
     name: Manchester Community Advisory Council
+    group: Community councils
     schedule: first tuesday
     skip_months: [7]
     start: "18:30"
@@ -90,6 +94,7 @@ meetings:
 
   - id: scac
     name: Suquamish Community Advisory Council
+    group: Community councils
     schedule: first thursday
     skip_months: [7]
     start: "18:30"
@@ -105,6 +110,7 @@ meetings:
 
   - id: nmcac
     name: Non-motorized Community Advisory Council
+    group: Community councils
     schedule: third tuesday
     skip_months: [6,8]
     start: "17:30"
@@ -125,6 +131,7 @@ meetings:
 
   - id: poulsbo_council
     name: Poulsbo City Council
+    group: Poulsbo
     schedule: [first wednesday, second wednesday, third wednesday]
     skip_months: []
     start: "17:00"
@@ -145,6 +152,7 @@ meetings:
 
   - id: kt_board
     name: Kitsap Transit Board of Commissioners
+    group: Kitsap Transit
     schedule: [first tuesday, third tuesday]
     skip_months: []
     start: "08:30"
@@ -160,6 +168,7 @@ meetings:
 
   - id: kt_cac
     name: Kitsap Transit Community Advisory Committee
+    group: Kitsap Transit
     schedule: last thursday
     skip_months: []
     start: "18:30"
@@ -180,6 +189,7 @@ meetings:
   # ── Template: copy this block for another committee ──────────────────────────
   # - id: example_committee
   #   name: Example Committee
+  #   group: Community councils
   #   schedule: third monday
   #   skip_months: []
   #   start: "18:00"

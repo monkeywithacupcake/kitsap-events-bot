@@ -111,6 +111,12 @@ def test_commissioners_only_public_sessions():
     assert got[1].location == "Long Lake Community Building"
 
 
+def test_commissioners_skips_cancelled():
+    row = ROW.format(date="12/07/2026", time="5:30 PM", kind="Regular Business Meeting", room="Commissioners Chambers", id=44)
+    html = f"<table><tbody>{row.replace('Details</a>', 'Details</a> ❌')}</tbody></table>"
+    assert KitsapCommissionersSource().fetch(ctx(Resp(text=html))) == []
+
+
 # -- Bremerton (CivicPlus iCal) ---------------------------------------------------
 
 ICS = b"""BEGIN:VCALENDAR

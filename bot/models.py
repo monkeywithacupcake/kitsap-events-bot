@@ -24,6 +24,7 @@ class Event:
     # Decides the post label, reminder phrases and priority (see `categories` in
     # config.yaml). Built in: "civic", "library", "community".
     category: str = "community"
+    group: str = ""                     # filter name on the meetings website, e.g. "Bremerton"
     all_day: bool = False
     image_url: Optional[str] = None     # used as the link-card thumbnail
     time_text: Optional[str] = None     # overrides the generated time, e.g. "3 PM & 7:30 PM"

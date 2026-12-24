@@ -33,6 +33,8 @@ ROOMS = {
 
 class KitsapCommissionersSource(EventSource):
     name = "kitsap_commissioners"
+    public_meetings = True
+    group = "Kitsap County"
 
     def fetch(self, ctx: FetchContext) -> List[Event]:
         r = ctx.session.get(f"{BASE}/meeting/list", timeout=60)
@@ -46,6 +48,8 @@ class KitsapCommissionersSource(EventSource):
                 continue
             _, _, day, clock, kind, room = cells[:6]
             if kind not in INCLUDE_TYPES:
+                continue
+            if re.search("\u274c|cancel", row.get_text(" "), re.I):  # the page marks cancelled meetings with ❌
                 continue
             start = datetime.strptime(f"{day} {clock}", "%m/%d/%Y %I:%M %p").replace(tzinfo=ctx.tz)
             meeting_id = re.search(r"/details/(\d+)", link["href"]).group(1)

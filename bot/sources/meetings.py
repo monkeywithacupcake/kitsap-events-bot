@@ -33,6 +33,8 @@ class MeetingConfigError(ValueError):
 
 class MeetingsSource(EventSource):
     name = "meetings"
+    public_meetings = True
+    group = "Other"  # for entries in meetings.yaml with no `group`
 
     def __init__(self, path: Path):
         self.path = Path(path)
@@ -117,6 +119,7 @@ def occurrences(m: dict, start: date, end: date, tz) -> List[Event]:
             description=" ".join(str(m.get("description") or "").split()),
             source_url=m["url"],
             category="civic",
+            group=str(m.get("group") or ""),
         ))
     return out
 

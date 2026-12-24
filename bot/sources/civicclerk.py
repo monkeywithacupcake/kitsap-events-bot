@@ -34,6 +34,8 @@ SCHEDULE_SUFFIX = re.compile(r"\s*-\s*(?:\d(?:st|nd|rd|th)|first|second|third|fo
 
 
 class CivicClerkSource(EventSource):
+    public_meetings = True
+
     def __init__(self, name: str, tenant: str, city: str, city_hall: str,
                  skip_bodies: Optional[List[str]] = None):
         """
@@ -45,7 +47,7 @@ class CivicClerkSource(EventSource):
         """
         self.name = name
         self.tenant = tenant
-        self.city = city
+        self.city = self.group = city
         self.city_hall = city_hall
         self.skip_bodies = {b.lower() for b in (skip_bodies or [])}
 

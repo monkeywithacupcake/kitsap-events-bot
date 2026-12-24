@@ -35,6 +35,11 @@ series_cooldown_days: 30
 # scheduled run per day actually posts. See README "Why two cron lines?".
 scheduled_run_earliest_local_time: "07:50"
 
+# Public meetings website (meetings.openkitsap.org, built by bot/site.py): show the
+# current month plus this many more. blocked_words apply there too; muted_sources
+# and the posting limits above are Bluesky only.
+site_months_ahead: 4
+
 # Bluesky post language tag.
 post_langs: ["en-US"]
 

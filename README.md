@@ -44,6 +44,30 @@ County Commissioners, Bainbridge Island, Port Orchard and Bremerton meetings are
 
 To check your edits, run `.venv/bin/python -m bot.main --list-events --source meetings` to see the generated dates. `pytest` also validates `meetings.yaml`, so typos fail the Tests workflow on GitHub before they can break a daily run.
 
+## Public meetings website
+
+[meetings.openkitsap.org](https://meetings.openkitsap.org) shows the public meetings (no library or community events) as a month calendar or a scrolling list. It's a static page in `site/`, and `bot/site.py` builds its data from the same sources the bot uses, so a fix to `meetings.yaml` or a source corrects both.
+
+- **Updates:** `.github/workflows/site.yml` rebuilds and deploys it as part of the daily run, and whenever a push to `main` changes the site, the bot code or the config. It's a separate job from posting, so neither can break the other. To update it by hand, use **Actions → Public meetings website → Run workflow**.
+- **What's on it:** every source with `public_meetings = True`, for this month plus `site_months_ahead` (in `config.yaml`). `blocked_words` apply to the site; `muted_sources` don't.
+- **Filters:** each source's `group`, or the `group` field in `meetings.yaml`.
+- **When a source is down:** the site keeps that source's last published meetings and shows a notice.
+
+One-time setup:
+
+1. In **Settings → Pages → Source**, choose **GitHub Actions**.
+2. Under **Custom domain** on the same page, enter `meetings.openkitsap.org`.
+3. Add a DNS `CNAME` record for `meetings` pointing to `<you>.github.io`.
+
+To adapt it for another area, change the names and links in `site/index.html` and the address in `site.yml`.
+
+To preview it locally:
+
+```bash
+.venv/bin/python -m bot.site                 # writes site/data/meetings.json (gitignored)
+python3 -m http.server 8000 --directory site # then open http://localhost:8000
+```
+
 ## Categories
 
 Each event has a category, and `categories` in `config.yaml` controls how each one is posted:
@@ -212,7 +236,9 @@ bot/
   bluesky.py       atproto client, link cards, quote posts, thumbnails
   state.py         posted_events.json load/save/prune
   models.py        the Event schema
+  site.py          builds the data for the public meetings website
   sources/         one module per source + registry
+site/              the public meetings website (static page)
 config.yaml        settings, categories and reminder phrases
 meetings.yaml      public meeting schedules (edited by hand)
 posted_events.json state (committed by the bot)

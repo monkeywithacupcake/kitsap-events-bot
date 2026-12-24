@@ -83,3 +83,13 @@ jobs:
             sleep 5
           done
           exit 1
+
+  # Refreshes meetings.openkitsap.org. Deliberately has no `needs: run`: a website
+  # problem can't stop the posts, and a posting problem can't stop the website.
+  site:
+    if: ${{ !inputs.dry_run }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/site.yml

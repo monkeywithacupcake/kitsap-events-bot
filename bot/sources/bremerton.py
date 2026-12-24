@@ -28,6 +28,8 @@ class BremertonSource(ICalSource):
     urls = [FEED.format(c) for c in CATEGORIES]
     fallback_link = "https://www.bremertonwa.gov/calendar.aspx"
     category = "civic"
+    public_meetings = True
+    group = "Bremerton"
     title_prefix = "Bremerton"
     skip_title = r"no meeting|cancel"
 

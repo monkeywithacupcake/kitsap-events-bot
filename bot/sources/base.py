@@ -31,6 +31,10 @@ class EventSource(ABC):
 
     #: Short, stable identifier. Used as the event_id prefix, so never change it after launch.
     name: str = ""
+    #: True puts this source on the public meetings website (see bot/site.py).
+    public_meetings: bool = False
+    #: Who holds these meetings: the website's filter name, e.g. "Bremerton".
+    group: str = ""
 
     @abstractmethod
     def fetch(self, ctx: FetchContext) -> List[Event]:

@@ -52,9 +52,9 @@ def gh_annotate(level: str, msg: str) -> None:
         print(f"::{level}::{msg}", flush=True)
 
 
-def fetch_all(ctx: FetchContext, only: str = None):
+def fetch_all(ctx: FetchContext, only: str = None, sources=None):
     events, failed = [], set()
-    for src in SOURCES:
+    for src in SOURCES if sources is None else sources:
         if only and src.name != only:
             continue
         try:

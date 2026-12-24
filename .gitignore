@@ -8,3 +8,6 @@ __pycache__/
 cloudflare/.dev.vars
 cloudflare/.wrangler/
 cloudflare/node_modules/
+
+# Website data, rebuilt on every deploy (python -m bot.site)
+site/data/
