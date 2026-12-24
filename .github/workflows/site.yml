@@ -1,0 +1,63 @@
+# Builds the public meetings website and deploys it to GitHub Pages.
+# Runs every morning as part of daily_events.yml, when a push changes something the
+# site uses, and on demand ("Run workflow").
+# One-time setup: repo Settings -> Pages -> Source: "GitHub Actions".
+name: Public meetings website
+
+on:
+  workflow_call: {}
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - "bot/**"
+      - "meetings.yaml"
+      - "config.yaml"
+      - "requirements.txt"
+      - ".github/workflows/site.yml"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # The published copy fills in for any source that's down right now. It doesn't
+      # exist before the first deploy, and the build copes without it.
+      - name: Get the currently published data
+        run: curl -fsSL --max-time 30 https://meetings.openkitsap.org/data/meetings.json -o previous.json || echo "None available"
+
+      - name: Build meeting data
+        run: python -m bot.site --out site/data/meetings.json --previous previous.json
+
+      # Stamp the commit into ?v=dev so browsers fetch fresh page files after a deploy.
+      - name: Stamp version
+        run: sed -i "s/?v=dev/?v=${GITHUB_SHA::7}/g" site/index.html
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
