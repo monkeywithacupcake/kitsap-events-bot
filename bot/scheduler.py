@@ -125,6 +125,8 @@ def plan_run(events: List[Event], state: dict, now: datetime, settings: Settings
     def days_until(e: Event) -> int:
         return (e.local_start_date(tz) - today).days
 
+    # Unconfirmed dates are for the website only.
+    events = [e for e in events if not e.tentative]
     # Muted sources' new events are dropped before de-duplication, so a muted copy
     # can never hide an unmuted source's listing of the same event.
     events = [e for e in events

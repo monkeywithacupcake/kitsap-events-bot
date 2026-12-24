@@ -57,7 +57,8 @@ def to_row(e: Event, group: str, tz) -> dict:
         "description": e.description,
         "url": e.source_url,
         # Dates from meetings.yaml follow the group's usual pattern; nobody has posted them.
-        "expected": e.source == "meetings",
+        # Tentative ones are on a yearly calendar but have no agenda yet.
+        "expected": e.source == "meetings" or e.tentative,
     }
 
 
@@ -85,7 +86,7 @@ def build(events: List[Event], failed: Set[str], previous: Optional[dict], sourc
 
     # Every group gets a filter, even with nothing scheduled: "none posted yet" is
     # worth knowing. Order: sources first, then groups that exist only in meetings.yaml.
-    names = [s.group for s in sources if s.name != "meetings"]
+    names = list(dict.fromkeys(s.group for s in sources if s.name != "meetings"))  # sources can share a group
     names += sorted({r["group"] for r in meetings} - set(names))
     # When each failed source was last read successfully (None = never).
     old_stale = previous.get("stale", {})

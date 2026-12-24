@@ -148,7 +148,7 @@ def main(argv=None) -> int:
 
     if args.list_events:
         for e in sorted(events, key=lambda e: e.start_datetime):
-            print(f"{e.start_datetime:%Y-%m-%d %H:%M}  {formatting.fmt_when(e, tz, now):<34}  {e.title}  @ {e.location}  [{e.event_id}]")
+            print(f"{e.start_datetime:%Y-%m-%d %H:%M}  {formatting.fmt_when(e, tz, now):<34}  {e.title}  @ {e.location}  [{e.event_id}]{'  (tentative: website only)' if e.tentative else ''}")
         print(f"\n{len(events)} events; failed sources: {sorted(failed) or 'none'}")
         return 0
 

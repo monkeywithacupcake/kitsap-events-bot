@@ -17,6 +17,7 @@ Your bot will use something different.
 | Source | Module | How it's read |
 |---|---|---|
 | Kitsap County Commissioners | `bot/sources/kitsap_commissioners.py` | The county's AgendaSuite meeting list ([agendasuite.org/iip/kitsap](https://agendasuite.org/iip/kitsap)). Only Regular Business and Special Meetings; briefings and work sessions are skipped (change `INCLUDE_TYPES`). |
+| Kitsap County Hearing Examiner (land use hearings and appeals) | `bot/sources/kitsap_hearing_examiner.py` | The table on the county's [Hearing Examiner page](https://www.kitsap.gov/dcd/Pages/HearingExaminer.aspx). The bot posts only hearings in that table, which appear about two weeks ahead. The website also shows the later dates from the yearly calendar PDFs linked there, marked "confirm first" because many are cancelled. |
 | Bainbridge Island and Port Orchard (council, planning commission, committees) | `bot/sources/civicclerk.py` | The cities' public CivicClerk API. One class for both; add another CivicClerk city in `bot/sources/__init__.py` with its subdomain. |
 | Bremerton (council, planning commission, district town halls) | `bot/sources/bremerton.py` | The city website's calendar feeds, one per category. Add category IDs in that file to include more boards. |
 | Hand-entered meetings (Poulsbo council, community advisory councils, Kitsap Transit) | `bot/sources/meetings.py` | `meetings.yaml`, for groups with no calendar feed. See [Public meetings](#public-meetings). |
@@ -33,7 +34,7 @@ Public meetings are the main point of this bot. They're posted differently from 
 - **Every meeting gets its own post.** A twice-monthly board meeting is never grouped or held back by the recurring-event cooldown.
 - **Meetings go first** when the daily cap is hit.
 
-County Commissioners, Bainbridge Island, Port Orchard and Bremerton meetings are read automatically, including cancellations. Groups with no calendar feed are entered by hand in **`meetings.yaml`**. The comments at the top of that file explain each field. Real meetings don't always follow their stated rule, so check each group's page every month or two and add changes:
+County Commissioners, Hearing Examiner, Bainbridge Island, Port Orchard and Bremerton meetings are read automatically, including cancellations. Groups with no calendar feed are entered by hand in **`meetings.yaml`**. The comments at the top of that file explain each field. Real meetings don't always follow their stated rule, so check each group's page every month or two and add changes:
 
 ```yaml
     changes:
@@ -74,7 +75,8 @@ Each event has a category, and `categories` in `config.yaml` controls how each o
 
 | Category | Used for | Label / extra line | Reminders |
 |---|---|---|---|
-| `civic` | County Commissioners, city meetings, `meetings.yaml` | `🏛️ PUBLIC MEETING` / `🗣️ Open to all · public comment welcome` | Own phrases ("Meeting today. Public comment is open:") |
+| `civic` | County Commissioners, Hearing Examiner, city meetings, `meetings.yaml` | `🏛️ PUBLIC MEETING` / `🗣️ Open to all · public comment welcome` | Own phrases ("Meeting today. Public comment is open:") |
+| `civic_appeal` | Hearing Examiner appeals, where only the parties may speak | `🏛️ PUBLIC HEARING: APPEAL` / `👀 Open to watch · usually no public comment` | Own phrases |
 | `library` | Kitsap Regional Library | none / `🆓 Free` | Default phrases |
 | `community` | Parks, Visit Kitsap | none | Default phrases |
 

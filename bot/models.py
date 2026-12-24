@@ -26,6 +26,8 @@ class Event:
     category: str = "community"
     group: str = ""                     # filter name on the meetings website, e.g. "Bremerton"
     all_day: bool = False
+    # A planned date nobody has confirmed: on the website with a note, never posted to Bluesky.
+    tentative: bool = False
     image_url: Optional[str] = None     # used as the link-card thumbnail
     time_text: Optional[str] = None     # overrides the generated time, e.g. "3 PM & 7:30 PM"
     other_dates: list = field(default_factory=list)  # other dates in a collapsed series

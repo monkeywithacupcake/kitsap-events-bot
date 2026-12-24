@@ -33,7 +33,7 @@ def test_window_crosses_year():
 
 
 def test_only_public_meeting_sources():
-    assert {s.name for s in CIVIC} == {"kitsap_commissioners", "bainbridge", "port_orchard", "bremerton", "meetings"}
+    assert {s.name for s in CIVIC} == {"kitsap_commissioners", "kitsap_hearing_examiner", "bainbridge", "port_orchard", "bremerton", "meetings"}
     assert all(s.group for s in CIVIC)
 
 
@@ -49,14 +49,15 @@ def test_rows_window_duplicates_and_blocked_words():
         ev("bremerton:3", start=start + timedelta(hours=2)),        # same day, later: a separate meeting
         ev("bremerton:4", start=datetime(2027, 5, 1, 9, tzinfo=TZ)),  # past the window
         ev("bremerton:5", title="Gun Show Committee"),
+        ev("bremerton:6", title="Planned", tentative=True),
         ev("meetings:x:2027-01-07", title="CKCC", source="meetings", group="Community councils"),
     ], blocked=["gun show"])
     rows = {r["id"]: r for r in data["meetings"]}
-    assert set(rows) == {"bremerton:1", "bremerton:3", "meetings:x:2027-01-07"}
+    assert set(rows) == {"bremerton:1", "bremerton:3", "bremerton:6", "meetings:x:2027-01-07"}
     one = rows["bremerton:1"]
     assert (one["date"], one["start"], one["end"], one["location"]) == ("2027-01-06", "17:30", "18:30", "")
     assert one["group"] == "Bremerton" and not one["expected"]
-    assert rows["meetings:x:2027-01-07"]["expected"]
+    assert rows["meetings:x:2027-01-07"]["expected"] and rows["bremerton:6"]["expected"]
     assert data["groups"] == ["Kitsap County", "Bainbridge Island", "Port Orchard", "Bremerton", "Community councils"]
 
 

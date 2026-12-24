@@ -13,8 +13,8 @@ post_delay_seconds: 40          # pause between posts
 
 # Muted sources post no NEW announcements, but events they already announced still
 # get their reminders. Remove a name to unmute; its queued events resume posting.
-# Names: kitsap_commissioners, bainbridge, port_orchard, bremerton, meetings,
-#        kitsap_parks, visit_kitsap, kitsap_library
+# Names: kitsap_commissioners, kitsap_hearing_examiner, bainbridge, port_orchard,
+#        bremerton, meetings, kitsap_parks, visit_kitsap, kitsap_library
 muted_sources:
   #- visit_kitsap
 
@@ -44,7 +44,8 @@ site_months_ahead: 4
 post_langs: ["en-US"]
 
 # Event categories. Each source tags its events with one of these:
-#   civic      public meetings from meetings.yaml
+#   civic      public meetings
+#   civic_appeal  Hearing Examiner appeals: open to watch, but no public comment
 #   library    Kitsap Regional Library
 #   community  everything else (Parks, Visit Kitsap)
 #
@@ -76,6 +77,18 @@ categories:
         - "Your community council meets today:"
         - "Want a say? This meets today at {time}:"
         - "Show up, speak up. Meeting today:"
+  civic_appeal:
+    label: "🏛️ PUBLIC HEARING: APPEAL"
+    extra_line: "👀 Open to watch · usually no public comment"
+    priority: 0
+    announce_days_before: 6
+    group_recurring: false
+    phrases:
+      one_week:
+        - "This land use appeal is heard next week:"
+      day_of:
+        - "This land use appeal is heard today:"
+        - "Appeal hearing today, open to watch:"
   library:
     extra_line: "🆓 Free"
     week_out_reminder: false   # announcement + day-of only; libraries post a lot

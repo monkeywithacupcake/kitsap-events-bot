@@ -2,10 +2,13 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import pytest
+
 from bot.sources.base import FetchContext
 from bot.sources.bremerton import BremertonSource
 from bot.sources.civicclerk import CivicClerkSource
 from bot.sources.kitsap_commissioners import KitsapCommissionersSource
+from bot.sources.kitsap_hearing_examiner import KitsapHearingExaminerSource, calendar_dates
 
 TZ = ZoneInfo("America/Los_Angeles")
 NOW = datetime(2026, 12, 5, 8, tzinfo=TZ)
@@ -115,6 +118,76 @@ def test_commissioners_skips_cancelled():
     row = ROW.format(date="12/07/2026", time="5:30 PM", kind="Regular Business Meeting", room="Commissioners Chambers", id=44)
     html = f"<table><tbody>{row.replace('Details</a>', 'Details</a> ❌')}</tbody></table>"
     assert KitsapCommissionersSource().fetch(ctx(Resp(text=html))) == []
+
+
+# -- Hearing Examiner -----------------------------------------------------------------
+
+def hearings(*first_cells, reports=""):
+    rows = "".join(f"<tr><td>{c}</td><td>{reports}</td><td></td><td></td></tr>" for c in first_cells)
+    html = f"<table><tr><td>Hearing Date Agenda</td></tr>{rows}</table>"
+    return KitsapHearingExaminerSource().fetch(ctx(Resp(text=html)))
+
+
+def test_hearing_examiner_regular_hearing():
+    one, several, unnamed = hearings(
+        '\u200b<a href="/dcd/HEDocs/2026.12.17%20-%20Agenda.pdf">\u200b12/17/2026</a><br/><br/>KEY CLUB - Zoning\n  Variance'
+        '<br/><br/>Webinar ID: 813 6786 5080<br/>Passcode: 205440',
+        "12/18/2026<br/>Morgan<br/>Kingston Rd Estrada<br/><div>Webinar ID: 1</div>",
+        "12/22/2026<br/>Webinar ID: 1<br/>Passcode: 2",
+        reports="22-00\u200b530 26-01067")
+    assert one.event_id == "kitsap_hearing_examiner:2026-12-17"
+    assert one.title == "Kitsap County Hearing Examiner: KEY CLUB - Zoning Variance"
+    assert one.start_datetime == datetime(2026, 12, 17, 9, tzinfo=TZ)
+    assert one.source_url == "https://www.kitsap.gov/dcd/HEDocs/2026.12.17%20-%20Agenda.pdf"
+    assert one.category == "civic"
+    assert several.title == unnamed.title == "Kitsap County Hearing Examiner"
+    assert "Morgan; Kingston Rd Estrada." in several.description
+    assert "22-00530, 26-01067" in unnamed.description
+
+
+def test_hearing_examiner_appeals_do_not_invite_comment():
+    [e] = hearings("12/14/2026*<br/><em>Woodspring Suites SEPA &amp; Admin Appeals<br/></em>(26-00922, &amp; 26-01678)<br/>"
+                   "Webinar ID: 1<br/>*The <strong>12/14/2026</strong> Hearing Date will begin at <strong>10:30AM</strong>")
+    assert e.category == "civic_appeal"
+    assert e.title == "Kitsap County Hearing Examiner: Woodspring Suites SEPA & Admin Appeals"
+    assert (e.start_datetime.hour, e.start_datetime.minute) == (10, 30)
+    assert "Zoom" in e.location
+
+
+def test_hearing_examiner_skips_what_you_cannot_attend():
+    got = hearings(
+        "12/10/2026<br/><strong>CANCELLED</strong>",
+        "12/11/2026<br/>24-02908 Appeal of Royal Valley<br/>Withdrawn - Hearing Cancelled",
+        "REVISED/CANCELLED 12/14/2026",
+        "12/15/2026<br/>*DECISION ONLY",
+        "11/19/2026<br/>Long past",
+        "12/16/2026 revised<br/>Only 20-01380 has been cancelled",  # the rest still goes ahead
+    )
+    assert [e.event_id[-10:] for e in got] == ["2026-12-16"]
+
+
+def test_hearing_examiner_calendar(monkeypatch):
+    text = ("2027 Hearing Examiner  Calendar\nJanuary 14, 2027 – 9:00am\nJanuary 28, 2027 – 1:30pm\n"
+            "November 11, 2027 - CANCELLED\n*November 18, 2027\n*Dates differ from standard")
+    dates = calendar_dates(text, TZ)
+    assert [f"{d:%m-%d %H:%M}" for d in dates] == ["01-14 09:00", "01-28 13:30", "11-18 09:00"]
+
+    # The table wins for any date it lists, even a cancelled one; the rest are tentative.
+    monkeypatch.setattr(KitsapHearingExaminerSource, "calendar", lambda *a: dates)
+    got = hearings("1/14/2027<br/>CANCELLED")
+    assert [(e.event_id[-10:], e.tentative) for e in got] == [("2027-01-28", True)]
+    [first, second] = hearings("1/14/2027<br/>Morgan")
+    assert (first.title, first.tentative) == ("Kitsap County Hearing Examiner: Morgan", False)
+
+
+def test_hearing_examiner_unreadable_calendar_keeps_the_table():
+    got = hearings("12/17/2026<br/>Morgan", '<a href="/x.pdf">2027 Hearing Examiner Meeting Schedule</a>')
+    assert len(got) == 1
+
+
+def test_hearing_examiner_page_change_is_an_error():
+    with pytest.raises(ValueError):
+        hearings()
 
 
 # -- Bremerton (CivicPlus iCal) ---------------------------------------------------

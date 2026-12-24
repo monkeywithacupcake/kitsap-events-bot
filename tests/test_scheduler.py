@@ -146,6 +146,13 @@ def test_meetings_go_first_under_the_cap():
 
 # -- muting -------------------------------------------------------------------
 
+def test_tentative_events_are_never_posted():
+    planned = ev("he:1", "Hearing", days=3, category="civic")
+    planned.tentative = True
+    log, _ = simulate([planned], 5, Settings(categories=CIVIC))
+    assert log == []
+
+
 def test_muted_source_keeps_reminders_and_resumes():
     old = ev("vk:1", "Already Announced", days=7)
     new = ev("vk:2", "Not Yet", days=20)
