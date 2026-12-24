@@ -98,7 +98,7 @@ function drawCell(day, meetings) {
 function openDetail(m) {
   const url = safeUrl(m.url), dlg = $("detail");
   dlg.style.cssText = color(m.group);
-  dlg.replaceChildren(
+  dlg.replaceChildren(...[  // unlike h(), replaceChildren prints skipped parts as "false"
     h("h2", { id: "detail-title" }, m.title),
     h("p", { class: "when" }, `${fmt(m.date, { weekday: "long", month: "long", day: "numeric", year: "numeric" })} · ${timeText(m)}`),
     m.location && h("p", {}, m.location),
@@ -106,7 +106,8 @@ function openDetail(m) {
     m.expected && h("p", { class: "muted" }, "This date is based on the group's usual schedule. Check the official page to confirm it."),
     h("div", { class: "actions" },
       url ? h("a", { href: url, target: "_blank", rel: "noopener" }, "Official page") : h("span"),
-      h("button", { type: "button", onclick: () => dlg.close() }, "Close")));
+      h("button", { type: "button", onclick: () => dlg.close() }, "Close")),
+  ].filter(Boolean));
   dlg.showModal();
 }
 
