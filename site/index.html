@@ -10,6 +10,56 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://meetings.openkitsap.org/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='6' width='24' height='22' rx='4' fill='%233d7a2f'/%3E%3Crect x='7' y='13' width='18' height='12' rx='1.5' fill='%23fff'/%3E%3Crect x='15' y='17' width='6' height='5' rx='1' fill='%23f47230'/%3E%3C/svg%3E">
+<script>
+/* Light / dark / auto button. This block is the same on every OpenKitsap site, so change them all together.
+   It runs before the page is drawn, so a saved choice never flashes the wrong colors.
+   <html data-theme> is always "light" or "dark"; "auto" follows the device. The choice is kept in a
+   cookie shared by openkitsap.org and its subdomains. Pages can listen for "themechange". */
+(() => {
+  const root = document.documentElement, device = matchMedia("(prefers-color-scheme: dark)");
+  const saved = () => (document.cookie.match(/(?:^|; )theme=(light|dark)(?:;|$)/) || [])[1] || "auto";
+  let choice = saved();
+
+  function save() {
+    const shared = /(^|\.)openkitsap\.org$/.test(location.hostname) ? "; domain=openkitsap.org" : "";
+    const secure = location.protocol === "https:" ? "; secure" : "";
+    const age = choice === "auto" ? 0 : 31536000;  // auto is the default, so it needs no cookie
+    document.cookie = `theme=${choice}; path=/; max-age=${age}; samesite=lax${shared}${secure}`;
+  }
+  function apply() {
+    const next = choice === "auto" ? (device.matches ? "dark" : "light") : choice;
+    if (root.dataset.theme === next) return;
+    root.dataset.theme = next;
+    dispatchEvent(new Event("themechange"));
+  }
+  apply();
+  if (choice !== "auto") save();  // each visit restarts the year
+  device.addEventListener("change", apply);
+
+  addEventListener("DOMContentLoaded", () => {
+    const button = document.getElementById("themebtn"), pop = document.getElementById("themepop");
+    const show = () => {
+      const input = pop.querySelector(`[value=${choice}]`);
+      input.checked = true;
+      button.setAttribute("aria-label", `Appearance: ${input.nextElementSibling.textContent}`);
+    };
+    const place = () => {  // just below the button
+      const box = button.getBoundingClientRect();
+      pop.style.top = `${box.bottom + 6}px`;
+      pop.style.right = `${root.clientWidth - box.right}px`;
+    };
+    // The choice may have changed on another OpenKitsap page: check when coming back to this one.
+    const sync = () => { choice = saved(); apply(); show(); };
+    pop.addEventListener("change", (e) => { choice = e.target.value; save(); apply(); show(); });
+    pop.addEventListener("beforetoggle", place);
+    addEventListener("scroll", place, { passive: true });
+    addEventListener("resize", place);
+    addEventListener("pageshow", (e) => { if (e.persisted) sync(); });
+    document.addEventListener("visibilitychange", () => { if (!document.hidden) sync(); });
+    show();
+  });
+})();
+</script>
 <link rel="stylesheet" href="style.css?v=dev">
 </head>
 <body>
@@ -18,8 +68,22 @@
     <h1>Kitsap Public Meetings</h1>
     <p>When and where local government meets in Kitsap County</p>
   </div>
-  <a href="https://openkitsap.org">OpenKitsap</a>
+  <div class="top-end">
+    <a href="https://openkitsap.org">OpenKitsap</a>
+    <button type="button" class="themebtn" id="themebtn" popovertarget="themepop" aria-label="Appearance">
+      <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.5"/><path d="M10 3.5a6.5 6.5 0 0 1 0 13z"/></svg>
+    </button>
+  </div>
 </header>
+<div class="themepop" id="themepop" popover>
+  <p class="themepop-head">Appearance</p>
+  <div class="themeseg" role="radiogroup" aria-label="Appearance">
+    <label><input type="radio" name="theme" value="auto"><span>Auto</span></label>
+    <label><input type="radio" name="theme" value="light"><span>Light</span></label>
+    <label><input type="radio" name="theme" value="dark"><span>Dark</span></label>
+  </div>
+  <p>Auto follows your device.</p>
+</div>
 
 <main>
   <div id="notices" role="status"></div>

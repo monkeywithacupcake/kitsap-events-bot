@@ -9,14 +9,13 @@
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   color: var(--ink);
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-    --ink: #eceae6; --muted: #a2a8af; --line: #33363a;
-    --paper: #0f1113; --panel: #191919; --accent: #a3d977; --on-accent: #0f1113;
-    --today: #20301a; --warn: #33291a; --warn-line: #7d6433;
-    --g0: #4fb3c4; --g1: #6aa9f0; --g2: #f08a5b; --g3: #b48be0; --g4: #8cc97a; --g5: #dcb44c; --g6: #ea7fa8; --g7: #9ca3af;
-  }
+/* set by the script in <head>, from the visitor's choice or their device */
+:root[data-theme=dark] {
+  color-scheme: dark;
+  --ink: #eceae6; --muted: #a2a8af; --line: #33363a;
+  --paper: #0f1113; --panel: #191919; --accent: #a3d977; --on-accent: #0f1113;
+  --today: #20301a; --warn: #33291a; --warn-line: #7d6433;
+  --g0: #4fb3c4; --g1: #6aa9f0; --g2: #f08a5b; --g3: #b48be0; --g4: #8cc97a; --g5: #dcb44c; --g6: #ea7fa8; --g7: #9ca3af;
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -30,6 +29,24 @@ h1, h2, h3 { letter-spacing: -0.01em; }
 .top h1 { margin: 0; font-size: 19px; }
 .top p { margin: 1px 0 0; color: var(--muted); font-size: 13px; }
 .top a { font-size: 13.5px; }
+.top-end { display: flex; flex: none; gap: 12px; align-items: center; }
+
+/* light / dark / auto button: the same on every OpenKitsap site */
+.themebtn { display: grid; flex: none; place-items: center; width: 36px; height: 36px; padding: 0; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--ink); cursor: pointer; }
+.themebtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.themebtn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.5; }
+.themebtn path { fill: currentColor; stroke: none; }
+:root:not([data-theme]) .themebtn { display: none; } /* no JavaScript, so it can't work */
+.themepop { position: fixed; inset: 56px 20px auto auto; margin: 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--ink); box-shadow: 0 6px 20px rgb(0 0 0 / .18); }
+.themepop p { margin: 8px 0 0; color: var(--muted); font-size: 12.5px; }
+.themepop .themepop-head { margin: 0 0 8px; color: var(--ink); font-size: 13.5px; font-weight: 600; }
+.themeseg { display: flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.themeseg label { position: relative; cursor: pointer; }
+.themeseg label + label { border-left: 1px solid var(--line); }
+.themeseg input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
+.themeseg span { display: block; padding: 7px 14px; font-size: 13.5px; }
+.themeseg input:checked + span { background: var(--accent); color: var(--panel); font-weight: 600; }
+.themeseg input:focus-visible + span { outline: 2px solid currentColor; outline-offset: -4px; }
 
 main { flex: 1; width: 100%; max-width: 1120px; margin: 0 auto; padding: 16px 20px 40px; }
 .notice { margin: 0 0 12px; padding: 10px 14px; border: 1px solid var(--warn-line); border-radius: 8px; background: var(--warn); font-size: 14px; }
