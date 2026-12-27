@@ -18,6 +18,23 @@
       "time_text": null,
       "title": "Bainbridge Island Climate Change Advisory Committee Meeting"
     },
+    "kitsap_library:6aa9bb7a3dd190003e7236cd": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-27T08:00:55.541020-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-02-20T16:30:00-08:00",
+      "location": "Poulsbo Library, 700 NE Lincoln Road, Poulsbo",
+      "post_cid": "bafyreihroareivosjgw6xpuar3lqozjdlmuvai52xwhui7utwuta2nv3tq",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5nyqep2xj2d",
+      "series_key": "meditation and mindfulness with steve wilhelm",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6aa9bb7a3dd190003e7236cd",
+      "start_datetime": "2027-02-20T15:00:00-08:00",
+      "time_text": null,
+      "title": "Meditation and Mindfulness with Steve Wilhelm"
+    },
     "kitsap_library:6ad941e7e06996003a851ba6": {
       "all_day": false,
       "announced": true,
@@ -204,6 +221,23 @@
       "start_datetime": "2027-01-20T19:00:00-08:00",
       "time_text": null,
       "title": "Dark Vibes: Weird Winter"
+    },
+    "kitsap_library:6aff6557e4f7a1002c091022": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-27T08:00:55.541020-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-02-24T14:30:00-08:00",
+      "location": "Bremerton - Sylvan Way Library, 1301 Sylvan Way, Bremerton",
+      "post_cid": "bafyreib5e25nq3cqyuusnwo2vkgmkby2bcr2vglorbhfrldftsu5evzxpa",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5nyrl34mw2u",
+      "series_key": "puget sound genealogical society monthly meeting with program",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6aff6557e4f7a1002c091022",
+      "start_datetime": "2027-02-24T13:00:00-08:00",
+      "time_text": null,
+      "title": "Puget Sound Genealogical Society Monthly Meeting with Program"
     },
     "kitsap_library:6aff70e822b92c0041ab0f9a": {
       "all_day": false,
@@ -835,6 +869,23 @@
       "time_text": null,
       "title": "Kitsap Antique Show"
     },
+    "kitsap_parks:2qgt9f75g4rcmskv8irn39pr2m": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-27T08:00:55.541020-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "community",
+      "end_datetime": "2027-02-20T16:00:00-08:00",
+      "location": "Kitsap Sun Pavilion @ Kitsap County Fairgrounds, 1200 Fairgrounds Rd NW, Bremerton, WA 98311",
+      "post_cid": "bafyreibahmobcebei5kvzdacserizuuh4ldv5kcftra5bl6h77zxwhienu",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5nyp6bbjj2b",
+      "series_key": "wa state toy show",
+      "source_url": "https://www.watoyshow.com/",
+      "start_datetime": "2027-02-20T10:00:00-08:00",
+      "time_text": null,
+      "title": "WA State Toy Show"
+    },
     "kitsap_parks:5l1g6jsiutdqqracodj627nvrl": {
       "all_day": false,
       "announced": true,
@@ -939,7 +990,7 @@
       "title": "Kitsap Transit Community Advisory Committee"
     }
   },
-  "last_scheduled_run_date": "2026-12-26",
+  "last_scheduled_run_date": "2026-12-27",
   "series": {
     "a little book a lot of love": {
       "last_announced": "2026-12-23T08:00:55.884486-08:00"
@@ -1082,6 +1133,9 @@
     "martin luther king jr day celebration": {
       "last_announced": "2026-12-17T08:00:50.664968-08:00"
     },
+    "meditation and mindfulness with steve wilhelm": {
+      "last_announced": "2026-12-27T08:00:55.541020-08:00"
+    },
     "mikey the rad scientist presents winter wonderland": {
       "last_announced": "2026-12-06T08:31:20.112795-08:00"
     },
@@ -1138,6 +1192,9 @@
     },
     "puget sound genealogical society meeting with program": {
       "last_announced": "2026-12-20T08:00:55.647832-08:00"
+    },
+    "puget sound genealogical society monthly meeting with program": {
+      "last_announced": "2026-12-27T08:00:55.541020-08:00"
     },
     "puget sound tech support presents cybersecurity for seniors": {
       "last_announced": "2026-12-05T17:38:32.897726-08:00"
@@ -1219,6 +1276,9 @@
     },
     "vows and vibes presented by the kitsap wedding expo": {
       "last_announced": "2026-12-22T08:01:21.630796-08:00"
+    },
+    "wa state toy show": {
+      "last_announced": "2026-12-27T08:00:55.541020-08:00"
     },
     "washington youth challenge academy commencement": {
       "last_announced": "2026-12-06T08:31:20.112795-08:00"
