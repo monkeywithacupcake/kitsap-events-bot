@@ -6,7 +6,8 @@
       "announced_at": "2026-12-22T08:01:21.630796-08:00",
       "bumped_1w": true,
       "bumped_1w_skipped": true,
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5qj6n6bcl2d",
       "category": "civic",
       "end_datetime": "2026-12-28T20:30:00-08:00",
       "location": "280 Madison Ave N, Bainbridge Island",
@@ -783,6 +784,23 @@
       "time_text": null,
       "title": "Painting Creations"
     },
+    "kitsap_library:6b24882fd26dea5bb512184e": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-28T08:01:12.821168-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-02-25T17:00:00-08:00",
+      "location": "Manchester Library, 8067 E. Main Street, Port Orchard",
+      "post_cid": "bafyreibek5wt3qcfa2xaintrycgrktyacd5gpaf6x5zzikntbdampwmz4e",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5qj7tec5c27",
+      "series_key": "flashy peacock lamp",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b24882fd26dea5bb512184e",
+      "start_datetime": "2027-02-25T16:00:00-08:00",
+      "time_text": null,
+      "title": "Flashy \"Peacock\" Lamp"
+    },
     "kitsap_library:6b249f61c3c08a00336cdeea": {
       "all_day": false,
       "announced": true,
@@ -990,7 +1008,7 @@
       "title": "Kitsap Transit Community Advisory Committee"
     }
   },
-  "last_scheduled_run_date": "2026-12-27",
+  "last_scheduled_run_date": "2026-12-28",
   "series": {
     "a little book a lot of love": {
       "last_announced": "2026-12-23T08:00:55.884486-08:00"
@@ -1039,6 +1057,9 @@
     },
     "death conversations": {
       "last_announced": "2026-12-12T22:00:28.468124-08:00"
+    },
+    "flashy peacock lamp": {
+      "last_announced": "2026-12-28T08:01:12.821168-08:00"
     },
     "for the garden make a wire cloche": {
       "last_announced": "2026-12-25T08:00:52.388861-08:00"
