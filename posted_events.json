@@ -1,5 +1,41 @@
 {
   "events": {
+    "bainbridge:8181": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-30T08:00:54.759400-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "civic",
+      "end_datetime": "2027-01-05T12:00:00-08:00",
+      "location": "Bainbridge BARN, Bainbridge Island",
+      "post_cid": "bafyreiaelwlsczafrlzna7fyamx2ygfjlnt5aczsa5njcwcxkuub4cwija",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5vk56nk3c2i",
+      "series_key": "bainbridge island special city council meeting council retreat",
+      "source_url": "https://bainbridgeislandwa.portal.civicclerk.com/event/8181",
+      "start_datetime": "2027-01-05T09:00:00-08:00",
+      "time_text": null,
+      "title": "Bainbridge Island Special City Council Meeting - Council Retreat"
+    },
+    "bremerton:4113": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-30T08:00:54.759400-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "civic",
+      "end_datetime": "2027-01-05T16:30:00-08:00",
+      "location": "-",
+      "post_cid": "bafyreiberar6jwkvpoa6iu6e2gaalbuslauhqun5nta3egs6pwmndlwe6u",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5vk6f3v6722",
+      "series_key": "bremerton public safety and parks committee meeting",
+      "source_url": "https://www.bremertonwa.gov/Calendar.aspx?EID=4113",
+      "start_datetime": "2027-01-05T13:30:00-08:00",
+      "time_text": null,
+      "title": "Bremerton Public Safety and Parks Committee Meeting"
+    },
     "kitsap_library:6aa9bb7a3dd190003e7236cd": {
       "all_day": false,
       "announced": true,
@@ -66,7 +102,7 @@
       "source_url": "https://krl.bibliocommons.com/v2/events/6add10aede685359098b535e",
       "start_datetime": "2027-01-11T15:00:00-08:00",
       "time_text": null,
-      "title": "Maker Monday"
+      "title": "Maker Monday : Mending"
     },
     "kitsap_library:6ae255cbebad22004548acf7": {
       "all_day": false,
@@ -902,6 +938,23 @@
       "time_text": null,
       "title": "Prance N Plunge"
     },
+    "kitsap_parks:0v2vlsegd1p06ccml5rim325ke": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-30T08:00:54.759400-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "community",
+      "end_datetime": "2027-02-26T20:00:00-08:00",
+      "location": "Kitsap Sun Pavilion @ Kitsap County Fairgrounds, 1200 Fairgrounds Rd NW, Bremerton, WA 98311",
+      "post_cid": "bafyreiaxmh3xfq5zyltckdnadrbighcjtnxrr6gsq7a2zkikq23rdu72ty",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5vk7lhr2b2d",
+      "series_key": "the found market",
+      "source_url": "https://www.foundmarketpnw.com/markets",
+      "start_datetime": "2027-02-26T15:00:00-08:00",
+      "time_text": null,
+      "title": "The Found Market"
+    },
     "kitsap_parks:15vhd2b2uppftao5vlcrcde6k4": {
       "all_day": false,
       "announced": true,
@@ -1038,6 +1091,24 @@
       "time_text": null,
       "title": "Night To Shine Kitsap"
     },
+    "meetings:kt_board:2027-01-05": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-30T08:00:54.759400-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "civic",
+      "end_datetime": "2027-01-05T10:00:00-08:00",
+      "location": "Norm Dicks Government Center, Chambers Room, 345 6th Street, Bremerton",
+      "post_cid": "bafyreif2uwy4jd6z7k4vmvej6jpdqeka5qxi73q2ov3qtf3du3pxycujqe",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5vk3ybfu22y",
+      "series_key": "kitsap transit board of commissioners",
+      "source_url": "https://www.kitsaptransit.com/agency-information/transit-board",
+      "start_datetime": "2027-01-05T08:30:00-08:00",
+      "time_text": null,
+      "title": "Kitsap Transit Board of Commissioners"
+    },
     "meetings:kt_cac:2026-12-31": {
       "all_day": false,
       "announced": true,
@@ -1057,7 +1128,7 @@
       "title": "Kitsap Transit Community Advisory Committee"
     }
   },
-  "last_scheduled_run_date": "2026-12-29",
+  "last_scheduled_run_date": "2026-12-30",
   "series": {
     "a little book a lot of love": {
       "last_announced": "2026-12-23T08:00:55.884486-08:00"
@@ -1322,6 +1393,9 @@
     },
     "teens create my shoes my story": {
       "last_announced": "2026-12-14T11:01:13.310850-08:00"
+    },
+    "the found market": {
+      "last_announced": "2026-12-30T08:00:54.759400-08:00"
     },
     "thriller book group": {
       "last_announced": "2026-12-14T11:01:13.310850-08:00"
