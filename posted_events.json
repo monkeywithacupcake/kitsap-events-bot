@@ -1,5 +1,23 @@
 {
   "events": {
+    "bainbridge:8020": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-31T08:00:49.408579-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "civic",
+      "end_datetime": "2027-01-06T19:00:00-08:00",
+      "location": "280 Madison Ave N, Bainbridge Island",
+      "post_cid": "bafyreifv62dad6qvp75fgx6nifmckshvsv3tc2qranxc4ykaqgspd3nxvm",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5y2lwgwtp2i",
+      "series_key": "bainbridge island mobility advisory committee meeting",
+      "source_url": "https://bainbridgeislandwa.portal.civicclerk.com/event/8020",
+      "start_datetime": "2027-01-06T16:00:00-08:00",
+      "time_text": null,
+      "title": "Bainbridge Island Mobility Advisory Committee Meeting"
+    },
     "bainbridge:8181": {
       "all_day": false,
       "announced": true,
@@ -17,6 +35,24 @@
       "start_datetime": "2027-01-05T09:00:00-08:00",
       "time_text": null,
       "title": "Bainbridge Island Special City Council Meeting - Council Retreat"
+    },
+    "bremerton:4054": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-31T08:00:49.408579-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "civic",
+      "end_datetime": "2027-01-06T20:30:00-08:00",
+      "location": "Norm Dicks Government Center - Meeting Chambers 345 6th Street, 1st Floor Bremerton WA 98337",
+      "post_cid": "bafyreickakznhvbeiicdjq7lpqplaipefvxw33y7wfsfn5tdvcjwvry2xa",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5y2pjcnsk2d",
+      "series_key": "bremerton city council meeting",
+      "source_url": "https://www.bremertonwa.gov/Calendar.aspx?EID=4054",
+      "start_datetime": "2027-01-06T17:30:00-08:00",
+      "time_text": null,
+      "title": "Bremerton City Council Meeting"
     },
     "bremerton:4113": {
       "all_day": false,
@@ -194,7 +230,8 @@
       "announced": true,
       "announced_at": "2026-12-16T08:01:02.688664-08:00",
       "bumped_1w": false,
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5y2qpowek2q",
       "category": "library",
       "end_datetime": "2026-12-31T12:30:00-08:00",
       "location": "Bremerton - Sylvan Way Library, 1301 Sylvan Way, Bremerton",
@@ -483,7 +520,8 @@
       "announced": true,
       "announced_at": "2026-12-12T22:00:28.468124-08:00",
       "bumped_1w": false,
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5y2rvyfht2l",
       "category": "library",
       "end_datetime": "2026-12-31T12:15:00-08:00",
       "location": "Port Orchard Library, 87 Sidney Ave., Port Orchard",
@@ -1091,6 +1129,24 @@
       "time_text": null,
       "title": "Night To Shine Kitsap"
     },
+    "meetings:ckcc:2027-01-06": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-31T08:00:49.408579-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "civic",
+      "end_datetime": "2027-01-06T18:30:00-08:00",
+      "location": "CKFR Headquarters / Silverdale Water District, 5300 NW Newberry Hill Rd, Silverdale",
+      "post_cid": "bafyreibdmnvtexg5cpdwrecb2hmxlpbgefbyo3fm6ebgb3qg2agylfqdd4",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5y2n4qba322",
+      "series_key": "central kitsap community council",
+      "source_url": "https://www.kitsap.gov/BOC_p/Pages/CKCC.aspx",
+      "start_datetime": "2027-01-06T17:00:00-08:00",
+      "time_text": null,
+      "title": "Central Kitsap Community Council"
+    },
     "meetings:kt_board:2027-01-05": {
       "all_day": false,
       "announced": true,
@@ -1115,7 +1171,8 @@
       "announced_at": "2026-12-25T08:00:52.388861-08:00",
       "bumped_1w": true,
       "bumped_1w_skipped": true,
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5y2kq5zb327",
       "category": "civic",
       "end_datetime": "2026-12-31T20:00:00-08:00",
       "location": "60 Washington Avenue (Second Floor Conference Room), Bremerton",
@@ -1126,9 +1183,27 @@
       "start_datetime": "2026-12-31T18:30:00-08:00",
       "time_text": null,
       "title": "Kitsap Transit Community Advisory Committee"
+    },
+    "meetings:poulsbo_council:2027-01-06": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2026-12-31T08:00:49.408579-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "civic",
+      "end_datetime": "2027-01-06T19:00:00-08:00",
+      "location": "Council Chambers, Poulsbo City Hall, 200 NE Moe St",
+      "post_cid": "bafyreib3naj2mggf5lyfjei3455jrqfjkb2ocjgiqcdvpwd3z55zvllkaq",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5y2oczkul2n",
+      "series_key": "poulsbo city council",
+      "source_url": "https://poulsbo.gov/city-council-council-meetings/",
+      "start_datetime": "2027-01-06T17:00:00-08:00",
+      "time_text": null,
+      "title": "Poulsbo City Council"
     }
   },
-  "last_scheduled_run_date": "2026-12-30",
+  "last_scheduled_run_date": "2026-12-31",
   "series": {
     "a little book a lot of love": {
       "last_announced": "2026-12-23T08:00:55.884486-08:00"
