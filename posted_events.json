@@ -106,23 +106,6 @@
       "time_text": null,
       "title": "A Little Book, A Lot of Love"
     },
-    "kitsap_library:6adcf78d0b801373af90ebb2": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-12T22:00:28.468124-08:00",
-      "bumped_1w": false,
-      "bumped_day_of": false,
-      "category": "library",
-      "end_datetime": "2026-12-31T12:30:00-08:00",
-      "location": "Kingston Library, 26159 Dulay Rd. NE, Kingston",
-      "post_cid": "bafyreig6n7n3vmiz546t6f7vubgqqnvfb7esmybdn5ywbmpizesr6z5664",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4jqqbhk2v2v",
-      "series_key": "noon year s eve",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6adcf78d0b801373af90ebb2",
-      "start_datetime": "2026-12-31T11:45:00-08:00",
-      "time_text": null,
-      "title": "Noon Year's Eve"
-    },
     "kitsap_library:6add10aede685359098b535e": {
       "all_day": false,
       "announced": true,
@@ -224,24 +207,6 @@
       "start_datetime": "2027-02-06T15:00:00-08:00",
       "time_text": null,
       "title": "Speed Friending: Ages 18-35"
-    },
-    "kitsap_library:6ae3b2b2de300e00451dd77c": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-16T08:01:02.688664-08:00",
-      "bumped_1w": false,
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5y2qpowek2q",
-      "category": "library",
-      "end_datetime": "2026-12-31T12:30:00-08:00",
-      "location": "Bremerton - Sylvan Way Library, 1301 Sylvan Way, Bremerton",
-      "post_cid": "bafyreihefi5fnqegjsolsk7mxgkqk5ttye22vyvqccwdtsjexsi5jucuem",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4sdrtf4kp2d",
-      "series_key": "noon year s eve at sheridan park community center",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6ae3b2b2de300e00451dd77c",
-      "start_datetime": "2026-12-31T11:15:00-08:00",
-      "time_text": null,
-      "title": "Noon Year's Eve at Sheridan Park Community Center"
     },
     "kitsap_library:6aebb5709d27a0004555c36d": {
       "all_day": false,
@@ -514,24 +479,6 @@
       "start_datetime": "2027-01-12T10:30:00-08:00",
       "time_text": null,
       "title": "Toddler Techno Storytime"
-    },
-    "kitsap_library:6b1315ea2c76170041d11a50": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-12T22:00:28.468124-08:00",
-      "bumped_1w": false,
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5y2rvyfht2l",
-      "category": "library",
-      "end_datetime": "2026-12-31T12:15:00-08:00",
-      "location": "Port Orchard Library, 87 Sidney Ave., Port Orchard",
-      "post_cid": "bafyreietiprv7fs5quve456mwfh3gsyuqe2ci2qjhkalatnaqxvuoehvxu",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n4jqp3bjtd2q",
-      "series_key": "noon year s eve party",
-      "source_url": "https://krl.bibliocommons.com/v2/events/6b1315ea2c76170041d11a50",
-      "start_datetime": "2026-12-31T11:30:00-08:00",
-      "time_text": null,
-      "title": "NOON Year's Eve Party"
     },
     "kitsap_library:6b134f9ec3c08a003369b307": {
       "all_day": false,
@@ -958,13 +905,66 @@
       "time_text": null,
       "title": "None of Us Get Out Alive: a conversation about end-of-life planning"
     },
+    "kitsap_library:6b36ddb512cb57004512d113": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2027-01-01T08:00:50.162113-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-02-13T16:30:00-08:00",
+      "location": "Bainbridge Island Library, 1270 Madison Ave. N., Bainbridge Island",
+      "post_cid": "bafyreic77634xglfzappjgxg66pao4hdmcnxceu3svff7rozrs6ll2vpbu",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n62l72vnna2i",
+      "series_key": "seed swap exchange",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b36ddb512cb57004512d113",
+      "start_datetime": "2027-02-13T15:00:00-08:00",
+      "time_text": null,
+      "title": "Seed Swap Exchange"
+    },
+    "kitsap_library:6b36e50a821b6e002c168e74": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2027-01-01T08:00:50.162113-08:00",
+      "bumped_1w": false,
+      "bumped_day_of": false,
+      "category": "library",
+      "end_datetime": "2027-02-18T20:30:00-08:00",
+      "location": "Bainbridge Island Library, 1270 Madison Ave. N., Bainbridge Island",
+      "post_cid": "bafyreiffzwft6gwwrczruu7f37rhirvw4ojtglv2awedg6ccrw4ugum764",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n62labozjm2d",
+      "series_key": "open mic poetry night",
+      "source_url": "https://krl.bibliocommons.com/v2/events/6b36e50a821b6e002c168e74",
+      "start_datetime": "2027-02-18T19:00:00-08:00",
+      "time_text": null,
+      "title": "Open Mic Poetry Night"
+    },
+    "kitsap_parks:02r7t69c5r77jlb7nd3pcc4alm": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2027-01-01T08:00:50.162113-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "community",
+      "end_datetime": "2027-01-08T17:00:00-08:00",
+      "location": "Kitsap Sun Pavilion @ Kitsap County Fairgrounds, 1200 Fairgrounds Rd NW, Bremerton, WA 98311",
+      "post_cid": "bafyreifr3f2jpppnh273bnrqf6u6xuma4zfqvi62uehxigbxukkz4ukn6m",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n62l5tw74z2e",
+      "series_key": "gig harbor kennel club akc scent work",
+      "source_url": "https://www.gigharborkennelclub.org/shows-and-events-gig-harbor-kennel-club.html",
+      "start_datetime": "2027-01-08T07:30:00-08:00",
+      "time_text": null,
+      "title": "Gig Harbor Kennel Club- AKC Scent Work"
+    },
     "kitsap_parks:0afuge7ujo4i5gt54e79p3db9n": {
       "all_day": false,
       "announced": true,
       "announced_at": "2026-12-13T16:48:59.466390-08:00",
       "bumped_1w": true,
       "bumped_1w_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5ixshmase23",
-      "bumped_day_of": false,
+      "bumped_day_of": true,
+      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n62l4nkatw2u",
       "category": "community",
       "end_datetime": "2027-01-01T12:00:00-08:00",
       "location": "Wildcat Lake County Park, 9245 NW Holly Rd, Bremerton, WA 98312",
@@ -1165,25 +1165,6 @@
       "time_text": null,
       "title": "Kitsap Transit Board of Commissioners"
     },
-    "meetings:kt_cac:2026-12-31": {
-      "all_day": false,
-      "announced": true,
-      "announced_at": "2026-12-25T08:00:52.388861-08:00",
-      "bumped_1w": true,
-      "bumped_1w_skipped": true,
-      "bumped_day_of": true,
-      "bumped_day_of_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5y2kq5zb327",
-      "category": "civic",
-      "end_datetime": "2026-12-31T20:00:00-08:00",
-      "location": "60 Washington Avenue (Second Floor Conference Room), Bremerton",
-      "post_cid": "bafyreic2pcgex2lmotaj4pbm5wkdlak2obwzd6kr4rgtyvbhdelqsd64ne",
-      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n5ixrb7v5i2l",
-      "series_key": "kitsap transit community advisory committee",
-      "source_url": "https://www.kitsaptransit.com/agency-information/citizen-advisory-committee",
-      "start_datetime": "2026-12-31T18:30:00-08:00",
-      "time_text": null,
-      "title": "Kitsap Transit Community Advisory Committee"
-    },
     "meetings:poulsbo_council:2027-01-06": {
       "all_day": false,
       "announced": true,
@@ -1201,9 +1182,27 @@
       "start_datetime": "2027-01-06T17:00:00-08:00",
       "time_text": null,
       "title": "Poulsbo City Council"
+    },
+    "meetings:scac:2027-01-07": {
+      "all_day": false,
+      "announced": true,
+      "announced_at": "2027-01-01T08:00:50.162113-08:00",
+      "bumped_1w": true,
+      "bumped_1w_skipped": true,
+      "bumped_day_of": false,
+      "category": "civic",
+      "end_datetime": "2027-01-07T20:00:00-08:00",
+      "location": "Suquamish United Church of Christ, 18732 Division St NE, Suquamish",
+      "post_cid": "bafyreidlj4mtt7bdusjszobrnedde2z3urmvk5fmgulv2syku2dzsfjxje",
+      "post_uri": "at://did:plc:f63443y4z4qcqmokpdciwgz4/app.bsky.feed.post/3n62l3h6xfw2u",
+      "series_key": "suquamish community advisory council",
+      "source_url": "https://www.kitsap.gov/BOC_p/Pages/SCAC.aspx",
+      "start_datetime": "2027-01-07T18:30:00-08:00",
+      "time_text": null,
+      "title": "Suquamish Community Advisory Council"
     }
   },
-  "last_scheduled_run_date": "2026-12-31",
+  "last_scheduled_run_date": "2027-01-01",
   "series": {
     "a little book a lot of love": {
       "last_announced": "2026-12-23T08:00:55.884486-08:00"
@@ -1285,6 +1284,9 @@
     },
     "get your vegetable garden ready for spring": {
       "last_announced": "2026-12-29T08:00:53.808434-08:00"
+    },
+    "gig harbor kennel club akc scent work": {
+      "last_announced": "2027-01-01T08:00:50.162113-08:00"
     },
     "gingerbread house decorating": {
       "last_announced": "2026-12-06T07:08:18.007858-08:00"
@@ -1388,6 +1390,9 @@
     "one on one career appointments": {
       "last_announced": "2026-12-05T20:12:35.753356-08:00"
     },
+    "open mic poetry night": {
+      "last_announced": "2027-01-01T08:00:50.162113-08:00"
+    },
     "painting creations": {
       "last_announced": "2026-12-26T08:00:56.567691-08:00"
     },
@@ -1435,6 +1440,9 @@
     },
     "saturday stem build it": {
       "last_announced": "2026-12-06T14:17:14.353630-08:00"
+    },
+    "seed swap exchange": {
+      "last_announced": "2027-01-01T08:00:50.162113-08:00"
     },
     "sound bath healing": {
       "last_announced": "2026-12-05T20:12:35.753356-08:00"
